@@ -669,3 +669,109 @@ Bords recadrés sur quelques images.
 - Femme au chat — Auguste Renoir, v. 1875 · Public domain · https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_-_Femme_au_chat.jpg
 - Chatons et bocal à poissons — Horatio Henry Couldery, v. 1880 · Public domain · https://commons.wikimedia.org/wiki/File:Horatio_Henry_Couldery_-_Cats_by_a_fishbowl.jpg
 - Combat du tigre et du buffle — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Fight_between_a_Tiger_and_a_Buffalo_-_1949.186_-_Cleveland_Museum_of_Art.jpg
+
+## Jungles du Douanier Rousseau
+
+Images de Wikimedia Commons, « Public domain » ou « CC0 ». Peintres morts depuis plus de 70 ans, œuvres d'avant 1931. Aucun nu.
+
+- Surpris ! — Henri Rousseau, 1891 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Surprise%21.jpg
+- La Bohémienne endormie — Henri Rousseau, 1897 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_La_Boh%C3%A9mienne_endormie_-_Google_Art_Project.jpg
+- Le Rêve (détail) — Henri Rousseau, 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_005.jpg
+- Femme en rouge dans la forêt — Henri Rousseau, v. 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Femme_en_rouge_dans_la_f%C3%B4ret.jpg
+- Forêt tropicale avec des singes — Henri Rousseau, 1910 · CC0 · https://commons.wikimedia.org/wiki/File:Henri_Rousseau%2C_Tropical_Forest_with_Monkeys%2C_1910%2C_NGA_61253.jpg
+- La Jungle équatoriale — Henri Rousseau, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_006.jpg
+- Le lion, ayant faim, se jette sur l'antilope — Henri Rousseau, 1905 · CC0 · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_%E2%80%94_The_Hungry_Lion_Throws_Itself_on_the_Antelope.jpg
+- Les Flamants — Henri Rousseau, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Les_flamants.jpg
+- La Cascade — Henri Rousseau, 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_The_Waterfall_-_Google_Art_Project.jpg
+- Forêt vierge au soleil couchant — Henri Rousseau, 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Foret_vierge_au_soleil_couchant.jpg
+- Le Repas du lion — Henri Rousseau, v. 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_The_Repast_of_the_Lion.jpg
+- Singes et perroquet dans la forêt vierge — Henri Rousseau, v. 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Monkeys_and_Parrot_in_the_Virgin_Forest_%28Singes_et_perroquet_dans_la_for%C3%AAt_vierge%29_-_BF397_-_Barnes_Foundation.jpg
+- Promenade dans une forêt exotique — Henri Rousseau, 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Woman_Walking_in_an_Exotic_Forest_%28Femme_se_promenant_dans_une_for%C3%AAt_exotique%29_-_BF388_-_Barnes_Foundation.jpg
+- Combat d'un tigre et d'un buffle — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Fight_between_a_Tiger_and_a_Buffalo_-_1949.186_-_Cleveland_Museum_of_Art.jpg
+- Combat d'un tigre et d'un taureau — Henri Rousseau, v. 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_In_a_Tropical_Forest._Struggle_between_Tiger_and_Bull.jpg
+- Éclaireurs attaqués par un tigre — Henri Rousseau, 1904 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Scouts_Attacked_by_a_Tiger_%28%C3%89claireurs_attaqu%C3%A9s_par_un_tigre%29_-_BF584_-_Barnes_Foundation.jpg
+- Un soir de carnaval — Henri Rousseau, 1886 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_A_Carnival_Evening.jpg
+- Rendez-vous dans la forêt — Henri Rousseau, 1889 · CC0 · https://commons.wikimedia.org/wiki/File:Henri_Rousseau%2C_Rendezvous_in_the_Forest%2C_1889%2C_NGA_53138.jpg
+- Promenade dans la forêt — Henri Rousseau, v. 1886 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_001.jpg
+- Moi-même, portrait-paysage — Henri Rousseau, 1890 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Myself-_Portrait_%E2%80%93_Landscape_-_Google_Art_Project.jpg
+- Un centenaire de l'Indépendance — Henri Rousseau, 1892 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_007.jpg
+- Garçon sur les rochers — Henri Rousseau, 1895-1897 · CC0 · https://commons.wikimedia.org/wiki/File:Henri_Rousseau%2C_Boy_on_the_Rocks%2C_1895-1897%2C_NGA_46538.jpg
+- La Carriole du père Junier — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau%2C_dit_le_Douanier_-_La_Carriole_du_p%C3%A8re_Junier_-_Google_Art_Project.jpg
+- La Noce — Henri Rousseau, v. 1905 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau%2C_dit_le_Douanier_-_The_Wedding_Party_-_Google_Art_Project.jpg
+- Le Repas du lapin — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_The_Rabbit%27s_Meal_%28Le_Repas_du_lapin%29_-_BF578_-_Barnes_Foundation.jpg
+- Bouquet de fleurs — Henri Rousseau, v. 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Bouquet_of_Flowers_%28Bouquet_de_fleurs%29_-_BF579_-_Barnes_Foundation.jpg
+- Le Pâturage — Henri Rousseau, 1910 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Meadowland_-_Google_Art_Project.jpg
+- Le Pont de Sèvres — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_002.jpg
+- Le Monument à Chopin au Luxembourg — Henri Rousseau, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_003.jpg
+- Le Quai d'Ivry — Henri Rousseau, 1907 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Quai_d%27Ivry_-_Google_Art_Project.jpg
+- Notre-Dame — Henri Rousseau, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Notre_Dame_-_Google_Art_Project.jpg
+- La Tour Eiffel — Henri Rousseau, 1898 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_The_Eiffel_Tower_-_98.299_-_Museum_of_Fine_Arts.jpg
+- L'Allée au parc de Saint-Cloud — Henri Rousseau, 1908 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_The_Avenue_in_the_Park_at_Saint_Cloud_-_Google_Art_Project.jpg
+- Un matin de pluie — Henri Rousseau, v. 1896 · Public domain · https://commons.wikimedia.org/wiki/File:Henri_Rousseau_-_Un_matin_de_pluie.jpg
+
+## Cubisme & couleurs
+
+Images de Wikimedia Commons, « Public domain » ou « CC0 ». Peintres morts depuis plus de 70 ans, œuvres d'avant 1931. Aucun nu.
+
+- Les Grands Chevaux bleus — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Die_gro%C3%9Fen_blauen_Pferde_1911.jpg
+- Portrait de Picasso — Juan Gris, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Portrait_of_Pablo_Picasso_-_Google_Art_Project.jpg
+- Tour Eiffel — Robert Delaunay, 1926 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay%2C_1926%2C_Tour_Eiffel%2C_oil_on_canvas%2C_169_%C3%97_86_cm%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_ville_de_Paris.jpg
+- Jeanne Hébuterne — Amedeo Modigliani, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani%2C_1919%2C_Jeanne_H%C3%A9buterne%2C_oil_on_canvas%2C_91.4_x_73_cm%2C_Metropolitan_Museum_of_Art.jpg
+- Poisson magique — Paul Klee, 1925 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee%2C_Swiss_-_Fish_Magic_-_Google_Art_Project.jpg
+- Promenade — August Macke, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Promenade_-_G_13328_-_Lenbachhaus.jpg
+- Nature morte devant une fenêtre ouverte, place Ravignan — Juan Gris, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_%28Jos%C3%A9_Victoriano_Gonz%C3%A1lez_P%C3%A9rez%29%2C_Spanish_-_Still_Life_before_an_Open_Window%2C_Place_Ravignan_-_Google_Art_Project.jpg
+- Violon et cartes à jouer sur une table — Juan Gris, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Violin_and_Playing_Cards_on_a_Table.jpg
+- Arlequin assis à la guitare — Juan Gris, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Arlequin_assis_%C3%A0_la_guitare_%281919%29.jpg
+- Guitare et pipe — Juan Gris, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Guitar_and_Pipe_-_1998.219.McD_-_Dallas_Museum_of_Art.jpg
+- Homme au café — Juan Gris, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Man_in_a_Caf%C3%A9.jpg
+- Nature morte à la nappe à carreaux — Juan Gris, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Nature_morte_%C3%A0_la_nappe_%C3%A0_carreaux.jpg
+- Pierrot à la guitare — Juan Gris, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Pierrot_%C3%A0_la_guitare_%281919%29.jpg
+- Violon et partition — Juan Gris, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:Juan_Gris_-_Still_Life_with_Violin_and_Music_Sheet_%281914%29.jpg
+- Jeune fille au corsage vert — Amedeo Modigliani, 1917 · CC0 · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani%2C_Girl_in_a_Green_Blouse%2C_1917%2C_NGA_46520.jpg
+- Gitane à l'enfant — Amedeo Modigliani, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Gypsy_Woman_with_Baby_%281919%29.jpg
+- La Femme à l'éventail — Amedeo Modigliani, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani%2C_1919%2C_Woman_with_a_Fan%2C_oil_on_canvas%2C_100_x_65_cm%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_Ville_de_Paris.jpg
+- Alice — Amedeo Modigliani, v. 1918 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Alice_-_Google_Art_Project.jpg
+- Le Jeune Apprenti — Amedeo Modigliani, 1918-1919 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_The_Young_Apprentice_-_Google_Art_Project.jpg
+- Chaïm Soutine — Amedeo Modigliani, 1917 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Chaim_Soutine_%281917%29.jpg
+- Portrait de Juan Gris — Amedeo Modigliani, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Portrait_of_Juan_Gris.jpg
+- Portrait d'une Polonaise — Amedeo Modigliani, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani%2C_Italian_-_Portrait_of_a_Polish_Woman_-_Google_Art_Project.jpg
+- Jeanne Hébuterne assise — Amedeo Modigliani, 1918 · Public domain · https://commons.wikimedia.org/wiki/File:Amedeo_Modigliani_-_Portrait_of_Jeanne_Hebuterne%2C_Seated%2C_1918_-_Google_Art_Project.jpg
+- Hommage à Blériot — Robert Delaunay, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay%2C_Hommage_%C3%A0_Bl%C3%A9riot%2C_1914.jpg
+- L'Équipe de Cardiff — Robert Delaunay, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay%2C_1913%2C_L%27%C3%89quipe_de_Cardiff%2C_oil_on_canvas%2C_326_%C3%97_208_cm%2C_Mus%C3%A9e_d%27Art_Moderne_de_la_ville_de_Paris.jpg
+- Nature morte portugaise — Robert Delaunay, 1915 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay%2C_1915_-_Nature_morte_portugaise.jpg
+- Saint-Séverin — Robert Delaunay, 1909 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Saint-S%C3%A9verin_-_Google_Art_Project.jpg
+- Manège de cochons — Robert Delaunay, 1922 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay_-_Man%C3%A8ge_de_cochons_-_1922_-_Mus%C3%A9e_national_d%27art_moderne.jpg
+- La Verseuse — Robert Delaunay, 1916 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay%2C_1916_-_La_verseuse.jpg
+- Tour Eiffel et jardin du Champ-de-Mars — Robert Delaunay, 1922 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay%2C_Tour_Eiffel_et_Jardin_du_Champ_de_Mars%2C_1922_-_Art_Talk.jpg
+- La Fenêtre — Robert Delaunay, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Robert_Delaunay-La_Fen%C3%AAtre-Mus%C3%A9e_de_Grenoble.jpg
+- Cheval bleu I — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Blaues_Pferd_I_-_G_13324_-_Lenbachhaus.jpg
+- La Tour des chevaux bleus — Franz Marc, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Der_Turm_der_blauen_Pferde_1913.jpg
+- Les Renards — Franz Marc, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_The_Foxes_-_Google_Art_Project.jpg
+- Le Tigre — Franz Marc, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Tiger_-_G_13320_-_Lenbachhaus.jpg
+- Renard bleu-noir — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Marc-blue-black_fox.jpg
+- Chien couché dans la neige — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Dog_Lying_in_the_Snow_-_Google_Art_Project.jpg
+- Chevreuils dans la neige — Franz Marc, 1911 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_019.jpg
+- Chevreuils rouges — Franz Marc, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_022.jpg
+- Le Petit Cheval bleu — Franz Marc, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Il_cavallino_blu_%281912%29.jpg
+- Vaches, rouge, vert, jaune — Franz Marc, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_K%C3%BChe%2C_rot%2C_gr%C3%BCn%2C_gelb_-_G_13140_-_Lenbachhaus.jpg
+- Trois chats — Franz Marc, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Drei_Katzen_gro%C3%9F.jpg
+- Le Moulin ensorcelé — Franz Marc, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_The_Bewitched_Mill_-_Google_Art_Project.jpg
+- Chevreuils dans la forêt — Franz Marc, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:Franz_Marc_-_Rehe_im_Walde_II_1914.jpg
+- La Boutique de chapeaux — August Macke, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Hutladen_-_G_13334_-_Lenbachhaus.jpg
+- Café turc — August Macke, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_T%C3%BCrkisches_Caf%C3%A9_-_G_13325_-_Lenbachhaus.jpg
+- Jardin zoologique — August Macke, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Zoologischer_Garten_I_-_G_13329_-_Lenbachhaus.jpg
+- Au bord du lac bleu — August Macke, 1913 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Leute_am_blauen_See_%281913%29.jpg
+- Quatre jeunes filles — August Macke, 1912-1913 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Four_Girls_-_Google_Art_Project.jpg
+- Kairouan — August Macke, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Kairouan.jpg
+- Les Jouets du petit Walter — August Macke, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Little_Walter%27s_Toys_-_Google_Art_Project.jpg
+- Notre jardin fleuri — August Macke, 1912 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_Unser_Garten_mit_bl%C3%BChenden_Rabatten_1912.jpg
+- Jardin au bord du lac de Thoune — August Macke, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:August_Macke_-_Garden_on_Lake_Thun_%28Pomegranate_Tree_and_Palm_in_the_Garden%29%2C_1914_-_Google_Art_Project.jpg
+- Ballon rouge — Paul Klee, 1922 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee%2C_1922%2C_Red_Balloon%2C_oil_on_chalk-primed_gauze%2C_mounted_on_board%2C_31.7_x_31.1_cm%2C_Solomon_R._Guggenheim_Museum.jpg
+- Senecio — Paul Klee, 1922 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee%2C_1922%2C_Senecio%2C_oil_on_gauze%2C_40.3_%C3%97_37.4_cm%2C_Kunstmuseum_Basel.jpg
+- La Pleine Lune — Paul Klee, 1919 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Vollmond_-_15249_-_Bavarian_State_Painting_Collections.jpg
+- Jardin de roses — Paul Klee, 1920 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_Rose_Garden.jpg
+- Le Départ des bateaux — Paul Klee, 1927 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Abfahrt_der_Schiffe_-_NG_22-67_-_Neue_Nationalgalerie.jpg
+- Paysage au clocher jaune — Paul Klee, 1920 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Landschaft_mit_gelbem_Kirchturm_-_14456_-_Bavarian_State_Painting_Collections.jpg
+- Paysage sévère en bleu — Paul Klee, 1917 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_Strenge_Landschaft_in_Blau_1917.jpeg
+- Angelus Novus — Paul Klee, 1920 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_~_Angelus_Novus_~_1920.jpg
+- Lieu fortifié — Paul Klee, 1914 · Public domain · https://commons.wikimedia.org/wiki/File:Paul_Klee_-_Befestigter_Ort_-_FM_216_-_Bavarian_State_Painting_Collections.jpg

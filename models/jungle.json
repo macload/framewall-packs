@@ -1,0 +1,75 @@
+{
+ "name": "Jungle",
+ "wall": "murs/09-papier-peint-feuillage.jpg",
+ "blocks": [
+  {
+   "x": 0.07,
+   "y": 0.262,
+   "w": 0.86,
+   "h": 0.262,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "matColor": "CREAM",
+    "frameWidth": 6,
+    "matWidth": 5,
+    "shape": "RECT",
+    "corner": 0,
+    "arrangement": "SINGLE",
+    "frameColor": "WALNUT",
+    "finish": "WOOD"
+   },
+   "images": [
+    "douanier-rousseau/01-surpris.jpg",
+    "douanier-rousseau/07-le-lion-ayant-faim-se-jette-sur-l-antilo.jpg",
+    "douanier-rousseau/10-foret-vierge-au-soleil-couchant.jpg",
+    "douanier-rousseau/05-foret-tropicale-avec-des-singes.jpg",
+    "douanier-rousseau/11-le-repas-du-lion.jpg",
+    "douanier-rousseau/14-combat-d-un-tigre-et-d-un-buffle.jpg",
+    "douanier-rousseau/15-combat-d-un-tigre-et-d-un-taureau.jpg",
+    "douanier-rousseau/09-la-cascade.jpg",
+    "douanier-rousseau/02-la-bohemienne-endormie.jpg"
+   ]
+  },
+  {
+   "x": 0.07,
+   "y": 0.54,
+   "w": 0.86,
+   "h": 0.27,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "matColor": "CREAM",
+    "frameWidth": 6,
+    "matWidth": 5,
+    "shape": "RECT",
+    "corner": 0,
+    "arrangement": "MIX3",
+    "frameColor": "WALNUT",
+    "finish": "WOOD"
+   },
+   "images": [
+    "douanier-rousseau/04-femme-en-rouge-dans-la-foret.jpg",
+    "douanier-rousseau/08-les-flamants.jpg",
+    "douanier-rousseau/05-foret-tropicale-avec-des-singes.jpg",
+    "douanier-rousseau/13-promenade-dans-une-foret-exotique.jpg",
+    "douanier-rousseau/10-foret-vierge-au-soleil-couchant.jpg",
+    "douanier-rousseau/09-la-cascade.jpg",
+    "douanier-rousseau/12-singes-et-perroquet-dans-la-foret-vierge.jpg",
+    "douanier-rousseau/11-le-repas-du-lion.jpg",
+    "douanier-rousseau/02-la-bohemienne-endormie.jpg",
+    "douanier-rousseau/17-un-soir-de-carnaval.jpg",
+    "douanier-rousseau/16-eclaireurs-attaques-par-un-tigre.jpg",
+    "douanier-rousseau/27-le-paturage.jpg"
+   ]
+  }
+ ]
+}

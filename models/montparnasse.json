@@ -1,0 +1,76 @@
+{
+ "name": "Montparnasse",
+ "wall": "murs/13-atelier-d-artiste.jpg",
+ "blocks": [
+  {
+   "x": 0.07,
+   "y": 0.262,
+   "w": 0.86,
+   "h": 0.262,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "matColor": "CREAM",
+    "frameWidth": 6,
+    "matWidth": 5,
+    "shape": "RECT",
+    "corner": 0,
+    "arrangement": "MIX2",
+    "frameColor": "BLACK",
+    "finish": "GLOSS"
+   },
+   "images": [
+    "cubisme-couleurs/03-tour-eiffel.jpg",
+    "cubisme-couleurs/24-hommage-a-bleriot.jpg",
+    "cubisme-couleurs/08-violon-et-cartes-a-jouer-sur-une-table.jpg",
+    "cubisme-couleurs/28-manege-de-cochons.jpg",
+    "cubisme-couleurs/11-homme-au-cafe.jpg",
+    "cubisme-couleurs/30-tour-eiffel-et-jardin-du-champ-de-mars.jpg",
+    "cubisme-couleurs/27-saint-severin.jpg",
+    "cubisme-couleurs/13-pierrot-a-la-guitare.jpg",
+    "cubisme-couleurs/31-la-fenetre.jpg",
+    "cubisme-couleurs/09-arlequin-assis-a-la-guitare.jpg"
+   ]
+  },
+  {
+   "x": 0.07,
+   "y": 0.54,
+   "w": 0.86,
+   "h": 0.225,
+   "config": {
+    "frame": "GALLERY",
+    "honeycomb": false,
+    "depth": 1,
+    "interval": 60,
+    "shuffle": true,
+    "margin": 0,
+    "matColor": "CREAM",
+    "frameWidth": 6,
+    "matWidth": 5,
+    "shape": "RECT",
+    "corner": 0,
+    "arrangement": "TRIPTYCH",
+    "frameColor": "BLACK",
+    "finish": "GLOSS"
+   },
+   "images": [
+    "cubisme-couleurs/17-la-femme-a-l-eventail.jpg",
+    "cubisme-couleurs/18-alice.jpg",
+    "cubisme-couleurs/04-jeanne-hebuterne.jpg",
+    "cubisme-couleurs/15-jeune-fille-au-corsage-vert.jpg",
+    "cubisme-couleurs/02-portrait-de-picasso.jpg",
+    "cubisme-couleurs/22-portrait-d-une-polonaise.jpg",
+    "cubisme-couleurs/23-jeanne-hebuterne-assise.jpg",
+    "cubisme-couleurs/19-le-jeune-apprenti.jpg",
+    "cubisme-couleurs/16-gitane-a-l-enfant.jpg",
+    "cubisme-couleurs/20-chaim-soutine.jpg",
+    "cubisme-couleurs/21-portrait-de-juan-gris.jpg",
+    "cubisme-couleurs/14-violon-et-partition.jpg"
+   ]
+  }
+ ]
+}

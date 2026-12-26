@@ -14,6 +14,32 @@
    "free": false
   },
   {
+   "id": "montparnasse",
+   "name": "Montparnasse",
+   "desc": "La tour Eiffel de Delaunay, et trois portraits de Modigliani dessous, en cadres noirs, sur le mur taché de peinture d'un atelier.",
+   "packs": "Cubisme & couleurs · Murs",
+   "preview": "models/montparnasse.jpg",
+   "file": "models/montparnasse.json",
+   "version": 1,
+   "free": false,
+   "name_en": "Montparnasse",
+   "desc_en": "Delaunay’s Eiffel Tower, with three Modigliani portraits below, in black frames, on the paint-stained wall of a studio.",
+   "packs_en": "Cubism & color · Walls"
+  },
+  {
+   "id": "jungle",
+   "name": "Jungle",
+   "desc": "Un tigre en grand, et dessous une promeneuse en rouge, des flamants et des singes, cadres en noyer, sur un papier peint à feuillage.",
+   "packs": "Jungles du Douanier Rousseau · Murs",
+   "preview": "models/jungle.jpg",
+   "file": "models/jungle.json",
+   "version": 1,
+   "free": false,
+   "name_en": "Jungle",
+   "desc_en": "A large tiger, and below it a woman in red, flamingos and monkeys, in walnut frames, on a foliage wallpaper.",
+   "packs_en": "Henri Rousseau’s jungles · Walls"
+  },
+  {
    "id": "jardin-anglais",
    "name": "Jardin anglais",
    "desc": "Un dragon bleu et six carreaux de céramique dans des cadres en noyer, sur un papier peint fleuri de William Morris.",

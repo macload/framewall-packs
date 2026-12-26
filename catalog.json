@@ -228,6 +228,32 @@
    "rev": 1
   },
   {
+   "id": "douanier-rousseau",
+   "name": "Jungles du Douanier Rousseau",
+   "desc": "Tigres, lions, singes et fleurs géantes : les jungles rêvées d'Henri Rousseau, avec ses rues de Paris, ses noces et ses dirigeables.",
+   "count": 34,
+   "size": 17431250,
+   "free": false,
+   "version": 1,
+   "cover": "douanier-rousseau/thumbs/04-femme-en-rouge-dans-la-foret.jpg",
+   "index": "douanier-rousseau.json",
+   "kind": "art",
+   "cats": [
+    "Peinture",
+    "Nature"
+   ],
+   "name_en": "Henri Rousseau’s jungles",
+   "desc_en": "Tigers, lions, monkeys and giant flowers: the dreamed jungles of Henri Rousseau, along with his Paris streets, weddings and airships.",
+   "cats_en": [
+    "Painting",
+    "Nature"
+   ],
+   "rev": 1,
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/douanier-rousseau-1.zip",
+   "zipBytes": 17443360,
+   "zipSha": "037144e5d809614280eba7fbeda44d08fd8b57e09d8b55eacd28301007a948c8"
+  },
+  {
    "id": "art-nouveau",
    "name": "Klimt & Mucha",
    "desc": "Le Baiser, l'or de Klimt et ses jardins, les affiches et les femmes-fleurs de Mucha : l'Art nouveau à Vienne et à Paris.",
@@ -450,6 +476,30 @@
     "Painting"
    ],
    "rev": 1
+  },
+  {
+   "id": "cubisme-couleurs",
+   "name": "Cubisme & couleurs",
+   "desc": "Juan Gris, Modigliani, Delaunay, Franz Marc, August Macke et Paul Klee : la peinture moderne de 1909 à 1927, en formes nettes et en couleurs vives.",
+   "count": 62,
+   "size": 31737227,
+   "free": false,
+   "version": 1,
+   "cover": "cubisme-couleurs/thumbs/06-promenade.jpg",
+   "index": "cubisme-couleurs.json",
+   "kind": "art",
+   "cats": [
+    "Peinture"
+   ],
+   "name_en": "Cubism & color",
+   "desc_en": "Juan Gris, Modigliani, Delaunay, Franz Marc, August Macke and Paul Klee: modern painting from 1909 to 1927, in crisp shapes and vivid colors.",
+   "cats_en": [
+    "Painting"
+   ],
+   "rev": 1,
+   "zip": "https://github.com/macload/framewall-packs/releases/download/packs/cubisme-couleurs-1.zip",
+   "zipBytes": 31758157,
+   "zipSha": "9d67d2ccb3186600fa1ca25f4713998645cf11ac699bfadbb6874f796718d7e4"
   },
   {
    "id": "hokusai-manga",
