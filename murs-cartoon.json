@@ -11,7 +11,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 92846,
   "tbytes": 9290,
-  "title_en": "Cream"
+  "title_en": "Cream",
+  "title_it": "Crema",
+  "title_de": "Creme",
+  "title_es": "Crema",
+  "title_ja": "クリーム",
+  "title_zh": "奶油"
  },
  {
   "file": "murs-cartoon/02-bleu-ciel.jpg",
@@ -25,7 +30,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 104121,
   "tbytes": 11170,
-  "title_en": "Sky Blue"
+  "title_en": "Sky Blue",
+  "title_it": "Azzurro cielo",
+  "title_de": "Himmelblau",
+  "title_es": "Azul cielo",
+  "title_ja": "スカイブルー",
+  "title_zh": "天蓝"
  },
  {
   "file": "murs-cartoon/03-jaune-pop.jpg",
@@ -39,7 +49,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 97067,
   "tbytes": 12155,
-  "title_en": "Pop Yellow"
+  "title_en": "Pop Yellow",
+  "title_it": "Giallo pop",
+  "title_de": "Pop-Gelb",
+  "title_es": "Amarillo pop",
+  "title_ja": "ポップイエロー",
+  "title_zh": "波普黄"
  },
  {
   "file": "murs-cartoon/04-pastel.jpg",
@@ -53,7 +68,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 72455,
   "tbytes": 7933,
-  "title_en": "Pastel"
+  "title_en": "Pastel",
+  "title_it": "Pastello",
+  "title_de": "Pastell",
+  "title_es": "Pastel",
+  "title_ja": "パステル",
+  "title_zh": "粉彩"
  },
  {
   "file": "murs-cartoon/05-brique.jpg",
@@ -67,7 +87,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 373483,
   "tbytes": 39909,
-  "title_en": "Brick"
+  "title_en": "Brick",
+  "title_it": "Mattoni",
+  "title_de": "Ziegel",
+  "title_es": "Ladrillo",
+  "title_ja": "レンガ",
+  "title_zh": "砖墙"
  },
  {
   "file": "murs-cartoon/06-nuit.jpg",
@@ -81,6 +106,11 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 88120,
   "tbytes": 9873,
-  "title_en": "Night"
+  "title_en": "Night",
+  "title_it": "Notte",
+  "title_de": "Nacht",
+  "title_es": "Noche",
+  "title_ja": "夜",
+  "title_zh": "夜晚"
  }
 ]

@@ -12,7 +12,17 @@
   "wikidata": "c-Archers%20%28Kyujutsu%29%20by%20Katsushika%20Hokusai%201817.",
   "bytes": 594112,
   "tbytes": 21194,
-  "title_en": "Archers"
+  "title_en": "Archers",
+  "title_it": "Arcieri",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Bogenschützen",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Arqueros",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "弓を射る人々",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "弓箭手",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/02-les-cascades.jpg",
@@ -27,7 +37,17 @@
   "wikidata": "c-Cascades%20Hokusai.jpg",
   "bytes": 391165,
   "tbytes": 23470,
-  "title_en": "Waterfalls"
+  "title_en": "Waterfalls",
+  "title_it": "Cascate",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Wasserfälle",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Cascadas",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "滝",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "瀑布",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/03-les-premiers-fusils.jpg",
@@ -42,7 +62,17 @@
   "wikidata": "c-Hokusai%201817%20First%20Guns%20in%20Japan.jpg",
   "bytes": 723021,
   "tbytes": 21398,
-  "title_en": "The First Guns"
+  "title_en": "The First Guns",
+  "title_it": "Le prime armi da fuoco",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Die ersten Feuerwaffen",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Las primeras armas de fuego",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "鉄砲の伝来",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "最早的火枪",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/04-lutteurs.jpg",
@@ -57,7 +87,17 @@
   "wikidata": "c-Hokusai%20Manga%2002.jpg",
   "bytes": 308381,
   "tbytes": 19929,
-  "title_en": "Wrestlers"
+  "title_en": "Wrestlers",
+  "title_it": "Lottatori",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Ringer",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Luchadores",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "格闘する人々",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "摔跤手",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/05-gens-bien-en-chair.jpg",
@@ -72,7 +112,17 @@
   "wikidata": "c-Hokusai%20Manga%2003.jpg",
   "bytes": 371549,
   "tbytes": 24143,
-  "title_en": "Plump People"
+  "title_en": "Plump People",
+  "title_it": "Persone grassocce",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Rundliche Leute",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Gente rolliza",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "太った人々",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "胖子百态",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/06-grimper-a-la-corde.jpg",
@@ -87,7 +137,17 @@
   "wikidata": "c-Hokusai%20sketches%20-%20hokusai%20manga%20vol6.jpg",
   "bytes": 402427,
   "tbytes": 12848,
-  "title_en": "Rope Climbing"
+  "title_en": "Rope Climbing",
+  "title_it": "Salita alla corda",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Seilklettern",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Trepando por la cuerda",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "縄登り",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "攀绳",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/07-lutteurs-de-sumo.jpg",
@@ -102,7 +162,17 @@
   "wikidata": "c-Lutteurs%20de%20s%C3%BBmo%20Hokusai%20Manga.jpg",
   "bytes": 315083,
   "tbytes": 21034,
-  "title_en": "Sumo Wrestlers"
+  "title_en": "Sumo Wrestlers",
+  "title_it": "Lottatori di sumo",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Sumoringer",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Luchadores de sumo",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "相撲取り",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "相扑力士",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/08-guerriers.jpg",
@@ -117,7 +187,17 @@
   "wikidata": "c-MET%20JIB81%2011%20d%20MM13399.jpeg",
   "bytes": 487134,
   "tbytes": 20115,
-  "title_en": "Warriors"
+  "title_en": "Warriors",
+  "title_it": "Guerrieri",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Krieger",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Guerreros",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "武者",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "武士",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/09-tigre-dans-la-neige.jpg",
@@ -132,7 +212,17 @@
   "wikidata": "c-MET%20JIB81%2014%20d2%20MM53876.jpeg",
   "bytes": 458643,
   "tbytes": 25445,
-  "title_en": "Tiger in the Snow"
+  "title_en": "Tiger in the Snow",
+  "title_it": "Tigre nella neve",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Tiger im Schnee",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Tigre en la nieve",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "雪中の虎",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "雪中虎",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/10-tigre.jpg",
@@ -147,7 +237,17 @@
   "wikidata": "c-MET%20JIB81%2014%20d3%20MM53877.jpeg",
   "bytes": 421258,
   "tbytes": 19717,
-  "title_en": "Tiger"
+  "title_en": "Tiger",
+  "title_it": "Tigre",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Tiger",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Tigre",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "虎",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "虎",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/11-la-maison-du-tir-a-l-arc.jpg",
@@ -162,7 +262,17 @@
   "wikidata": "c-MET%20JIB81%202%20d%20MM13397.jpeg",
   "bytes": 477537,
   "tbytes": 20684,
-  "title_en": "The Archery House"
+  "title_en": "The Archery House",
+  "title_it": "La casa del tiro con l’arco",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Das Haus der Bogenschützen",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "La casa de tiro con arco",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "矢場",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "射箭场",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/12-cavaliers.jpg",
@@ -177,7 +287,17 @@
   "wikidata": "c-MET%20JIB81%203%20d%20MM13396.jpeg",
   "bytes": 498070,
   "tbytes": 21446,
-  "title_en": "Horsemen"
+  "title_en": "Horsemen",
+  "title_it": "Cavalieri",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Reiter",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Jinetes",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "馬上の人々",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "骑马者",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/13-combats-au-sabre.jpg",
@@ -192,7 +312,17 @@
   "wikidata": "c-MET%20JIB81%206%20d2%20MM13403.jpeg",
   "bytes": 339548,
   "tbytes": 17160,
-  "title_en": "Sword Fights"
+  "title_en": "Sword Fights",
+  "title_it": "Combattimenti con la spada",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Schwertkämpfe",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Combates de espada",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "剣術",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "剑术对决",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/14-chevaux.jpg",
@@ -207,7 +337,17 @@
   "wikidata": "c-MET%20JIB81%206%20d6%20MM74047.jpeg",
   "bytes": 370237,
   "tbytes": 14871,
-  "title_en": "Horses"
+  "title_en": "Horses",
+  "title_it": "Cavalli",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Pferde",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Caballos",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "馬",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "马",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/15-abe-no-seimei-et-ashiya-doman.jpg",
@@ -222,7 +362,17 @@
   "wikidata": "c-Abe%20Seimei%20and%20Ashiya%20Doman%20Hokusaimanga.jpg",
   "bytes": 572266,
   "tbytes": 31327,
-  "title_en": "Abe no Seimei and Ashiya Dōman"
+  "title_en": "Abe no Seimei and Ashiya Dōman",
+  "title_it": "Abe no Seimei e Ashiya Dōman",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Abe no Seimei und Ashiya Dōman",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Abe no Seimei y Ashiya Dōman",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "安倍晴明と蘆屋道満",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "安倍晴明与芦屋道满",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/16-coup-de-vent.jpg",
@@ -237,7 +387,17 @@
   "wikidata": "c-Gust%20of%20wind.%20Manga..jpg",
   "bytes": 643633,
   "tbytes": 22601,
-  "title_en": "Gust of Wind"
+  "title_en": "Gust of Wind",
+  "title_it": "Colpo di vento",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Windstoß",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Ráfaga de viento",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "突風",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "阵风",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/17-visages.jpg",
@@ -252,7 +412,17 @@
   "wikidata": "c-Hokusai%20Manga%2005.jpg",
   "bytes": 462743,
   "tbytes": 21117,
-  "title_en": "Faces"
+  "title_en": "Faces",
+  "title_it": "Volti",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Gesichter",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Rostros",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "百面相",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "众生面孔",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/18-fantomes.jpg",
@@ -267,7 +437,17 @@
   "wikidata": "c-Hokusaimangapas.png",
   "bytes": 575640,
   "tbytes": 24654,
-  "title_en": "Ghosts"
+  "title_en": "Ghosts",
+  "title_it": "Fantasmi",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Geister",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Fantasmas",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "幽霊",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "幽灵",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/19-les-grandes-anguilles.jpg",
@@ -282,7 +462,17 @@
   "wikidata": "c-Katsushika%20Hokusai%20-%20Big%20Eels%20-%20Google%20Art%20P",
   "bytes": 434528,
   "tbytes": 17503,
-  "title_en": "Giant Eels"
+  "title_en": "Giant Eels",
+  "title_it": "Anguille giganti",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Riesenaale",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Anguilas gigantes",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "大うなぎ",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "巨鳗",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/20-scenes-de-la-vie.jpg",
@@ -297,7 +487,17 @@
   "wikidata": "c-MET%20JIB112%20d8%20MM57285.jpeg",
   "bytes": 508944,
   "tbytes": 27003,
-  "title_en": "Scenes of Life"
+  "title_en": "Scenes of Life",
+  "title_it": "Scene di vita",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Szenen aus dem Leben",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Escenas de la vida",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "暮らしの情景",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "生活场景",
+  "artist_zh": "葛饰北斋"
  },
  {
   "file": "hokusai-manga/21-creature-sous-la-lune.jpg",
@@ -312,6 +512,16 @@
   "wikidata": "c-MET%20JIB81%2014%20d1%20MM52473.jpeg",
   "bytes": 432448,
   "tbytes": 16890,
-  "title_en": "Creature under the Moon"
+  "title_en": "Creature under the Moon",
+  "title_it": "Creatura sotto la luna",
+  "artist_it": "Katsushika Hokusai",
+  "title_de": "Wesen unter dem Mond",
+  "artist_de": "Katsushika Hokusai",
+  "title_es": "Criatura bajo la luna",
+  "artist_es": "Katsushika Hokusai",
+  "title_ja": "月下の怪物",
+  "artist_ja": "葛飾北斎",
+  "title_zh": "月下异兽",
+  "artist_zh": "葛饰北斋"
  }
 ]

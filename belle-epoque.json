@@ -12,7 +12,17 @@
   "wikidata": "Q17026577",
   "bytes": 479409,
   "tbytes": 19231,
-  "title_en": "Moulin Rouge: La Goulue"
+  "title_en": "Moulin Rouge: La Goulue",
+  "title_it": "Moulin Rouge: La Goulue",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Moulin Rouge: La Goulue",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Moulin Rouge: La Goulue",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ムーラン・ルージュ、ラ・グーリュ",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "红磨坊：拉·古留",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/02-divan-japonais.jpg",
@@ -27,7 +37,17 @@
   "wikidata": "Q18758800",
   "bytes": 665350,
   "tbytes": 23372,
-  "title_en": "Divan Japonais"
+  "title_en": "Divan Japonais",
+  "title_it": "Divan Japonais",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Divan Japonais",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Divan Japonais",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ディヴァン・ジャポネ",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "日本沙发",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/03-aristide-bruant-aux-ambassadeurs.jpg",
@@ -42,7 +62,17 @@
   "wikidata": "Q3622664",
   "bytes": 122103,
   "tbytes": 15578,
-  "title_en": "Aristide Bruant at the Ambassadeurs"
+  "title_en": "Aristide Bruant at the Ambassadeurs",
+  "title_it": "Aristide Bruant agli Ambassadeurs",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Aristide Bruant im Ambassadeurs",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Aristide Bruant en los Ambassadeurs",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "アンバサドゥールのアリスティド・ブリュアン",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "大使剧院的阿里斯蒂德·布吕昂",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/04-au-moulin-rouge.jpg",
@@ -57,7 +87,17 @@
   "wikidata": "Q3607521",
   "bytes": 464447,
   "tbytes": 15162,
-  "title_en": "At the Moulin Rouge"
+  "title_en": "At the Moulin Rouge",
+  "title_it": "Al Moulin Rouge",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Im Moulin Rouge",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "En el Moulin Rouge",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ムーラン・ルージュにて",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "在红磨坊",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/05-la-danse-au-moulin-rouge.jpg",
@@ -72,7 +112,17 @@
   "wikidata": "Q3633443",
   "bytes": 565635,
   "tbytes": 19309,
-  "title_en": "The Dance at the Moulin Rouge"
+  "title_en": "The Dance at the Moulin Rouge",
+  "title_it": "Ballo al Moulin Rouge",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Der Tanz im Moulin Rouge",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Baile en el Moulin Rouge",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ムーラン・ルージュの踊り",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "红磨坊的舞蹈",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/06-la-clownesse-cha-u-kao.jpg",
@@ -87,7 +137,17 @@
   "wikidata": "Q951954",
   "bytes": 149868,
   "tbytes": 16549,
-  "title_en": "The Clowness Cha-U-Kao"
+  "title_en": "The Clowness Cha-U-Kao",
+  "title_it": "La clownessa Cha-U-Kao",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Die Clownin Cha-U-Kao",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "La payasa Cha-U-Kao",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "女道化師シャ＝ユ＝カオ",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "女小丑夏-于-高",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/07-au-cirque-fernando-l-ecuyere.jpg",
@@ -102,7 +162,17 @@
   "wikidata": "Q3607561",
   "bytes": 435827,
   "tbytes": 15891,
-  "title_en": "At the Circus Fernando, the Rider"
+  "title_en": "At the Circus Fernando, the Rider",
+  "title_it": "Al Circo Fernando, la cavallerizza",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Im Zirkus Fernando, die Kunstreiterin",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "En el circo Fernando, la amazona",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "フェルナンド・サーカスにて、曲馬師",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "费尔南多马戏团的女骑手",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/08-jane-avril-dansant.jpg",
@@ -117,7 +187,17 @@
   "wikidata": "Q17491728",
   "bytes": 335224,
   "tbytes": 12583,
-  "title_en": "Jane Avril Dancing"
+  "title_en": "Jane Avril Dancing",
+  "title_it": "Jane Avril che balla",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Jane Avril tanzend",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Jane Avril bailando",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "踊るジャンヌ・アヴリル",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "起舞的简·阿弗里尔",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/09-jane-avril-sortant-du-moulin-rouge.jpg",
@@ -132,7 +212,17 @@
   "wikidata": "Q87367872",
   "bytes": 512521,
   "tbytes": 21331,
-  "title_en": "Jane Avril Leaving the Moulin Rouge"
+  "title_en": "Jane Avril Leaving the Moulin Rouge",
+  "title_it": "Jane Avril esce dal Moulin Rouge",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Jane Avril verlässt das Moulin Rouge",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Jane Avril saliendo del Moulin Rouge",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ムーラン・ルージュを出るジャンヌ・アヴリル",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "离开红磨坊的简·阿弗里尔",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/10-la-modiste.jpg",
@@ -147,7 +237,17 @@
   "wikidata": "Q18030970",
   "bytes": 875668,
   "tbytes": 20720,
-  "title_en": "The Milliner"
+  "title_en": "The Milliner",
+  "title_it": "La modista",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Die Modistin",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "La sombrerera",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "帽子職人の女",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "制帽女工",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/11-la-blanchisseuse.jpg",
@@ -162,7 +262,17 @@
   "wikidata": "Q17429571",
   "bytes": 381252,
   "tbytes": 15084,
-  "title_en": "The Laundress"
+  "title_en": "The Laundress",
+  "title_it": "La lavandaia",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Die Wäscherin",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "La lavandera",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "洗濯女",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "洗衣女工",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/12-le-lit.jpg",
@@ -177,7 +287,17 @@
   "wikidata": "Q12015473",
   "bytes": 463717,
   "tbytes": 22112,
-  "title_en": "In Bed"
+  "title_en": "In Bed",
+  "title_it": "A letto",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Im Bett",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "En la cama",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ベッドの中で",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "床上",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/13-deux-femmes-dansant-au-moulin-rouge.jpg",
@@ -192,7 +312,17 @@
   "wikidata": "Q5831987",
   "bytes": 630094,
   "tbytes": 21905,
-  "title_en": "Two Women Dancing at the Moulin Rouge"
+  "title_en": "Two Women Dancing at the Moulin Rouge",
+  "title_it": "Due donne che ballano al Moulin Rouge",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Zwei tanzende Frauen im Moulin Rouge",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "Dos mujeres bailando en el Moulin Rouge",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ムーラン・ルージュで踊る二人の女",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "红磨坊共舞的两位女子",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/14-l-anglais-au-moulin-rouge.jpg",
@@ -207,7 +337,17 @@
   "wikidata": "Q19905264",
   "bytes": 514163,
   "tbytes": 18592,
-  "title_en": "The Englishman at the Moulin Rouge"
+  "title_en": "The Englishman at the Moulin Rouge",
+  "title_it": "L’inglese al Moulin Rouge",
+  "artist_it": "Henri de Toulouse-Lautrec",
+  "title_de": "Der Engländer im Moulin Rouge",
+  "artist_de": "Henri de Toulouse-Lautrec",
+  "title_es": "El inglés en el Moulin Rouge",
+  "artist_es": "Henri de Toulouse-Lautrec",
+  "title_ja": "ムーラン・ルージュのイギリス人",
+  "artist_ja": "アンリ・ド・トゥールーズ＝ロートレック",
+  "title_zh": "红磨坊的英国人",
+  "artist_zh": "亨利·德·图卢兹-劳特累克"
  },
  {
   "file": "belle-epoque/15-tournee-du-chat-noir.jpg",
@@ -222,7 +362,17 @@
   "wikidata": "Q3535485",
   "bytes": 288252,
   "tbytes": 17176,
-  "title_en": "Tournée du Chat Noir"
+  "title_en": "Tournée du Chat Noir",
+  "title_it": "Tournée du Chat Noir",
+  "artist_it": "Théophile Alexandre Steinlen",
+  "title_de": "Tournée du Chat Noir",
+  "artist_de": "Théophile Alexandre Steinlen",
+  "title_es": "Tournée du Chat Noir",
+  "artist_es": "Théophile Alexandre Steinlen",
+  "title_ja": "シャ・ノワール巡業",
+  "artist_ja": "テオフィル・アレクサンドル・スタンラン",
+  "title_zh": "黑猫巡演",
+  "artist_zh": "泰奥菲勒·亚历山大·斯坦伦"
  },
  {
   "file": "belle-epoque/16-chat-sur-un-fauteuil.jpg",
@@ -237,7 +387,17 @@
   "wikidata": "Q17491018",
   "bytes": 769718,
   "tbytes": 15096,
-  "title_en": "Cat on an Armchair"
+  "title_en": "Cat on an Armchair",
+  "title_it": "Gatto su una poltrona",
+  "artist_it": "Théophile Alexandre Steinlen",
+  "title_de": "Katze auf einem Sessel",
+  "artist_de": "Théophile Alexandre Steinlen",
+  "title_es": "Gato en un sillón",
+  "artist_es": "Théophile Alexandre Steinlen",
+  "title_ja": "肘掛け椅子の猫",
+  "artist_ja": "テオフィル・アレクサンドル・スタンラン",
+  "title_zh": "扶手椅上的猫",
+  "artist_zh": "泰奥菲勒·亚历山大·斯坦伦"
  },
  {
   "file": "belle-epoque/18-l-apotheose-des-chats-a-montmartre.jpg",
@@ -252,7 +412,17 @@
   "wikidata": "Q136306740",
   "bytes": 329559,
   "tbytes": 14094,
-  "title_en": "The Apotheosis of the Cats at Montmartre"
+  "title_en": "The Apotheosis of the Cats at Montmartre",
+  "title_it": "L’apoteosi dei gatti a Montmartre",
+  "artist_it": "Théophile Alexandre Steinlen",
+  "title_de": "Die Apotheose der Katzen am Montmartre",
+  "artist_de": "Théophile Alexandre Steinlen",
+  "title_es": "La apoteosis de los gatos en Montmartre",
+  "artist_es": "Théophile Alexandre Steinlen",
+  "title_ja": "モンマルトルの猫たちの礼賛",
+  "artist_ja": "テオフィル・アレクサンドル・スタンラン",
+  "title_zh": "蒙马特群猫颂",
+  "artist_zh": "泰奥菲勒·亚历山大·斯坦伦"
  },
  {
   "file": "belle-epoque/20-le-domino-jaune.jpg",
@@ -267,6 +437,16 @@
   "wikidata": "Q119617329",
   "bytes": 134590,
   "tbytes": 22533,
-  "title_en": "Le Domino Jaune"
+  "title_en": "Le Domino Jaune",
+  "title_it": "Le Domino Jaune",
+  "artist_it": "Jules Chéret",
+  "title_de": "Le Domino Jaune",
+  "artist_de": "Jules Chéret",
+  "title_es": "Le Domino Jaune",
+  "artist_es": "Jules Chéret",
+  "title_ja": "黄色いドミノ",
+  "artist_ja": "ジュール・シェレ",
+  "title_zh": "黄色多米诺",
+  "artist_zh": "朱尔·谢雷"
  }
 ]

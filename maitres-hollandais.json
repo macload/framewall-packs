@@ -12,7 +12,17 @@
   "wikidata": "Q185372",
   "bytes": 589353,
   "tbytes": 13438,
-  "title_en": "Girl with a Pearl Earring"
+  "title_en": "Girl with a Pearl Earring",
+  "title_it": "Ragazza con l’orecchino di perla",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Das Mädchen mit dem Perlenohrring",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "La joven de la perla",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "真珠の耳飾りの少女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "戴珍珠耳环的少女",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/02-la-laitiere.jpg",
@@ -27,7 +37,17 @@
   "wikidata": "Q167605",
   "bytes": 680923,
   "tbytes": 16268,
-  "title_en": "The Milkmaid"
+  "title_en": "The Milkmaid",
+  "title_it": "La lattaia",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Das Milchmädchen",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "La lechera",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "牛乳を注ぐ女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "倒牛奶的女仆",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/03-vue-de-delft.jpg",
@@ -42,7 +62,17 @@
   "wikidata": "Q523974",
   "bytes": 462603,
   "tbytes": 14321,
-  "title_en": "View of Delft"
+  "title_en": "View of Delft",
+  "title_it": "Veduta di Delft",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Ansicht von Delft",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Vista de Delft",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "デルフト眺望",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "代尔夫特风景",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/04-l-art-de-la-peinture.jpg",
@@ -57,7 +87,17 @@
   "wikidata": "Q588695",
   "bytes": 447181,
   "tbytes": 18754,
-  "title_en": "The Art of Painting"
+  "title_en": "The Art of Painting",
+  "title_it": "L’arte della pittura",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Die Malkunst",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "El arte de la pintura",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "絵画芸術",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "绘画艺术",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/05-l-astronome.jpg",
@@ -72,7 +112,17 @@
   "wikidata": "Q544315",
   "bytes": 508345,
   "tbytes": 12489,
-  "title_en": "The Astronomer"
+  "title_en": "The Astronomer",
+  "title_it": "L’astronomo",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Der Astronom",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "El astrónomo",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "天文学者",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "天文学家",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/06-le-geographe.jpg",
@@ -87,7 +137,17 @@
   "wikidata": "Q45130",
   "bytes": 390280,
   "tbytes": 17105,
-  "title_en": "The Geographer"
+  "title_en": "The Geographer",
+  "title_it": "Il geografo",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Der Geograph",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "El geógrafo",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "地理学者",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "地理学家",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/07-la-ruelle.jpg",
@@ -102,7 +162,17 @@
   "wikidata": "Q586035",
   "bytes": 637415,
   "tbytes": 19864,
-  "title_en": "The Little Street"
+  "title_en": "The Little Street",
+  "title_it": "La stradina",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Straße in Delft",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "La callejuela",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "小路",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "小街",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/08-la-femme-a-la-balance.jpg",
@@ -117,7 +187,17 @@
   "wikidata": "Q969367",
   "bytes": 502077,
   "tbytes": 13184,
-  "title_en": "Woman Holding a Balance"
+  "title_en": "Woman Holding a Balance",
+  "title_it": "Donna con una bilancia",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Die Perlenwägerin",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Mujer con balanza",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "天秤を持つ女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "持天平的女人",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/09-la-liseuse-a-la-fenetre.jpg",
@@ -132,7 +212,17 @@
   "wikidata": "Q700251",
   "bytes": 557849,
   "tbytes": 17943,
-  "title_en": "Girl Reading a Letter at an Open Window"
+  "title_en": "Girl Reading a Letter at an Open Window",
+  "title_it": "Donna che legge una lettera davanti alla finestra",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Brieflesendes Mädchen am offenen Fenster",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Muchacha leyendo una carta",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "窓辺で手紙を読む女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "窗边读信的少女",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/10-la-femme-en-bleu-lisant-une-lettre.jpg",
@@ -147,7 +237,17 @@
   "wikidata": "Q166937",
   "bytes": 386166,
   "tbytes": 11232,
-  "title_en": "Woman in Blue Reading a Letter"
+  "title_en": "Woman in Blue Reading a Letter",
+  "title_it": "Donna in azzurro che legge una lettera",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Briefleserin in Blau",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Mujer de azul leyendo una carta",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "手紙を読む青衣の女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "读信的蓝衣女子",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/11-la-lecon-de-musique.jpg",
@@ -162,7 +262,17 @@
   "wikidata": "Q2336984",
   "bytes": 655858,
   "tbytes": 20629,
-  "title_en": "The Music Lesson"
+  "title_en": "The Music Lesson",
+  "title_it": "Lezione di musica",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Die Musikstunde",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "La lección de música",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "音楽の稽古",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "音乐课",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/12-la-dentelliere.jpg",
@@ -177,7 +287,17 @@
   "wikidata": "Q1216387",
   "bytes": 568835,
   "tbytes": 18805,
-  "title_en": "The Lacemaker"
+  "title_en": "The Lacemaker",
+  "title_it": "La merlettaia",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Die Spitzenklöpplerin",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "La encajera",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "レースを編む女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "花边女工",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/13-la-lettre-d-amour.jpg",
@@ -192,7 +312,17 @@
   "wikidata": "Q735061",
   "bytes": 423473,
   "tbytes": 13403,
-  "title_en": "The Love Letter"
+  "title_en": "The Love Letter",
+  "title_it": "La lettera d’amore",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Der Liebesbrief",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "La carta de amor",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "恋文",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "情书",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/14-jeune-femme-au-collier-de-perles.jpg",
@@ -207,7 +337,17 @@
   "wikidata": "Q151143",
   "bytes": 415365,
   "tbytes": 11821,
-  "title_en": "Woman with a Pearl Necklace"
+  "title_en": "Woman with a Pearl Necklace",
+  "title_it": "Donna con collana di perle",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Junge Dame mit Perlenhalsband",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Mujer con collar de perlas",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "真珠の首飾りの女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "戴珍珠项链的女子",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/15-la-fille-au-chapeau-rouge.jpg",
@@ -222,7 +362,17 @@
   "wikidata": "Q614047",
   "bytes": 386282,
   "tbytes": 13326,
-  "title_en": "Girl with a Red Hat"
+  "title_en": "Girl with a Red Hat",
+  "title_it": "Ragazza con cappello rosso",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Das Mädchen mit dem roten Hut",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Muchacha con sombrero rojo",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "赤い帽子の女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "戴红帽的女孩",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/16-jeune-femme-a-l-aiguiere.jpg",
@@ -237,7 +387,17 @@
   "wikidata": "Q386453",
   "bytes": 531738,
   "tbytes": 17696,
-  "title_en": "Young Woman with a Water Pitcher"
+  "title_en": "Young Woman with a Water Pitcher",
+  "title_it": "Giovane donna con brocca d’acqua",
+  "artist_it": "Johannes Vermeer",
+  "title_de": "Junge Frau mit Wasserkanne",
+  "artist_de": "Johannes Vermeer",
+  "title_es": "Joven con una jarra de agua",
+  "artist_es": "Johannes Vermeer",
+  "title_ja": "水差しを持つ女",
+  "artist_ja": "ヨハネス・フェルメール",
+  "title_zh": "持水罐的年轻女子",
+  "artist_zh": "约翰内斯·维米尔"
  },
  {
   "file": "maitres-hollandais/17-la-ronde-de-nuit.jpg",
@@ -252,7 +412,17 @@
   "wikidata": "Q219831",
   "bytes": 445645,
   "tbytes": 16869,
-  "title_en": "The Night Watch"
+  "title_en": "The Night Watch",
+  "title_it": "La ronda di notte",
+  "artist_it": "Rembrandt",
+  "title_de": "Die Nachtwache",
+  "artist_de": "Rembrandt",
+  "title_es": "La ronda de noche",
+  "artist_es": "Rembrandt",
+  "title_ja": "夜警",
+  "artist_ja": "レンブラント",
+  "title_zh": "夜巡",
+  "artist_zh": "伦勃朗"
  },
  {
   "file": "maitres-hollandais/18-la-fiancee-juive.jpg",
@@ -267,7 +437,17 @@
   "wikidata": "Q766782",
   "bytes": 448484,
   "tbytes": 11863,
-  "title_en": "The Jewish Bride"
+  "title_en": "The Jewish Bride",
+  "title_it": "La sposa ebrea",
+  "artist_it": "Rembrandt",
+  "title_de": "Die Judenbraut",
+  "artist_de": "Rembrandt",
+  "title_es": "La novia judía",
+  "artist_es": "Rembrandt",
+  "title_ja": "ユダヤの花嫁",
+  "artist_ja": "レンブラント",
+  "title_zh": "犹太新娘",
+  "artist_zh": "伦勃朗"
  },
  {
   "file": "maitres-hollandais/19-la-tempete-sur-la-mer-de-galilee.jpg",
@@ -282,7 +462,17 @@
   "wikidata": "Q2246489",
   "bytes": 337480,
   "tbytes": 12605,
-  "title_en": "The Storm on the Sea of Galilee"
+  "title_en": "The Storm on the Sea of Galilee",
+  "title_it": "Cristo nella tempesta sul mare di Galilea",
+  "artist_it": "Rembrandt",
+  "title_de": "Christus im Sturm auf dem See Genezareth",
+  "artist_de": "Rembrandt",
+  "title_es": "La tormenta en el mar de Galilea",
+  "artist_es": "Rembrandt",
+  "title_ja": "ガリラヤの海の嵐",
+  "artist_ja": "レンブラント",
+  "title_zh": "加利利海上的风暴",
+  "artist_zh": "伦勃朗"
  },
  {
   "file": "maitres-hollandais/20-le-retour-du-fils-prodigue.jpg",
@@ -297,7 +487,17 @@
   "wikidata": "Q512755",
   "bytes": 367257,
   "tbytes": 11795,
-  "title_en": "The Return of the Prodigal Son"
+  "title_en": "The Return of the Prodigal Son",
+  "title_it": "Il ritorno del figliol prodigo",
+  "artist_it": "Rembrandt",
+  "title_de": "Die Rückkehr des verlorenen Sohnes",
+  "artist_de": "Rembrandt",
+  "title_es": "El regreso del hijo pródigo",
+  "artist_es": "Rembrandt",
+  "title_ja": "放蕩息子の帰還",
+  "artist_ja": "レンブラント",
+  "title_zh": "浪子回头",
+  "artist_zh": "伦勃朗"
  },
  {
   "file": "maitres-hollandais/21-le-syndic-de-la-guilde-des-drapiers.jpg",
@@ -312,7 +512,17 @@
   "wikidata": "Q1170480",
   "bytes": 347918,
   "tbytes": 11521,
-  "title_en": "The Syndics of the Drapers’ Guild"
+  "title_en": "The Syndics of the Drapers’ Guild",
+  "title_it": "I sindaci dei drappieri",
+  "artist_it": "Rembrandt",
+  "title_de": "Die Vorsteher der Tuchmacherzunft",
+  "artist_de": "Rembrandt",
+  "title_es": "Los síndicos de los pañeros",
+  "artist_es": "Rembrandt",
+  "title_ja": "織物商組合の見本調査官たち",
+  "artist_ja": "レンブラント",
+  "title_zh": "布商行会理事",
+  "artist_zh": "伦勃朗"
  },
  {
   "file": "maitres-hollandais/22-aristote-contemplant-le-buste-dhomere.jpg",
@@ -327,7 +537,17 @@
   "wikidata": "Q2404992",
   "bytes": 470209,
   "tbytes": 11583,
-  "title_en": "Aristotle with a Bust of Homer"
+  "title_en": "Aristotle with a Bust of Homer",
+  "title_it": "Aristotele con il busto di Omero",
+  "artist_it": "Rembrandt",
+  "title_de": "Aristoteles vor der Büste des Homer",
+  "artist_de": "Rembrandt",
+  "title_es": "Aristóteles con un busto de Homero",
+  "artist_es": "Rembrandt",
+  "title_ja": "ホメロスの胸像を見つめるアリストテレス",
+  "artist_ja": "レンブラント",
+  "title_zh": "亚里士多德与荷马胸像",
+  "artist_zh": "伦勃朗"
  },
  {
   "file": "maitres-hollandais/23-le-joyeux-buveur.jpg",
@@ -342,7 +562,17 @@
   "wikidata": "Q650635",
   "bytes": 484894,
   "tbytes": 14022,
-  "title_en": "The Merry Drinker"
+  "title_en": "The Merry Drinker",
+  "title_it": "L’allegro bevitore",
+  "artist_it": "Frans Hals",
+  "title_de": "Der fröhliche Trinker",
+  "artist_de": "Frans Hals",
+  "title_es": "El bebedor alegre",
+  "artist_es": "Frans Hals",
+  "title_ja": "陽気な酒飲み",
+  "artist_ja": "フランス・ハルス",
+  "title_zh": "快乐的饮酒者",
+  "artist_zh": "弗兰斯·哈尔斯"
  },
  {
   "file": "maitres-hollandais/24-le-cavalier-riant.jpg",
@@ -357,6 +587,16 @@
   "wikidata": "Q965124",
   "bytes": 446108,
   "tbytes": 14800,
-  "title_en": "The Laughing Cavalier"
+  "title_en": "The Laughing Cavalier",
+  "title_it": "Il cavaliere sorridente",
+  "artist_it": "Frans Hals",
+  "title_de": "Der lachende Kavalier",
+  "artist_de": "Frans Hals",
+  "title_es": "El caballero sonriente",
+  "artist_es": "Frans Hals",
+  "title_ja": "笑う騎士",
+  "artist_ja": "フランス・ハルス",
+  "title_zh": "微笑的骑士",
+  "artist_zh": "弗兰斯·哈尔斯"
  }
 ]

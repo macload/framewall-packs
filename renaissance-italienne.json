@@ -12,7 +12,17 @@
   "wikidata": "Q151047",
   "bytes": 531830,
   "tbytes": 20919,
-  "title_en": "The Birth of Venus"
+  "title_en": "The Birth of Venus",
+  "title_it": "La nascita di Venere",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Die Geburt der Venus",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "El nacimiento de Venus",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "ヴィーナスの誕生",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "维纳斯的诞生",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/02-le-printemps.jpg",
@@ -27,7 +37,17 @@
   "wikidata": "Q549847",
   "bytes": 719241,
   "tbytes": 24170,
-  "title_en": "Primavera"
+  "title_en": "Primavera",
+  "title_it": "La Primavera",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Primavera",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "La primavera",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "春（プリマヴェーラ）",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "春",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/03-venus-et-mars.jpg",
@@ -42,7 +62,17 @@
   "wikidata": "Q2293953",
   "bytes": 254298,
   "tbytes": 10605,
-  "title_en": "Venus and Mars"
+  "title_en": "Venus and Mars",
+  "title_it": "Venere e Marte",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Venus und Mars",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "Venus y Marte",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "ヴィーナスとマルス",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "维纳斯与马尔斯",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/04-la-madone-du-magnificat.jpg",
@@ -57,7 +87,17 @@
   "wikidata": "Q2551625",
   "bytes": 460457,
   "tbytes": 24112,
-  "title_en": "Madonna of the Magnificat"
+  "title_en": "Madonna of the Magnificat",
+  "title_it": "Madonna del Magnificat",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Madonna des Magnificat",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "La Virgen del Magníficat",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "マニフィカトの聖母",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "圣母颂",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/05-portrait-ideal-d-une-jeune-femme.jpg",
@@ -72,7 +112,17 @@
   "wikidata": "Q4373363",
   "bytes": 379357,
   "tbytes": 16007,
-  "title_en": "Idealized Portrait of a Lady"
+  "title_en": "Idealized Portrait of a Lady",
+  "title_it": "Ritratto ideale di dama",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Weibliches Idealbildnis",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "Retrato idealizado de una dama",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "婦人の理想的肖像",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "理想化的女子肖像",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/06-pallas-et-le-centaure.jpg",
@@ -87,7 +137,17 @@
   "wikidata": "Q2426058",
   "bytes": 546617,
   "tbytes": 20385,
-  "title_en": "Pallas and the Centaur"
+  "title_en": "Pallas and the Centaur",
+  "title_it": "Pallade e il centauro",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Pallas und der Kentaur",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "Palas y el centauro",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "パラスとケンタウロス",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "帕拉斯与半人马",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/07-la-nativite-mystique.jpg",
@@ -102,7 +162,17 @@
   "wikidata": "Q974674",
   "bytes": 570060,
   "tbytes": 20879,
-  "title_en": "The Mystical Nativity"
+  "title_en": "The Mystical Nativity",
+  "title_it": "La Natività mistica",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Die Mystische Geburt",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "La Natividad mística",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "神秘の降誕",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "神秘的诞生",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/08-l-adoration-des-mages.jpg",
@@ -117,7 +187,17 @@
   "wikidata": "Q488825",
   "bytes": 478786,
   "tbytes": 18813,
-  "title_en": "Adoration of the Magi"
+  "title_en": "Adoration of the Magi",
+  "title_it": "Adorazione dei Magi",
+  "artist_it": "Sandro Botticelli",
+  "title_de": "Anbetung der Könige",
+  "artist_de": "Sandro Botticelli",
+  "title_es": "La adoración de los Magos",
+  "artist_es": "Sandro Botticelli",
+  "title_ja": "東方三博士の礼拝",
+  "artist_ja": "サンドロ・ボッティチェリ",
+  "title_zh": "三博士来朝",
+  "artist_zh": "桑德罗·波提切利"
  },
  {
   "file": "renaissance-italienne/09-la-madone-sixtine.jpg",
@@ -133,7 +213,17 @@
   "bytes": 438779,
   "tbytes": 17238,
   "title_en": "Sistine Madonna",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Madonna Sistina",
+  "artist_it": "Raffaello",
+  "title_de": "Sixtinische Madonna",
+  "artist_de": "Raffael",
+  "title_es": "Madonna Sixtina",
+  "artist_es": "Rafael",
+  "title_ja": "システィーナの聖母",
+  "artist_ja": "ラファエロ",
+  "title_zh": "西斯廷圣母",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/10-la-fornarina.jpg",
@@ -149,7 +239,17 @@
   "bytes": 279751,
   "tbytes": 10900,
   "title_en": "La Fornarina",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "La Fornarina",
+  "artist_it": "Raffaello",
+  "title_de": "La Fornarina",
+  "artist_de": "Raffael",
+  "title_es": "La Fornarina",
+  "artist_es": "Rafael",
+  "title_ja": "ラ・フォルナリーナ",
+  "artist_ja": "ラファエロ",
+  "title_zh": "弗娜丽娜",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/11-la-vierge-au-chardonneret.jpg",
@@ -165,7 +265,17 @@
   "bytes": 386159,
   "tbytes": 16352,
   "title_en": "Madonna of the Goldfinch",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Madonna del Cardellino",
+  "artist_it": "Raffaello",
+  "title_de": "Madonna mit dem Stieglitz",
+  "artist_de": "Raffael",
+  "title_es": "La Virgen del jilguero",
+  "artist_es": "Rafael",
+  "title_ja": "ひわの聖母",
+  "artist_ja": "ラファエロ",
+  "title_zh": "金翅雀圣母",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/12-le-mariage-de-la-vierge.jpg",
@@ -181,7 +291,17 @@
   "bytes": 335567,
   "tbytes": 17081,
   "title_en": "The Marriage of the Virgin",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Lo sposalizio della Vergine",
+  "artist_it": "Raffaello",
+  "title_de": "Vermählung Mariä",
+  "artist_de": "Raffael",
+  "title_es": "Los desposorios de la Virgen",
+  "artist_es": "Rafael",
+  "title_ja": "聖母の結婚",
+  "artist_ja": "ラファエロ",
+  "title_zh": "圣母的婚礼",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/13-les-trois-graces.jpg",
@@ -197,7 +317,17 @@
   "bytes": 926828,
   "tbytes": 21975,
   "title_en": "The Three Graces",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Le tre Grazie",
+  "artist_it": "Raffaello",
+  "title_de": "Die drei Grazien",
+  "artist_de": "Raffael",
+  "title_es": "Las tres Gracias",
+  "artist_es": "Rafael",
+  "title_ja": "三美神",
+  "artist_ja": "ラファエロ",
+  "title_zh": "美惠三女神",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/14-la-donna-velata.jpg",
@@ -213,7 +343,17 @@
   "bytes": 389021,
   "tbytes": 14797,
   "title_en": "La donna velata",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "La velata",
+  "artist_it": "Raffaello",
+  "title_de": "La Velata",
+  "artist_de": "Raffael",
+  "title_es": "La Velata",
+  "artist_es": "Rafael",
+  "title_ja": "ラ・ヴェラータ",
+  "artist_ja": "ラファエロ",
+  "title_zh": "披纱巾的少女",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/15-la-madone-d-alba.jpg",
@@ -229,7 +369,17 @@
   "bytes": 407153,
   "tbytes": 18303,
   "title_en": "The Alba Madonna",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Madonna d’Alba",
+  "artist_it": "Raffaello",
+  "title_de": "Madonna Alba",
+  "artist_de": "Raffael",
+  "title_es": "La Madonna de Alba",
+  "artist_es": "Rafael",
+  "title_ja": "アルバの聖母",
+  "artist_ja": "ラファエロ",
+  "title_zh": "阿尔巴圣母",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/16-la-vierge-a-la-chaise.jpg",
@@ -245,7 +395,17 @@
   "bytes": 431118,
   "tbytes": 20853,
   "title_en": "Madonna della Seggiola",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Madonna della Seggiola",
+  "artist_it": "Raffaello",
+  "title_de": "Madonna della Seggiola",
+  "artist_de": "Raffael",
+  "title_es": "La Virgen de la silla",
+  "artist_es": "Rafael",
+  "title_ja": "小椅子の聖母",
+  "artist_ja": "ラファエロ",
+  "title_zh": "椅中圣母",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/17-la-belle-jardiniere.jpg",
@@ -261,7 +421,17 @@
   "bytes": 355590,
   "tbytes": 15207,
   "title_en": "La Belle Jardinière",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "La Belle Jardinière",
+  "artist_it": "Raffaello",
+  "title_de": "La Belle Jardinière",
+  "artist_de": "Raffael",
+  "title_es": "La bella jardinera",
+  "artist_es": "Rafael",
+  "title_ja": "美しき女庭師",
+  "artist_ja": "ラファエロ",
+  "title_zh": "花园中的圣母",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/18-le-songe-du-chevalier.jpg",
@@ -277,7 +447,17 @@
   "bytes": 609161,
   "tbytes": 20111,
   "title_en": "Vision of a Knight",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Sogno del cavaliere",
+  "artist_it": "Raffaello",
+  "title_de": "Der Traum des Ritters",
+  "artist_de": "Raffael",
+  "title_es": "El sueño del caballero",
+  "artist_es": "Rafael",
+  "title_ja": "騎士の夢",
+  "artist_ja": "ラファエロ",
+  "title_zh": "骑士之梦",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/19-la-dame-a-la-licorne.jpg",
@@ -293,7 +473,17 @@
   "bytes": 394105,
   "tbytes": 12639,
   "title_en": "Young Woman with Unicorn",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Dama col liocorno",
+  "artist_it": "Raffaello",
+  "title_de": "Dame mit dem Einhorn",
+  "artist_de": "Raffael",
+  "title_es": "La dama del unicornio",
+  "artist_es": "Rafael",
+  "title_ja": "一角獣を抱く貴婦人",
+  "artist_ja": "ラファエロ",
+  "title_zh": "抱独角兽的女子",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/20-autoportrait-de-raphael.jpg",
@@ -309,7 +499,17 @@
   "bytes": 333210,
   "tbytes": 8412,
   "title_en": "Self-Portrait of Raphael",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Autoritratto di Raffaello",
+  "artist_it": "Raffaello",
+  "title_de": "Selbstbildnis Raffaels",
+  "artist_de": "Raffael",
+  "title_es": "Autorretrato de Rafael",
+  "artist_es": "Rafael",
+  "title_ja": "ラファエロの自画像",
+  "artist_ja": "ラファエロ",
+  "title_zh": "拉斐尔自画像",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/21-portrait-de-baldassare-castiglione.jpg",
@@ -325,7 +525,17 @@
   "bytes": 584796,
   "tbytes": 14075,
   "title_en": "Portrait of Baldassare Castiglione",
-  "artist_en": "Raphael"
+  "artist_en": "Raphael",
+  "title_it": "Ritratto di Baldassarre Castiglione",
+  "artist_it": "Raffaello",
+  "title_de": "Bildnis des Baldassare Castiglione",
+  "artist_de": "Raffael",
+  "title_es": "Retrato de Baltasar de Castiglione",
+  "artist_es": "Rafael",
+  "title_ja": "バルダッサーレ・カスティリオーネの肖像",
+  "artist_ja": "ラファエロ",
+  "title_zh": "巴尔达萨雷·卡斯蒂廖内肖像",
+  "artist_zh": "拉斐尔"
  },
  {
   "file": "renaissance-italienne/22-tondo-doni.jpg",
@@ -341,7 +551,17 @@
   "bytes": 412306,
   "tbytes": 26568,
   "title_en": "Doni Tondo",
-  "artist_en": "Michelangelo"
+  "artist_en": "Michelangelo",
+  "title_it": "Tondo Doni",
+  "artist_it": "Michelangelo",
+  "title_de": "Tondo Doni",
+  "artist_de": "Michelangelo",
+  "title_es": "Tondo Doni",
+  "artist_es": "Miguel Ángel",
+  "title_ja": "聖家族（トンド・ドーニ）",
+  "artist_ja": "ミケランジェロ",
+  "title_zh": "圣家族",
+  "artist_zh": "米开朗基罗"
  },
  {
   "file": "renaissance-italienne/23-le-tourment-de-saint-antoine.jpg",
@@ -357,7 +577,17 @@
   "bytes": 524726,
   "tbytes": 17641,
   "title_en": "The Torment of Saint Anthony",
-  "artist_en": "Michelangelo"
+  "artist_en": "Michelangelo",
+  "title_it": "Tormento di sant’Antonio",
+  "artist_it": "Michelangelo",
+  "title_de": "Die Versuchung des heiligen Antonius",
+  "artist_de": "Michelangelo",
+  "title_es": "El tormento de san Antonio",
+  "artist_es": "Miguel Ángel",
+  "title_ja": "聖アントニウスの苦悩",
+  "artist_ja": "ミケランジェロ",
+  "title_zh": "圣安东尼的苦难",
+  "artist_zh": "米开朗基罗"
  },
  {
   "file": "renaissance-italienne/24-la-creation-d-adam.jpg",
@@ -373,6 +603,16 @@
   "bytes": 320873,
   "tbytes": 12127,
   "title_en": "The Creation of Adam",
-  "artist_en": "Michelangelo"
+  "artist_en": "Michelangelo",
+  "title_it": "Creazione di Adamo",
+  "artist_it": "Michelangelo",
+  "title_de": "Die Erschaffung Adams",
+  "artist_de": "Michelangelo",
+  "title_es": "La creación de Adán",
+  "artist_es": "Miguel Ángel",
+  "title_ja": "アダムの創造",
+  "artist_ja": "ミケランジェロ",
+  "title_zh": "创造亚当",
+  "artist_zh": "米开朗基罗"
  }
 ]

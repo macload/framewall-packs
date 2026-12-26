@@ -13,7 +13,17 @@
   "bytes": 285726,
   "tbytes": 16167,
   "title_en": "Black Square",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Quadrato nero",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Schwarzes Quadrat",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Cuadrado negro",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "黒の正方形",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "黑方块",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/02-carre-blanc-sur-fond-blanc.jpg",
@@ -29,7 +39,17 @@
   "bytes": 511453,
   "tbytes": 9715,
   "title_en": "White on White",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Bianco su bianco",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Weiß auf Weiß",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Blanco sobre blanco",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "白の上の白",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "白上白",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/03-carre-rouge.jpg",
@@ -45,7 +65,17 @@
   "bytes": 35798,
   "tbytes": 8547,
   "title_en": "Red Square",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Quadrato rosso",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Rotes Quadrat",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Cuadrado rojo",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "赤の正方形",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "红方块",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/04-composition-suprematiste.jpg",
@@ -61,7 +91,17 @@
   "bytes": 327297,
   "tbytes": 15790,
   "title_en": "Suprematist Composition",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Composizione suprematista",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Suprematistische Komposition",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Composición suprematista",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "シュプレマティスム・コンポジション",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "至上主义构成",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/05-croix-noire.jpg",
@@ -77,7 +117,17 @@
   "bytes": 56434,
   "tbytes": 10483,
   "title_en": "Black Cross",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Croce nera",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Schwarzes Kreuz",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Cruz negra",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "黒の十字",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "黑十字",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/06-cercle-noir.jpg",
@@ -93,7 +143,17 @@
   "bytes": 21515,
   "tbytes": 9962,
   "title_en": "Black Circle",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Cerchio nero",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Schwarzer Kreis",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Círculo negro",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "黒の円",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "黑圆",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/07-le-remouleur.jpg",
@@ -109,7 +169,17 @@
   "bytes": 622814,
   "tbytes": 26601,
   "title_en": "The Knife Grinder",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "L’arrotino",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Der Scherenschleifer",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "El afilador",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "研ぎ師",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "磨刀人",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/08-un-anglais-a-moscou.jpg",
@@ -125,7 +195,17 @@
   "bytes": 98760,
   "tbytes": 19898,
   "title_en": "An Englishman in Moscow",
-  "artist_en": "Kazimir Malevich"
+  "artist_en": "Kazimir Malevich",
+  "title_it": "Un inglese a Mosca",
+  "artist_it": "Kazimir Malevič",
+  "title_de": "Ein Engländer in Moskau",
+  "artist_de": "Kasimir Malewitsch",
+  "title_es": "Un inglés en Moscú",
+  "artist_es": "Kazimir Malévich",
+  "title_ja": "モスクワのイギリス人",
+  "artist_ja": "カジミール・マレーヴィチ",
+  "title_zh": "莫斯科的英国人",
+  "artist_zh": "卡济米尔·马列维奇"
  },
  {
   "file": "art-abstrait/09-arbre-rouge.jpg",
@@ -140,7 +220,17 @@
   "wikidata": "Q3818263",
   "bytes": 777168,
   "tbytes": 24314,
-  "title_en": "Red Tree"
+  "title_en": "Red Tree",
+  "title_it": "Albero rosso",
+  "artist_it": "Piet Mondrian",
+  "title_de": "Der rote Baum",
+  "artist_de": "Piet Mondrian",
+  "title_es": "El árbol rojo",
+  "artist_es": "Piet Mondrian",
+  "title_ja": "赤い木",
+  "artist_ja": "ピート・モンドリアン",
+  "title_zh": "红树",
+  "artist_zh": "皮特·蒙德里安"
  },
  {
   "file": "art-abstrait/10-arbre-argente.jpg",
@@ -155,7 +245,17 @@
   "wikidata": "Q5598238",
   "bytes": 578527,
   "tbytes": 22219,
-  "title_en": "Gray Tree"
+  "title_en": "Gray Tree",
+  "title_it": "Albero grigio",
+  "artist_it": "Piet Mondrian",
+  "title_de": "Der graue Baum",
+  "artist_de": "Piet Mondrian",
+  "title_es": "El árbol gris",
+  "artist_es": "Piet Mondrian",
+  "title_ja": "灰色の木",
+  "artist_ja": "ピート・モンドリアン",
+  "title_zh": "灰树",
+  "artist_zh": "皮特·蒙德里安"
  },
  {
   "file": "art-abstrait/11-composition-ii-en-rouge-bleu-et-jaune.jpg",
@@ -170,7 +270,17 @@
   "wikidata": "Q19609193",
   "bytes": 401087,
   "tbytes": 9003,
-  "title_en": "Composition II in Red, Blue and Yellow"
+  "title_en": "Composition II in Red, Blue and Yellow",
+  "title_it": "Composizione II in rosso, blu e giallo",
+  "artist_it": "Piet Mondrian",
+  "title_de": "Komposition II in Rot, Blau und Gelb",
+  "artist_de": "Piet Mondrian",
+  "title_es": "Composición II en rojo, azul y amarillo",
+  "artist_es": "Piet Mondrian",
+  "title_ja": "赤・青・黄のコンポジション II",
+  "artist_ja": "ピート・モンドリアン",
+  "title_zh": "红、蓝、黄的构成 II",
+  "artist_zh": "皮特·蒙德里安"
  },
  {
   "file": "art-abstrait/12-composition-10-en-noir-et-blanc.jpg",
@@ -185,7 +295,17 @@
   "wikidata": "Q19609196",
   "bytes": 445319,
   "tbytes": 21439,
-  "title_en": "Composition 10 in Black and White"
+  "title_en": "Composition 10 in Black and White",
+  "title_it": "Composizione 10 in bianco e nero",
+  "artist_it": "Piet Mondrian",
+  "title_de": "Komposition 10 in Schwarz und Weiß",
+  "artist_de": "Piet Mondrian",
+  "title_es": "Composición 10 en blanco y negro",
+  "artist_es": "Piet Mondrian",
+  "title_ja": "白と黒のコンポジション 10",
+  "artist_ja": "ピート・モンドリアン",
+  "title_zh": "黑白构成 10",
+  "artist_zh": "皮特·蒙德里安"
  },
  {
   "file": "art-abstrait/13-composition-vii.jpg",
@@ -201,7 +321,17 @@
   "bytes": 595921,
   "tbytes": 25038,
   "title_en": "Composition VII",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Composizione VII",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Komposition VII",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Composición VII",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "コンポジション VII",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "构图 VII",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/14-composition-vi.jpg",
@@ -217,7 +347,17 @@
   "bytes": 203829,
   "tbytes": 24156,
   "title_en": "Composition VI",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Composizione VI",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Komposition VI",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Composición VI",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "コンポジション VI",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "构图 VI",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/15-composition-iv.jpg",
@@ -233,7 +373,17 @@
   "bytes": 363021,
   "tbytes": 25818,
   "title_en": "Composition IV",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Composizione IV",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Komposition IV",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Composición IV",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "コンポジション IV",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "构图 IV",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/16-composition-v.jpg",
@@ -249,7 +399,17 @@
   "bytes": 428824,
   "tbytes": 23990,
   "title_en": "Composition V",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Composizione V",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Komposition V",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Composición V",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "コンポジション V",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "构图 V",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/17-le-cavalier-bleu.jpg",
@@ -265,7 +425,17 @@
   "bytes": 104253,
   "tbytes": 31245,
   "title_en": "The Blue Rider",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Il cavaliere azzurro",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Der Blaue Reiter",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "El jinete azul",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "青騎士",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "蓝骑士",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/18-sur-blanc-ii.jpg",
@@ -281,7 +451,17 @@
   "bytes": 510557,
   "tbytes": 19559,
   "title_en": "On White II",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Su bianco II",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Auf Weiß II",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Sobre blanco II",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "白の上に II",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "白之上 II",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/19-jaune-rouge-bleu.jpg",
@@ -297,7 +477,17 @@
   "bytes": 340724,
   "tbytes": 18488,
   "title_en": "Yellow-Red-Blue",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Giallo, rosso, blu",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Gelb-Rot-Blau",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Amarillo, rojo, azul",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "黄・赤・青",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "黄·红·蓝",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/20-la-vie-coloree.jpg",
@@ -313,7 +503,17 @@
   "bytes": 274284,
   "tbytes": 32267,
   "title_en": "Colorful Life",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Vita variopinta",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Das bunte Leben",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "La vida multicolor",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "多彩な生活",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "多彩的生活",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/21-composition-viii.jpg",
@@ -329,7 +529,17 @@
   "bytes": 459192,
   "tbytes": 21804,
   "title_en": "Composition VIII",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Composizione VIII",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Komposition VIII",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Composición VIII",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "コンポジション VIII",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "构图 VIII",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/22-quelques-cercles.jpg",
@@ -345,7 +555,17 @@
   "bytes": 375259,
   "tbytes": 16606,
   "title_en": "Several Circles",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Alcuni cerchi",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Einige Kreise",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Varios círculos",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "いくつかの円",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "几个圆形",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/23-dans-le-gris.jpg",
@@ -361,7 +581,17 @@
   "bytes": 564684,
   "tbytes": 23433,
   "title_en": "In Gray",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "In grigio",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Im Grau",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "En gris",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "灰色の中に",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "灰色之中",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/24-accent-en-rose.jpg",
@@ -377,7 +607,17 @@
   "bytes": 441442,
   "tbytes": 16768,
   "title_en": "Accent in Pink",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Accento in rosa",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Akzent in Rosa",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Acento en rosa",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "ピンクのアクセント",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "粉红的重音",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/25-trame-noire.jpg",
@@ -393,7 +633,17 @@
   "bytes": 363236,
   "tbytes": 24370,
   "title_en": "Black Grid",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Trama nera",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Schwarzer Raster",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Trama negra",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "黒い格子",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "黑色网格",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/26-impression-iii.jpg",
@@ -409,7 +659,17 @@
   "bytes": 556711,
   "tbytes": 21127,
   "title_en": "Impression III",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Impressione III",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Impression III",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Impresión III",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "印象 III",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "印象 III",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/27-improvisation-19.jpg",
@@ -425,7 +685,17 @@
   "bytes": 572406,
   "tbytes": 23075,
   "title_en": "Improvisation 19",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Improvvisazione 19",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Improvisation 19",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Improvisación 19",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "即興 19",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "即兴 19",
+  "artist_zh": "瓦西里·康定斯基"
  },
  {
   "file": "art-abstrait/28-tache-rouge-ii.jpg",
@@ -441,6 +711,16 @@
   "bytes": 372876,
   "tbytes": 20968,
   "title_en": "Red Spot II",
-  "artist_en": "Wassily Kandinsky"
+  "artist_en": "Wassily Kandinsky",
+  "title_it": "Macchia rossa II",
+  "artist_it": "Vasilij Kandinskij",
+  "title_de": "Roter Fleck II",
+  "artist_de": "Wassily Kandinsky",
+  "title_es": "Mancha roja II",
+  "artist_es": "Vasili Kandinsky",
+  "title_ja": "赤い斑点 II",
+  "artist_ja": "ワシリー・カンディンスキー",
+  "title_zh": "红斑 II",
+  "artist_zh": "瓦西里·康定斯基"
  }
 ]

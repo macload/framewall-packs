@@ -11,7 +11,17 @@
   "license": "Public domain",
   "title_en": "The Large Blue Horses",
   "bytes": 214286,
-  "tbytes": 14923
+  "tbytes": 14923,
+  "title_it": "I grandi cavalli azzurri",
+  "artist_it": "Franz Marc",
+  "title_de": "Die großen blauen Pferde",
+  "artist_de": "Franz Marc",
+  "title_es": "Los grandes caballos azules",
+  "artist_es": "Franz Marc",
+  "title_ja": "大きな青い馬",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "大蓝马",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/02-portrait-de-picasso.jpg",
@@ -25,7 +35,17 @@
   "license": "Public domain",
   "title_en": "Portrait of Picasso",
   "bytes": 540341,
-  "tbytes": 21052
+  "tbytes": 21052,
+  "title_it": "Ritratto di Picasso",
+  "artist_it": "Juan Gris",
+  "title_de": "Porträt von Picasso",
+  "artist_de": "Juan Gris",
+  "title_es": "Retrato de Picasso",
+  "artist_es": "Juan Gris",
+  "title_ja": "ピカソの肖像",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "毕加索肖像",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/03-tour-eiffel.jpg",
@@ -39,7 +59,17 @@
   "license": "Public domain",
   "title_en": "Eiffel Tower",
   "bytes": 338593,
-  "tbytes": 17469
+  "tbytes": 17469,
+  "title_it": "Torre Eiffel",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Eiffelturm",
+  "artist_de": "Robert Delaunay",
+  "title_es": "Torre Eiffel",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "エッフェル塔",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "埃菲尔铁塔",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/04-jeanne-hebuterne.jpg",
@@ -53,7 +83,17 @@
   "license": "Public domain",
   "title_en": "Jeanne Hébuterne",
   "bytes": 573908,
-  "tbytes": 16990
+  "tbytes": 16990,
+  "title_it": "Jeanne Hébuterne",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Jeanne Hébuterne",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Jeanne Hébuterne",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "ジャンヌ・エビュテルヌ",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "让娜·埃布特纳",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/05-poisson-magique.jpg",
@@ -67,7 +107,17 @@
   "license": "Public domain",
   "title_en": "Fish Magic",
   "bytes": 734595,
-  "tbytes": 20397
+  "tbytes": 20397,
+  "title_it": "Magia di pesci",
+  "artist_it": "Paul Klee",
+  "title_de": "Fischzauber",
+  "artist_de": "Paul Klee",
+  "title_es": "Magia de peces",
+  "artist_es": "Paul Klee",
+  "title_ja": "魚の魔術",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "鱼的魔法",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/06-promenade.jpg",
@@ -81,7 +131,17 @@
   "license": "Public domain",
   "title_en": "Promenade",
   "bytes": 553684,
-  "tbytes": 22296
+  "tbytes": 22296,
+  "title_it": "Passeggiata",
+  "artist_it": "August Macke",
+  "title_de": "Promenade",
+  "artist_de": "August Macke",
+  "title_es": "Paseo",
+  "artist_es": "August Macke",
+  "title_ja": "散歩",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "散步",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/07-nature-morte-devant-une-fenetre-ouverte-.jpg",
@@ -95,7 +155,17 @@
   "license": "Public domain",
   "title_en": "Still Life before an Open Window, Place Ravignan",
   "bytes": 529155,
-  "tbytes": 20929
+  "tbytes": 20929,
+  "title_it": "Natura morta davanti a una finestra aperta, place Ravignan",
+  "artist_it": "Juan Gris",
+  "title_de": "Stillleben vor offenem Fenster, Place Ravignan",
+  "artist_de": "Juan Gris",
+  "title_es": "Naturaleza muerta ante una ventana abierta, plaza Ravignan",
+  "artist_es": "Juan Gris",
+  "title_ja": "開いた窓の前の静物、ラヴィニャン広場",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "敞开窗前的静物，拉维尼昂广场",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/08-violon-et-cartes-a-jouer-sur-une-table.jpg",
@@ -109,7 +179,17 @@
   "license": "Public domain",
   "title_en": "Violin and Playing Cards on a Table",
   "bytes": 427485,
-  "tbytes": 16571
+  "tbytes": 16571,
+  "title_it": "Violino e carte da gioco su un tavolo",
+  "artist_it": "Juan Gris",
+  "title_de": "Geige und Spielkarten auf einem Tisch",
+  "artist_de": "Juan Gris",
+  "title_es": "Violín y naipes sobre una mesa",
+  "artist_es": "Juan Gris",
+  "title_ja": "テーブルの上のヴァイオリンとトランプ",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "桌上的小提琴与纸牌",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/09-arlequin-assis-a-la-guitare.jpg",
@@ -123,7 +203,17 @@
   "license": "Public domain",
   "title_en": "Harlequin with a Guitar",
   "bytes": 408821,
-  "tbytes": 15109
+  "tbytes": 15109,
+  "title_it": "Arlecchino con chitarra",
+  "artist_it": "Juan Gris",
+  "title_de": "Harlekin mit Gitarre",
+  "artist_de": "Juan Gris",
+  "title_es": "Arlequín con guitarra",
+  "artist_es": "Juan Gris",
+  "title_ja": "ギターを持つアルルカン",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "弹吉他的小丑",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/10-guitare-et-pipe.jpg",
@@ -137,7 +227,17 @@
   "license": "Public domain",
   "title_en": "Guitar and Pipe",
   "bytes": 807748,
-  "tbytes": 14949
+  "tbytes": 14949,
+  "title_it": "Chitarra e pipa",
+  "artist_it": "Juan Gris",
+  "title_de": "Gitarre und Pfeife",
+  "artist_de": "Juan Gris",
+  "title_es": "Guitarra y pipa",
+  "artist_es": "Juan Gris",
+  "title_ja": "ギターとパイプ",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "吉他与烟斗",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/11-homme-au-cafe.jpg",
@@ -151,7 +251,17 @@
   "license": "Public domain",
   "title_en": "Man in a Café",
   "bytes": 453913,
-  "tbytes": 18633
+  "tbytes": 18633,
+  "title_it": "Uomo al caffè",
+  "artist_it": "Juan Gris",
+  "title_de": "Mann im Café",
+  "artist_de": "Juan Gris",
+  "title_es": "Hombre en el café",
+  "artist_es": "Juan Gris",
+  "title_ja": "カフェの男",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "咖啡馆里的男人",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/12-nature-morte-a-la-nappe-a-carreaux.jpg",
@@ -165,7 +275,17 @@
   "license": "Public domain",
   "title_en": "Still Life with Checked Tablecloth",
   "bytes": 606488,
-  "tbytes": 20703
+  "tbytes": 20703,
+  "title_it": "Natura morta con tovaglia a quadri",
+  "artist_it": "Juan Gris",
+  "title_de": "Stillleben mit kariertem Tischtuch",
+  "artist_de": "Juan Gris",
+  "title_es": "Naturaleza muerta con mantel a cuadros",
+  "artist_es": "Juan Gris",
+  "title_ja": "格子柄のテーブルクロスのある静物",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "格子桌布静物",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/13-pierrot-a-la-guitare.jpg",
@@ -179,7 +299,17 @@
   "license": "Public domain",
   "title_en": "Pierrot with a Guitar",
   "bytes": 389668,
-  "tbytes": 14804
+  "tbytes": 14804,
+  "title_it": "Pierrot con chitarra",
+  "artist_it": "Juan Gris",
+  "title_de": "Pierrot mit Gitarre",
+  "artist_de": "Juan Gris",
+  "title_es": "Pierrot con guitarra",
+  "artist_es": "Juan Gris",
+  "title_ja": "ギターを持つピエロ",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "弹吉他的皮埃罗",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/14-violon-et-partition.jpg",
@@ -193,7 +323,17 @@
   "license": "Public domain",
   "title_en": "Violin and Music Sheet",
   "bytes": 401249,
-  "tbytes": 16107
+  "tbytes": 16107,
+  "title_it": "Violino e spartito",
+  "artist_it": "Juan Gris",
+  "title_de": "Geige und Notenblatt",
+  "artist_de": "Juan Gris",
+  "title_es": "Violín y partitura",
+  "artist_es": "Juan Gris",
+  "title_ja": "ヴァイオリンと楽譜",
+  "artist_ja": "フアン・グリス",
+  "title_zh": "小提琴与乐谱",
+  "artist_zh": "胡安·格里斯"
  },
  {
   "file": "cubisme-couleurs/15-jeune-fille-au-corsage-vert.jpg",
@@ -207,7 +347,17 @@
   "license": "CC0",
   "title_en": "Girl in a Green Blouse",
   "bytes": 277300,
-  "tbytes": 10441
+  "tbytes": 10441,
+  "title_it": "Ragazza con camicetta verde",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Mädchen in grüner Bluse",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Muchacha con blusa verde",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "緑のブラウスの少女",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "穿绿衬衫的女孩",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/16-gitane-a-l-enfant.jpg",
@@ -221,7 +371,17 @@
   "license": "Public domain",
   "title_en": "Gypsy Woman with Baby",
   "bytes": 421807,
-  "tbytes": 14592
+  "tbytes": 14592,
+  "title_it": "Zingara con bambino",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Zigeunerin mit Kind",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Gitana con niño",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "赤ん坊を抱くジプシーの女",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "抱婴儿的吉普赛女子",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/17-la-femme-a-l-eventail.jpg",
@@ -235,7 +395,17 @@
   "license": "Public domain",
   "title_en": "Woman with a Fan",
   "bytes": 192576,
-  "tbytes": 13937
+  "tbytes": 13937,
+  "title_it": "Donna con ventaglio",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Frau mit Fächer",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Mujer con abanico",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "扇を持つ女",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "持扇的女子",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/18-alice.jpg",
@@ -250,7 +420,22 @@
   "title_en": "Alice",
   "year_en": "c. 1918",
   "bytes": 470795,
-  "tbytes": 11655
+  "tbytes": 11655,
+  "title_it": "Alice",
+  "artist_it": "Amedeo Modigliani",
+  "year_it": "ca. 1918",
+  "title_de": "Alice",
+  "artist_de": "Amedeo Modigliani",
+  "year_de": "um 1918",
+  "title_es": "Alice",
+  "artist_es": "Amedeo Modigliani",
+  "year_es": "h. 1918",
+  "title_ja": "アリス",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "year_ja": "1918年頃",
+  "title_zh": "爱丽丝",
+  "artist_zh": "阿梅代奥·莫迪利亚尼",
+  "year_zh": "约1918年"
  },
  {
   "file": "cubisme-couleurs/19-le-jeune-apprenti.jpg",
@@ -265,7 +450,22 @@
   "title_en": "The Young Apprentice",
   "year_en": "1918–1919",
   "bytes": 448136,
-  "tbytes": 12294
+  "tbytes": 12294,
+  "title_it": "Il giovane apprendista",
+  "artist_it": "Amedeo Modigliani",
+  "year_it": "1918–1919",
+  "title_de": "Der junge Lehrling",
+  "artist_de": "Amedeo Modigliani",
+  "year_de": "1918–1919",
+  "title_es": "El joven aprendiz",
+  "artist_es": "Amedeo Modigliani",
+  "year_es": "1918–1919",
+  "title_ja": "若い見習い",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "year_ja": "1918–1919",
+  "title_zh": "年轻学徒",
+  "artist_zh": "阿梅代奥·莫迪利亚尼",
+  "year_zh": "1918–1919"
  },
  {
   "file": "cubisme-couleurs/20-chaim-soutine.jpg",
@@ -279,7 +479,17 @@
   "license": "Public domain",
   "title_en": "Chaïm Soutine",
   "bytes": 506862,
-  "tbytes": 13553
+  "tbytes": 13553,
+  "title_it": "Chaïm Soutine",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Chaïm Soutine",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Chaïm Soutine",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "シャイム・スーティン",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "柴姆·苏丁",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/21-portrait-de-juan-gris.jpg",
@@ -293,7 +503,17 @@
   "license": "Public domain",
   "title_en": "Portrait of Juan Gris",
   "bytes": 511301,
-  "tbytes": 13991
+  "tbytes": 13991,
+  "title_it": "Ritratto di Juan Gris",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Porträt von Juan Gris",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Retrato de Juan Gris",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "フアン・グリスの肖像",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "胡安·格里斯肖像",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/22-portrait-d-une-polonaise.jpg",
@@ -307,7 +527,17 @@
   "license": "Public domain",
   "title_en": "Portrait of a Polish Woman",
   "bytes": 259873,
-  "tbytes": 12242
+  "tbytes": 12242,
+  "title_it": "Ritratto di una polacca",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Porträt einer Polin",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Retrato de una polaca",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "ポーランド女性の肖像",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "波兰女子肖像",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/23-jeanne-hebuterne-assise.jpg",
@@ -321,7 +551,17 @@
   "license": "Public domain",
   "title_en": "Jeanne Hébuterne, Seated",
   "bytes": 623971,
-  "tbytes": 17205
+  "tbytes": 17205,
+  "title_it": "Jeanne Hébuterne seduta",
+  "artist_it": "Amedeo Modigliani",
+  "title_de": "Jeanne Hébuterne, sitzend",
+  "artist_de": "Amedeo Modigliani",
+  "title_es": "Jeanne Hébuterne sentada",
+  "artist_es": "Amedeo Modigliani",
+  "title_ja": "座るジャンヌ・エビュテルヌ",
+  "artist_ja": "アメデオ・モディリアーニ",
+  "title_zh": "坐着的让娜·埃布特纳",
+  "artist_zh": "阿梅代奥·莫迪利亚尼"
  },
  {
   "file": "cubisme-couleurs/24-hommage-a-bleriot.jpg",
@@ -335,7 +575,17 @@
   "license": "Public domain",
   "title_en": "Homage to Blériot",
   "bytes": 611318,
-  "tbytes": 25585
+  "tbytes": 25585,
+  "title_it": "Omaggio a Blériot",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Hommage an Blériot",
+  "artist_de": "Robert Delaunay",
+  "title_es": "Homenaje a Blériot",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "ブレリオ讃歌",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "向布莱里奥致敬",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/25-l-equipe-de-cardiff.jpg",
@@ -349,7 +599,17 @@
   "license": "Public domain",
   "title_en": "The Cardiff Team",
   "bytes": 322421,
-  "tbytes": 17806
+  "tbytes": 17806,
+  "title_it": "La squadra di Cardiff",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Die Mannschaft von Cardiff",
+  "artist_de": "Robert Delaunay",
+  "title_es": "El equipo de Cardiff",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "カーディフ・チーム",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "加的夫球队",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/26-nature-morte-portugaise.jpg",
@@ -363,7 +623,17 @@
   "license": "Public domain",
   "title_en": "Portuguese Still Life",
   "bytes": 418199,
-  "tbytes": 24337
+  "tbytes": 24337,
+  "title_it": "Natura morta portoghese",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Portugiesisches Stillleben",
+  "artist_de": "Robert Delaunay",
+  "title_es": "Naturaleza muerta portuguesa",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "ポルトガルの静物",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "葡萄牙静物",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/27-saint-severin.jpg",
@@ -377,7 +647,17 @@
   "license": "Public domain",
   "title_en": "Saint-Séverin",
   "bytes": 615338,
-  "tbytes": 18249
+  "tbytes": 18249,
+  "title_it": "Saint-Séverin",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Saint-Séverin",
+  "artist_de": "Robert Delaunay",
+  "title_es": "Saint-Séverin",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "サン＝セヴラン教会",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "圣塞弗兰教堂",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/28-manege-de-cochons.jpg",
@@ -391,7 +671,17 @@
   "license": "Public domain",
   "title_en": "Carousel of Pigs",
   "bytes": 413573,
-  "tbytes": 24204
+  "tbytes": 24204,
+  "title_it": "La giostra dei maiali",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Das Schweinekarussell",
+  "artist_de": "Robert Delaunay",
+  "title_es": "El tiovivo de los cerdos",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "豚の回転木馬",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "小猪旋转木马",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/29-la-verseuse.jpg",
@@ -405,7 +695,17 @@
   "license": "Public domain",
   "title_en": "The Pouring Woman",
   "bytes": 464242,
-  "tbytes": 25607
+  "tbytes": 25607,
+  "title_it": "La donna che versa",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Die Eingießende",
+  "artist_de": "Robert Delaunay",
+  "title_es": "La mujer que vierte",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "水を注ぐ女",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "倒水的女子",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/30-tour-eiffel-et-jardin-du-champ-de-mars.jpg",
@@ -419,7 +719,17 @@
   "license": "Public domain",
   "title_en": "Eiffel Tower and Gardens of the Champ-de-Mars",
   "bytes": 530744,
-  "tbytes": 26641
+  "tbytes": 26641,
+  "title_it": "Torre Eiffel e giardini del Campo di Marte",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Eiffelturm und Gärten des Marsfelds",
+  "artist_de": "Robert Delaunay",
+  "title_es": "Torre Eiffel y jardines del Campo de Marte",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "エッフェル塔とシャン・ド・マルス公園",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "埃菲尔铁塔与战神广场花园",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/31-la-fenetre.jpg",
@@ -433,7 +743,17 @@
   "license": "Public domain",
   "title_en": "The Window",
   "bytes": 406590,
-  "tbytes": 13202
+  "tbytes": 13202,
+  "title_it": "La finestra",
+  "artist_it": "Robert Delaunay",
+  "title_de": "Das Fenster",
+  "artist_de": "Robert Delaunay",
+  "title_es": "La ventana",
+  "artist_es": "Robert Delaunay",
+  "title_ja": "窓",
+  "artist_ja": "ロベール・ドローネー",
+  "title_zh": "窗",
+  "artist_zh": "罗贝尔·德劳内"
  },
  {
   "file": "cubisme-couleurs/32-cheval-bleu-i.jpg",
@@ -447,7 +767,17 @@
   "license": "Public domain",
   "title_en": "Blue Horse I",
   "bytes": 501991,
-  "tbytes": 17754
+  "tbytes": 17754,
+  "title_it": "Cavallo azzurro I",
+  "artist_it": "Franz Marc",
+  "title_de": "Blaues Pferd I",
+  "artist_de": "Franz Marc",
+  "title_es": "Caballo azul I",
+  "artist_es": "Franz Marc",
+  "title_ja": "青い馬 I",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "蓝马 I",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/33-la-tour-des-chevaux-bleus.jpg",
@@ -461,7 +791,17 @@
   "license": "Public domain",
   "title_en": "The Tower of Blue Horses",
   "bytes": 419569,
-  "tbytes": 19038
+  "tbytes": 19038,
+  "title_it": "La torre dei cavalli azzurri",
+  "artist_it": "Franz Marc",
+  "title_de": "Der Turm der blauen Pferde",
+  "artist_de": "Franz Marc",
+  "title_es": "La torre de los caballos azules",
+  "artist_es": "Franz Marc",
+  "title_ja": "青い馬の塔",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "蓝马之塔",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/34-les-renards.jpg",
@@ -475,7 +815,17 @@
   "license": "Public domain",
   "title_en": "The Foxes",
   "bytes": 596038,
-  "tbytes": 16845
+  "tbytes": 16845,
+  "title_it": "Le volpi",
+  "artist_it": "Franz Marc",
+  "title_de": "Die Füchse",
+  "artist_de": "Franz Marc",
+  "title_es": "Los zorros",
+  "artist_es": "Franz Marc",
+  "title_ja": "狐",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "狐狸",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/35-le-tigre.jpg",
@@ -489,7 +839,17 @@
   "license": "Public domain",
   "title_en": "The Tiger",
   "bytes": 483372,
-  "tbytes": 17843
+  "tbytes": 17843,
+  "title_it": "La tigre",
+  "artist_it": "Franz Marc",
+  "title_de": "Der Tiger",
+  "artist_de": "Franz Marc",
+  "title_es": "El tigre",
+  "artist_es": "Franz Marc",
+  "title_ja": "虎",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "老虎",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/36-renard-bleu-noir.jpg",
@@ -503,7 +863,17 @@
   "license": "Public domain",
   "title_en": "Blue-Black Fox",
   "bytes": 609057,
-  "tbytes": 16154
+  "tbytes": 16154,
+  "title_it": "Volpe blu-nera",
+  "artist_it": "Franz Marc",
+  "title_de": "Blauschwarzer Fuchs",
+  "artist_de": "Franz Marc",
+  "title_es": "Zorro azul y negro",
+  "artist_es": "Franz Marc",
+  "title_ja": "青黒い狐",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "蓝黑色的狐狸",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/37-chien-couche-dans-la-neige.jpg",
@@ -517,7 +887,17 @@
   "license": "Public domain",
   "title_en": "Dog Lying in the Snow",
   "bytes": 651714,
-  "tbytes": 13330
+  "tbytes": 13330,
+  "title_it": "Cane sdraiato nella neve",
+  "artist_it": "Franz Marc",
+  "title_de": "Liegender Hund im Schnee",
+  "artist_de": "Franz Marc",
+  "title_es": "Perro tumbado en la nieve",
+  "artist_es": "Franz Marc",
+  "title_ja": "雪の中に横たわる犬",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "卧在雪中的狗",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/38-chevreuils-dans-la-neige.jpg",
@@ -531,7 +911,17 @@
   "license": "Public domain",
   "title_en": "Deer in the Snow",
   "bytes": 235328,
-  "tbytes": 20128
+  "tbytes": 20128,
+  "title_it": "Cervi nella neve",
+  "artist_it": "Franz Marc",
+  "title_de": "Rehe im Schnee",
+  "artist_de": "Franz Marc",
+  "title_es": "Ciervos en la nieve",
+  "artist_es": "Franz Marc",
+  "title_ja": "雪の中の鹿",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "雪中的鹿",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/39-chevreuils-rouges.jpg",
@@ -545,7 +935,17 @@
   "license": "Public domain",
   "title_en": "Red Deer",
   "bytes": 430821,
-  "tbytes": 14428
+  "tbytes": 14428,
+  "title_it": "Cervi rossi",
+  "artist_it": "Franz Marc",
+  "title_de": "Rote Rehe",
+  "artist_de": "Franz Marc",
+  "title_es": "Ciervos rojos",
+  "artist_es": "Franz Marc",
+  "title_ja": "赤い鹿",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "红鹿",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/40-le-petit-cheval-bleu.jpg",
@@ -559,7 +959,17 @@
   "license": "Public domain",
   "title_en": "The Little Blue Horse",
   "bytes": 299601,
-  "tbytes": 14974
+  "tbytes": 14974,
+  "title_it": "Il piccolo cavallo azzurro",
+  "artist_it": "Franz Marc",
+  "title_de": "Das blaue Pferdchen",
+  "artist_de": "Franz Marc",
+  "title_es": "El caballito azul",
+  "artist_es": "Franz Marc",
+  "title_ja": "小さな青い馬",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "小蓝马",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/41-vaches-rouge-vert-jaune.jpg",
@@ -573,7 +983,17 @@
   "license": "Public domain",
   "title_en": "Cows, Red, Green, Yellow",
   "bytes": 420915,
-  "tbytes": 15797
+  "tbytes": 15797,
+  "title_it": "Mucche, rosso, verde, giallo",
+  "artist_it": "Franz Marc",
+  "title_de": "Kühe, rot, grün, gelb",
+  "artist_de": "Franz Marc",
+  "title_es": "Vacas, rojo, verde, amarillo",
+  "artist_es": "Franz Marc",
+  "title_ja": "牛、赤・緑・黄",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "牛：红、绿、黄",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/42-trois-chats.jpg",
@@ -587,7 +1007,17 @@
   "license": "Public domain",
   "title_en": "Three Cats",
   "bytes": 370539,
-  "tbytes": 20053
+  "tbytes": 20053,
+  "title_it": "Tre gatti",
+  "artist_it": "Franz Marc",
+  "title_de": "Drei Katzen",
+  "artist_de": "Franz Marc",
+  "title_es": "Tres gatos",
+  "artist_es": "Franz Marc",
+  "title_ja": "三匹の猫",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "三只猫",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/43-le-moulin-ensorcele.jpg",
@@ -601,7 +1031,17 @@
   "license": "Public domain",
   "title_en": "The Bewitched Mill",
   "bytes": 415506,
-  "tbytes": 18536
+  "tbytes": 18536,
+  "title_it": "Il mulino incantato",
+  "artist_it": "Franz Marc",
+  "title_de": "Die verzauberte Mühle",
+  "artist_de": "Franz Marc",
+  "title_es": "El molino encantado",
+  "artist_es": "Franz Marc",
+  "title_ja": "魔法にかけられた水車",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "被施魔法的磨坊",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/44-chevreuils-dans-la-foret.jpg",
@@ -615,7 +1055,17 @@
   "license": "Public domain",
   "title_en": "Deer in the Forest",
   "bytes": 667839,
-  "tbytes": 21098
+  "tbytes": 21098,
+  "title_it": "Cervi nella foresta",
+  "artist_it": "Franz Marc",
+  "title_de": "Rehe im Walde",
+  "artist_de": "Franz Marc",
+  "title_es": "Ciervos en el bosque",
+  "artist_es": "Franz Marc",
+  "title_ja": "森の中の鹿",
+  "artist_ja": "フランツ・マルク",
+  "title_zh": "林中的鹿",
+  "artist_zh": "弗朗茨·马尔克"
  },
  {
   "file": "cubisme-couleurs/45-la-boutique-de-chapeaux.jpg",
@@ -629,7 +1079,17 @@
   "license": "Public domain",
   "title_en": "The Hat Shop",
   "bytes": 502623,
-  "tbytes": 17421
+  "tbytes": 17421,
+  "title_it": "Il negozio di cappelli",
+  "artist_it": "August Macke",
+  "title_de": "Der Hutladen",
+  "artist_de": "August Macke",
+  "title_es": "La sombrerería",
+  "artist_es": "August Macke",
+  "title_ja": "帽子屋",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "帽子店",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/46-cafe-turc.jpg",
@@ -643,7 +1103,17 @@
   "license": "Public domain",
   "title_en": "Turkish Café",
   "bytes": 324837,
-  "tbytes": 13924
+  "tbytes": 13924,
+  "title_it": "Caffè turco",
+  "artist_it": "August Macke",
+  "title_de": "Türkisches Café",
+  "artist_de": "August Macke",
+  "title_es": "Café turco",
+  "artist_es": "August Macke",
+  "title_ja": "トルコ風カフェ",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "土耳其咖啡馆",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/47-jardin-zoologique.jpg",
@@ -657,7 +1127,17 @@
   "license": "Public domain",
   "title_en": "Zoological Garden",
   "bytes": 494733,
-  "tbytes": 20773
+  "tbytes": 20773,
+  "title_it": "Giardino zoologico",
+  "artist_it": "August Macke",
+  "title_de": "Zoologischer Garten",
+  "artist_de": "August Macke",
+  "title_es": "Jardín zoológico",
+  "artist_es": "August Macke",
+  "title_ja": "動物園",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "动物园",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/48-au-bord-du-lac-bleu.jpg",
@@ -671,7 +1151,17 @@
   "license": "Public domain",
   "title_en": "People by the Blue Lake",
   "bytes": 606216,
-  "tbytes": 17792
+  "tbytes": 17792,
+  "title_it": "Persone al lago azzurro",
+  "artist_it": "August Macke",
+  "title_de": "Leute am blauen See",
+  "artist_de": "August Macke",
+  "title_es": "Gente junto al lago azul",
+  "artist_es": "August Macke",
+  "title_ja": "青い湖畔の人々",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "蓝湖边的人们",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/49-quatre-jeunes-filles.jpg",
@@ -686,7 +1176,22 @@
   "title_en": "Four Girls",
   "year_en": "1912–1913",
   "bytes": 558504,
-  "tbytes": 20321
+  "tbytes": 20321,
+  "title_it": "Quattro ragazze",
+  "artist_it": "August Macke",
+  "year_it": "1912–1913",
+  "title_de": "Vier Mädchen",
+  "artist_de": "August Macke",
+  "year_de": "1912–1913",
+  "title_es": "Cuatro muchachas",
+  "artist_es": "August Macke",
+  "year_es": "1912–1913",
+  "title_ja": "四人の少女",
+  "artist_ja": "アウグスト・マッケ",
+  "year_ja": "1912–1913",
+  "title_zh": "四个女孩",
+  "artist_zh": "奥古斯特·马克",
+  "year_zh": "1912–1913"
  },
  {
   "file": "cubisme-couleurs/50-kairouan.jpg",
@@ -700,7 +1205,17 @@
   "license": "Public domain",
   "title_en": "Kairouan",
   "bytes": 358716,
-  "tbytes": 18839
+  "tbytes": 18839,
+  "title_it": "Kairouan",
+  "artist_it": "August Macke",
+  "title_de": "Kairouan",
+  "artist_de": "August Macke",
+  "title_es": "Kairuán",
+  "artist_es": "August Macke",
+  "title_ja": "カイルアン",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "凯鲁万",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/51-les-jouets-du-petit-walter.jpg",
@@ -714,7 +1229,17 @@
   "license": "Public domain",
   "title_en": "Little Walter’s Toys",
   "bytes": 709877,
-  "tbytes": 19685
+  "tbytes": 19685,
+  "title_it": "I giocattoli del piccolo Walter",
+  "artist_it": "August Macke",
+  "title_de": "Walterchens Spielsachen",
+  "artist_de": "August Macke",
+  "title_es": "Los juguetes del pequeño Walter",
+  "artist_es": "August Macke",
+  "title_ja": "小さなヴァルターのおもちゃ",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "小瓦尔特的玩具",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/52-notre-jardin-fleuri.jpg",
@@ -728,7 +1253,17 @@
   "license": "Public domain",
   "title_en": "Our Garden in Bloom",
   "bytes": 691749,
-  "tbytes": 24597
+  "tbytes": 24597,
+  "title_it": "Il nostro giardino in fiore",
+  "artist_it": "August Macke",
+  "title_de": "Unser blühender Garten",
+  "artist_de": "August Macke",
+  "title_es": "Nuestro jardín en flor",
+  "artist_es": "August Macke",
+  "title_ja": "花咲く我が家の庭",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "我们盛开的花园",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/53-jardin-au-bord-du-lac-de-thoune.jpg",
@@ -742,7 +1277,17 @@
   "license": "Public domain",
   "title_en": "Garden on Lake Thun",
   "bytes": 514337,
-  "tbytes": 20537
+  "tbytes": 20537,
+  "title_it": "Giardino sul lago di Thun",
+  "artist_it": "August Macke",
+  "title_de": "Garten am Thuner See",
+  "artist_de": "August Macke",
+  "title_es": "Jardín en el lago de Thun",
+  "artist_es": "August Macke",
+  "title_ja": "トゥーン湖畔の庭",
+  "artist_ja": "アウグスト・マッケ",
+  "title_zh": "图恩湖畔的花园",
+  "artist_zh": "奥古斯特·马克"
  },
  {
   "file": "cubisme-couleurs/54-ballon-rouge.jpg",
@@ -756,7 +1301,17 @@
   "license": "Public domain",
   "title_en": "Red Balloon",
   "bytes": 1088844,
-  "tbytes": 20615
+  "tbytes": 20615,
+  "title_it": "Pallone rosso",
+  "artist_it": "Paul Klee",
+  "title_de": "Roter Ballon",
+  "artist_de": "Paul Klee",
+  "title_es": "Globo rojo",
+  "artist_es": "Paul Klee",
+  "title_ja": "赤い風船",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "红气球",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/55-senecio.jpg",
@@ -770,7 +1325,17 @@
   "license": "Public domain",
   "title_en": "Senecio",
   "bytes": 598341,
-  "tbytes": 18483
+  "tbytes": 18483,
+  "title_it": "Senecio",
+  "artist_it": "Paul Klee",
+  "title_de": "Senecio",
+  "artist_de": "Paul Klee",
+  "title_es": "Senecio",
+  "artist_es": "Paul Klee",
+  "title_ja": "セネシオ（野菊）",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "塞内西奥",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/56-la-pleine-lune.jpg",
@@ -784,7 +1349,17 @@
   "license": "Public domain",
   "title_en": "The Full Moon",
   "bytes": 608661,
-  "tbytes": 18023
+  "tbytes": 18023,
+  "title_it": "La luna piena",
+  "artist_it": "Paul Klee",
+  "title_de": "Der Vollmond",
+  "artist_de": "Paul Klee",
+  "title_es": "La luna llena",
+  "artist_es": "Paul Klee",
+  "title_ja": "満月",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "满月",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/57-jardin-de-roses.jpg",
@@ -798,7 +1373,17 @@
   "license": "Public domain",
   "title_en": "Rose Garden",
   "bytes": 415999,
-  "tbytes": 25579
+  "tbytes": 25579,
+  "title_it": "Roseto",
+  "artist_it": "Paul Klee",
+  "title_de": "Rosengarten",
+  "artist_de": "Paul Klee",
+  "title_es": "Rosaleda",
+  "artist_es": "Paul Klee",
+  "title_ja": "薔薇の庭",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "玫瑰园",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/58-le-depart-des-bateaux.jpg",
@@ -812,7 +1397,17 @@
   "license": "Public domain",
   "title_en": "Departure of the Ships",
   "bytes": 638555,
-  "tbytes": 12867
+  "tbytes": 12867,
+  "title_it": "Partenza delle navi",
+  "artist_it": "Paul Klee",
+  "title_de": "Abfahrt der Schiffe",
+  "artist_de": "Paul Klee",
+  "title_es": "Partida de los barcos",
+  "artist_es": "Paul Klee",
+  "title_ja": "船の出発",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "船只启航",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/59-paysage-au-clocher-jaune.jpg",
@@ -826,7 +1421,17 @@
   "license": "Public domain",
   "title_en": "Landscape with Yellow Church Tower",
   "bytes": 908731,
-  "tbytes": 23246
+  "tbytes": 23246,
+  "title_it": "Paesaggio con campanile giallo",
+  "artist_it": "Paul Klee",
+  "title_de": "Landschaft mit gelbem Kirchturm",
+  "artist_de": "Paul Klee",
+  "title_es": "Paisaje con campanario amarillo",
+  "artist_es": "Paul Klee",
+  "title_ja": "黄色い教会塔のある風景",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "有黄色教堂塔楼的风景",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/60-paysage-severe-en-bleu.jpg",
@@ -840,7 +1445,17 @@
   "license": "Public domain",
   "title_en": "Severe Landscape in Blue",
   "bytes": 266249,
-  "tbytes": 13116
+  "tbytes": 13116,
+  "title_it": "Paesaggio severo in blu",
+  "artist_it": "Paul Klee",
+  "title_de": "Strenge Landschaft in Blau",
+  "artist_de": "Paul Klee",
+  "title_es": "Paisaje severo en azul",
+  "artist_es": "Paul Klee",
+  "title_ja": "青い厳しい風景",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "蓝色的严峻风景",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/61-angelus-novus.jpg",
@@ -854,7 +1469,17 @@
   "license": "Public domain",
   "title_en": "Angelus Novus",
   "bytes": 435263,
-  "tbytes": 19854
+  "tbytes": 19854,
+  "title_it": "Angelus Novus",
+  "artist_it": "Paul Klee",
+  "title_de": "Angelus Novus",
+  "artist_de": "Paul Klee",
+  "title_es": "Angelus Novus",
+  "artist_es": "Paul Klee",
+  "title_ja": "新しい天使",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "新天使",
+  "artist_zh": "保罗·克利"
  },
  {
   "file": "cubisme-couleurs/62-lieu-fortifie.jpg",
@@ -868,6 +1493,16 @@
   "license": "Public domain",
   "title_en": "Fortified Place",
   "bytes": 315022,
-  "tbytes": 24577
+  "tbytes": 24577,
+  "title_it": "Luogo fortificato",
+  "artist_it": "Paul Klee",
+  "title_de": "Befestigter Ort",
+  "artist_de": "Paul Klee",
+  "title_es": "Lugar fortificado",
+  "artist_es": "Paul Klee",
+  "title_ja": "要塞の地",
+  "artist_ja": "パウル・クレー",
+  "title_zh": "设防之地",
+  "artist_zh": "保罗·克利"
  }
 ]

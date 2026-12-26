@@ -13,7 +13,17 @@
   "bytes": 557223,
   "tbytes": 12293,
   "title_en": "Mona Lisa",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "La Gioconda",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Mona Lisa",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La Gioconda",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "モナ・リザ",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "蒙娜丽莎",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/02-la-dame-a-l-hermine.jpg",
@@ -29,7 +39,17 @@
   "bytes": 230471,
   "tbytes": 8410,
   "title_en": "Lady with an Ermine",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Dama con l’ermellino",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Dame mit dem Hermelin",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La dama del armiño",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "白貂を抱く貴婦人",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "抱银鼠的女子",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/03-portrait-de-ginevra-de-benci.jpg",
@@ -45,7 +65,17 @@
   "bytes": 644381,
   "tbytes": 19936,
   "title_en": "Ginevra de’ Benci",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Ginevra de’ Benci",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Ginevra de’ Benci",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Ginebra de Benci",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "ジネーヴラ・デ・ベンチ",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "吉内薇拉·班琪",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/04-la-belle-ferronniere.jpg",
@@ -61,7 +91,17 @@
   "bytes": 273732,
   "tbytes": 7888,
   "title_en": "La Belle Ferronnière",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "La Belle Ferronnière",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "La Belle Ferronnière",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La belle ferronnière",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "ラ・ベル・フェロニエール",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "美丽的费隆妮叶",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/05-la-cene.jpg",
@@ -77,7 +117,17 @@
   "bytes": 408038,
   "tbytes": 11587,
   "title_en": "The Last Supper",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "L’Ultima Cena",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Das Abendmahl",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La última cena",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "最後の晩餐",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "最后的晚餐",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/06-l-annonciation.jpg",
@@ -93,7 +143,17 @@
   "bytes": 307292,
   "tbytes": 13026,
   "title_en": "The Annunciation",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "L’Annunciazione",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Die Verkündigung",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La Anunciación",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "受胎告知",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "天使报喜",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/07-sainte-anne-la-vierge-et-l-enfant.jpg",
@@ -109,7 +169,17 @@
   "bytes": 414465,
   "tbytes": 15923,
   "title_en": "The Virgin and Child with Saint Anne",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Sant’Anna, la Vergine e il Bambino",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Anna selbdritt",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La Virgen, el Niño y santa Ana",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "聖アンナと聖母子",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "圣母子与圣安妮",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/08-la-vierge-aux-rochers.jpg",
@@ -125,7 +195,17 @@
   "bytes": 396123,
   "tbytes": 16253,
   "title_en": "Virgin of the Rocks",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "La Vergine delle rocce",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Felsgrottenmadonna",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La Virgen de las rocas",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "岩窟の聖母",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "岩间圣母",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/09-saint-jean-baptiste.jpg",
@@ -141,7 +221,17 @@
   "bytes": 325291,
   "tbytes": 8055,
   "title_en": "Saint John the Baptist",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "San Giovanni Battista",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Johannes der Täufer",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "San Juan Bautista",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "洗礼者聖ヨハネ",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "施洗者圣约翰",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/10-la-madone-benois.jpg",
@@ -157,7 +247,17 @@
   "bytes": 528854,
   "tbytes": 14300,
   "title_en": "Benois Madonna",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Madonna Benois",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Madonna Benois",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Madonna Benois",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "ブノワの聖母",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "柏诺瓦的圣母",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/11-la-madone-a-l-illet.jpg",
@@ -173,7 +273,17 @@
   "bytes": 532103,
   "tbytes": 15216,
   "title_en": "Madonna of the Carnation",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Madonna del garofano",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Madonna mit der Nelke",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La Virgen del clavel",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "カーネーションの聖母",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "康乃馨圣母",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/12-la-madone-litta.jpg",
@@ -189,7 +299,17 @@
   "bytes": 565958,
   "tbytes": 17666,
   "title_en": "Madonna Litta",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Madonna Litta",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Madonna Litta",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Madonna Litta",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "リッタの聖母",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "哺乳圣母",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/13-portrait-d-un-musicien.jpg",
@@ -205,7 +325,17 @@
   "bytes": 393316,
   "tbytes": 11584,
   "title_en": "Portrait of a Musician",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Ritratto di musico",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Bildnis eines Musikers",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Retrato de un músico",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "音楽家の肖像",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "音乐家肖像",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/15-saint-jerome.jpg",
@@ -221,7 +351,17 @@
   "bytes": 617230,
   "tbytes": 14647,
   "title_en": "Saint Jerome",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "San Girolamo",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Der heilige Hieronymus",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "San Jerónimo",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "聖ヒエロニムス",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "圣杰罗姆",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/16-la-scapigliata.jpg",
@@ -237,7 +377,17 @@
   "bytes": 649042,
   "tbytes": 18552,
   "title_en": "La Scapigliata",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "La Scapigliata",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "La Scapigliata",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "La Scapigliata",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "ほつれ髪の女",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "头发飘逸的女子",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/17-le-carton-de-sainte-anne.jpg",
@@ -253,7 +403,17 @@
   "bytes": 399553,
   "tbytes": 12464,
   "title_en": "The Burlington House Cartoon",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Cartone di Burlington House",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Burlington-House-Karton",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Cartón de Burlington House",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "聖アンナと聖母子と幼児聖ヨハネ",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "伯灵顿府草图",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "leonard-peintre/18-le-bapteme-du-christ-avec-verrocchio.jpg",
@@ -269,6 +429,16 @@
   "bytes": 589249,
   "tbytes": 22008,
   "title_en": "The Baptism of Christ (with Verrocchio)",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Battesimo di Cristo (con Verrocchio)",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Taufe Christi (mit Verrocchio)",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "El bautismo de Cristo (con Verrocchio)",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "キリストの洗礼（ヴェロッキオと共作）",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "基督受洗（与韦罗基奥合作）",
+  "artist_zh": "列奥纳多·达·芬奇"
  }
 ]

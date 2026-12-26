@@ -25,7 +25,37 @@
     "Painting",
     "Nature"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Inverno e Natale",
+   "desc_it": "Cacciatori nella neve, pattinatori, un albero illuminato, Natività: l’inverno da Bruegel a Munch, passando per Monet e Hiroshige.",
+   "cats_it": [
+    "Pittura",
+    "Natura"
+   ],
+   "name_de": "Winter & Weihnachten",
+   "desc_de": "Jäger im Schnee, Eisläufer, ein leuchtender Christbaum, Geburt Christi: der Winter von Bruegel bis Munch, über Monet und Hiroshige.",
+   "cats_de": [
+    "Malerei",
+    "Natur"
+   ],
+   "name_es": "Invierno y Navidad",
+   "desc_es": "Cazadores en la nieve, patinadores, un árbol iluminado, Natividades: el invierno de Bruegel a Munch, pasando por Monet y Hiroshige.",
+   "cats_es": [
+    "Pintura",
+    "Naturaleza"
+   ],
+   "name_ja": "冬とクリスマス",
+   "desc_ja": "雪の中の狩人、スケートをする人々、輝くツリー、キリスト降誕。ブリューゲルからモネ、広重、ムンクまでの冬。",
+   "cats_ja": [
+    "絵画",
+    "自然"
+   ],
+   "name_zh": "冬日与圣诞",
+   "desc_zh": "雪中猎人、滑冰的人们、点亮的圣诞树、耶稣诞生：从勃鲁盖尔到蒙克，途经莫奈与广重的冬天。",
+   "cats_zh": [
+    "绘画",
+    "自然"
+   ]
   },
   {
    "id": "impressionnistes",
@@ -49,7 +79,32 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Impressionisti",
+   "desc_it": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot: giardini, regate, balli e luce d’estate.",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Impressionisten",
+   "desc_de": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot: Gärten, Regatten, Tanz und Sommerlicht.",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Impresionistas",
+   "desc_es": "Monet, Renoir, Degas, Pissarro, Cézanne, Morisot: jardines, regatas, bailes y luz de verano.",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "印象派",
+   "desc_ja": "モネ、ルノワール、ドガ、ピサロ、セザンヌ、モリゾ。庭園、ヨットレース、ダンス、夏の光。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "印象派",
+   "desc_zh": "莫奈、雷诺阿、德加、毕沙罗、塞尚、莫里索：花园、帆船赛、舞会与夏日光影。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "estampes-japonaises",
@@ -75,7 +130,37 @@
     "Prints",
     "Nature"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Stampe giapponesi",
+   "desc_it": "Hokusai e Hiroshige: la Grande Onda, il Fuji Rosso, Edo sotto la neve e i ciliegi in fiore.",
+   "cats_it": [
+    "Stampe",
+    "Natura"
+   ],
+   "name_de": "Japanische Holzschnitte",
+   "desc_de": "Hokusai und Hiroshige: die Große Welle, der Rote Fuji, Edo im Schnee und unter Kirschblüten.",
+   "cats_de": [
+    "Drucke",
+    "Natur"
+   ],
+   "name_es": "Estampas japonesas",
+   "desc_es": "Hokusai e Hiroshige: la Gran Ola, el Fuji Rojo, Edo bajo la nieve y los cerezos en flor.",
+   "cats_es": [
+    "Grabados",
+    "Naturaleza"
+   ],
+   "name_ja": "浮世絵",
+   "desc_ja": "北斎と広重。大波、赤富士、雪の江戸、桜の江戸。",
+   "cats_ja": [
+    "版画",
+    "自然"
+   ],
+   "name_zh": "日本浮世绘",
+   "desc_zh": "北斋与广重：巨浪、赤富士、雪中与樱花下的江户。",
+   "cats_zh": [
+    "版画",
+    "自然"
+   ]
   },
   {
    "id": "botanique",
@@ -101,7 +186,37 @@
     "Nature",
     "Drawing"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Botanica e natura",
+   "desc_it": "Le rose di Redouté e le tavole di Ernst Haeckel: orchidee, felci, meduse, colibrì.",
+   "cats_it": [
+    "Natura",
+    "Disegno"
+   ],
+   "name_de": "Botanik & Natur",
+   "desc_de": "Redoutés Rosen und Ernst Haeckels Tafeln: Orchideen, Farne, Quallen, Kolibris.",
+   "cats_de": [
+    "Natur",
+    "Zeichnung"
+   ],
+   "name_es": "Botánica y naturaleza",
+   "desc_es": "Las rosas de Redouté y las láminas de Ernst Haeckel: orquídeas, helechos, medusas, colibríes.",
+   "cats_es": [
+    "Naturaleza",
+    "Dibujo"
+   ],
+   "name_ja": "植物と自然",
+   "desc_ja": "ルドゥーテのバラと、エルンスト・ヘッケルの図版。ラン、シダ、クラゲ、ハチドリ。",
+   "cats_ja": [
+    "自然",
+    "素描"
+   ],
+   "name_zh": "植物与自然",
+   "desc_zh": "雷杜德的玫瑰与恩斯特·海克尔的图版：兰花、蕨类、水母、蜂鸟。",
+   "cats_zh": [
+    "自然",
+    "素描"
+   ]
   },
   {
    "id": "oiseaux-audubon",
@@ -127,7 +242,37 @@
     "Nature",
     "Drawing"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Gli uccelli di Audubon",
+   "desc_it": "Fenicottero, gufo delle nevi, pulcinelle di mare, colibrì: 46 grandi tavole de Gli uccelli d’America, incise tra il 1827 e il 1838.",
+   "cats_it": [
+    "Natura",
+    "Disegno"
+   ],
+   "name_de": "Audubons Vögel",
+   "desc_de": "Flamingo, Schneeeule, Papageitaucher, Kolibris: 46 große Tafeln aus „Die Vögel Amerikas“, gestochen zwischen 1827 und 1838.",
+   "cats_de": [
+    "Natur",
+    "Zeichnung"
+   ],
+   "name_es": "Las aves de Audubon",
+   "desc_es": "Flamenco, búho nival, frailecillos, colibríes: 46 grandes láminas de Las aves de América, grabadas entre 1827 y 1838.",
+   "cats_es": [
+    "Naturaleza",
+    "Dibujo"
+   ],
+   "name_ja": "オーデュボンの鳥",
+   "desc_ja": "フラミンゴ、シロフクロウ、パフィン、ハチドリ。1827年から1838年に刷られた『アメリカの鳥類』の大型図版46点。",
+   "cats_ja": [
+    "自然",
+    "素描"
+   ],
+   "name_zh": "奥杜邦的鸟类",
+   "desc_zh": "火烈鸟、雪鸮、海鹦、蜂鸟：《美洲鸟类》中的 46 幅大型图版，刻于 1827 至 1838 年。",
+   "cats_zh": [
+    "自然",
+    "素描"
+   ]
   },
   {
    "id": "chats-chiens",
@@ -153,7 +298,37 @@
     "Painting",
     "Nature"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Gatti, cani e compagnia",
+   "desc_it": "I gatti di Steinlen e Kuniyoshi, la lepre di Dürer, i cavalli azzurri di Franz Marc e i cani che giocano a poker.",
+   "cats_it": [
+    "Pittura",
+    "Natura"
+   ],
+   "name_de": "Katzen, Hunde & Co.",
+   "desc_de": "Die Katzen von Steinlen und Kuniyoshi, Dürers Hase, Franz Marcs blaue Pferde und pokernde Hunde.",
+   "cats_de": [
+    "Malerei",
+    "Natur"
+   ],
+   "name_es": "Gatos, perros y compañía",
+   "desc_es": "Los gatos de Steinlen y Kuniyoshi, la liebre de Durero, los caballos azules de Franz Marc y los perros que juegan al póquer.",
+   "cats_es": [
+    "Pintura",
+    "Naturaleza"
+   ],
+   "name_ja": "猫、犬、仲間たち",
+   "desc_ja": "スタンランと国芳の猫、デューラーの野うさぎ、マルクの青い馬、そしてポーカーをする犬たち。",
+   "cats_ja": [
+    "絵画",
+    "自然"
+   ],
+   "name_zh": "猫、狗与伙伴们",
+   "desc_zh": "斯坦伦与国芳的猫、丢勒的野兔、弗朗茨·马尔克的蓝马，还有打扑克的狗。",
+   "cats_zh": [
+    "绘画",
+    "自然"
+   ]
   },
   {
    "id": "leonard-peintre",
@@ -177,7 +352,32 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Leonardo da Vinci",
+   "desc_it": "La Gioconda, l’Ultima Cena, la Dama con l’ermellino, la Vergine delle rocce: i dipinti del maestro del Rinascimento.",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Leonardo da Vinci",
+   "desc_de": "Mona Lisa, Das Abendmahl, Dame mit dem Hermelin, Felsgrottenmadonna: Gemälde des Meisters der Renaissance.",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Leonardo da Vinci",
+   "desc_es": "La Gioconda, La última cena, La dama del armiño, La Virgen de las rocas: los cuadros del maestro del Renacimiento.",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "レオナルド・ダ・ヴィンチ",
+   "desc_ja": "モナ・リザ、最後の晩餐、白貂を抱く貴婦人、岩窟の聖母。ルネサンスの巨匠の絵画。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "列奥纳多·达·芬奇",
+   "desc_zh": "蒙娜丽莎、最后的晚餐、抱银鼠的女子、岩间圣母：文艺复兴大师的画作。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "carnets-de-leonard",
@@ -201,7 +401,32 @@
    "cats_en": [
     "Drawing"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "I taccuini di Leonardo",
+   "desc_it": "Le invenzioni e gli studi di Leonardo: macchina volante, vite aerea, balestra gigante, Uomo vitruviano, anatomia, draghi, diluvi.",
+   "cats_it": [
+    "Disegno"
+   ],
+   "name_de": "Leonardos Notizbücher",
+   "desc_de": "Leonardos Erfindungen und Studien: Flugmaschine, Luftschraube, Riesenarmbrust, Vitruvianischer Mensch, Anatomie, Drachen, Sintfluten.",
+   "cats_de": [
+    "Zeichnung"
+   ],
+   "name_es": "Los cuadernos de Leonardo",
+   "desc_es": "Los inventos y estudios de Leonardo: máquina voladora, tornillo aéreo, ballesta gigante, Hombre de Vitruvio, anatomía, dragones, diluvios.",
+   "cats_es": [
+    "Dibujo"
+   ],
+   "name_ja": "レオナルドの手稿",
+   "desc_ja": "レオナルドの発明と研究。飛行機械、空気スクリュー、巨大な弩、ウィトルウィウス的人体図、解剖図、竜、大洪水。",
+   "cats_ja": [
+    "素描"
+   ],
+   "name_zh": "列奥纳多的手稿",
+   "desc_zh": "达·芬奇的发明与研究：飞行器、空气螺旋桨、巨弩、维特鲁威人、解剖图、龙与大洪水。",
+   "cats_zh": [
+    "素描"
+   ]
   },
   {
    "id": "van-gogh",
@@ -225,7 +450,32 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Van Gogh",
+   "desc_it": "La Notte stellata, i Girasoli, la Camera, gli Iris, i cipressi e i campi di grano della Provenza.",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Van Gogh",
+   "desc_de": "Sternennacht, Sonnenblumen, Das Schlafzimmer, Schwertlilien, die Zypressen und Weizenfelder der Provence.",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Van Gogh",
+   "desc_es": "La noche estrellada, Los girasoles, El dormitorio, Los lirios, los cipreses y los trigales de la Provenza.",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "ゴッホ",
+   "desc_ja": "星月夜、ひまわり、寝室、アイリス、プロヴァンスの糸杉と麦畑。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "梵高",
+   "desc_zh": "星月夜、向日葵、卧室、鸢尾花，普罗旺斯的丝柏与麦田。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "douanier-rousseau",
@@ -248,10 +498,40 @@
     "Painting",
     "Nature"
    ],
-   "rev": 1,
+   "rev": 2,
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/douanier-rousseau-1.zip",
    "zipBytes": 17443360,
-   "zipSha": "037144e5d809614280eba7fbeda44d08fd8b57e09d8b55eacd28301007a948c8"
+   "zipSha": "037144e5d809614280eba7fbeda44d08fd8b57e09d8b55eacd28301007a948c8",
+   "name_it": "Le giungle di Henri Rousseau",
+   "desc_it": "Tigri, leoni, scimmie e fiori giganti: le giungle sognate dal Doganiere Rousseau, con le sue strade di Parigi, i matrimoni e i dirigibili.",
+   "cats_it": [
+    "Pittura",
+    "Natura"
+   ],
+   "name_de": "Henri Rousseaus Dschungel",
+   "desc_de": "Tiger, Löwen, Affen und Riesenblumen: die geträumten Dschungel von Henri Rousseau, dazu seine Pariser Straßen, Hochzeiten und Luftschiffe.",
+   "cats_de": [
+    "Malerei",
+    "Natur"
+   ],
+   "name_es": "Las selvas de Henri Rousseau",
+   "desc_es": "Tigres, leones, monos y flores gigantes: las selvas soñadas del Aduanero Rousseau, con sus calles de París, sus bodas y sus dirigibles.",
+   "cats_es": [
+    "Pintura",
+    "Naturaleza"
+   ],
+   "name_ja": "アンリ・ルソーのジャングル",
+   "desc_ja": "トラ、ライオン、サル、巨大な花。アンリ・ルソーが夢見たジャングルと、パリの街角、婚礼、飛行船の絵。",
+   "cats_ja": [
+    "絵画",
+    "自然"
+   ],
+   "name_zh": "亨利·卢梭的丛林",
+   "desc_zh": "老虎、狮子、猴子和巨大的花朵：亨利·卢梭梦中的丛林，还有他笔下的巴黎街道、婚礼和飞艇。",
+   "cats_zh": [
+    "绘画",
+    "自然"
+   ]
   },
   {
    "id": "art-nouveau",
@@ -277,7 +557,37 @@
     "Painting",
     "Posters"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Klimt e Mucha",
+   "desc_it": "Il Bacio, gli ori e i giardini di Klimt, i manifesti e le donne-fiore di Mucha: l’Art Nouveau a Vienna e Parigi.",
+   "cats_it": [
+    "Pittura",
+    "Manifesti"
+   ],
+   "name_de": "Klimt & Mucha",
+   "desc_de": "Der Kuss, Klimts Gold und Gärten, Muchas Plakate und Blumenfrauen: Jugendstil in Wien und Paris.",
+   "cats_de": [
+    "Malerei",
+    "Plakate"
+   ],
+   "name_es": "Klimt y Mucha",
+   "desc_es": "El beso, los oros y jardines de Klimt, los carteles y las mujeres flor de Mucha: el modernismo en Viena y París.",
+   "cats_es": [
+    "Pintura",
+    "Carteles"
+   ],
+   "name_ja": "クリムトとミュシャ",
+   "desc_ja": "接吻、クリムトの黄金と庭園、ミュシャのポスターと花の女性たち。ウィーンとパリのアール・ヌーヴォー。",
+   "cats_ja": [
+    "絵画",
+    "ポスター"
+   ],
+   "name_zh": "克里姆特与穆夏",
+   "desc_zh": "吻、克里姆特的黄金与花园、穆夏的海报与花之女子：维也纳与巴黎的新艺术。",
+   "cats_zh": [
+    "绘画",
+    "海报"
+   ]
   },
   {
    "id": "william-morris",
@@ -303,7 +613,37 @@
     "Patterns",
     "Nature"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "William Morris",
+   "desc_it": "Il ladro di fragole, Rami di salice, Pimpinella: carte da parati e tessuti di Morris, i pavoni di Walter Crane e le piastrelle di William De Morgan.",
+   "cats_it": [
+    "Motivi",
+    "Natura"
+   ],
+   "name_de": "William Morris",
+   "desc_de": "Erdbeerdieb, Weidenzweige, Pimpernell: Tapeten und Stoffe von Morris, Walter Cranes Pfauen und William De Morgans Fliesen.",
+   "cats_de": [
+    "Muster",
+    "Natur"
+   ],
+   "name_es": "William Morris",
+   "desc_es": "El ladrón de fresas, Rama de sauce, Pimpinela: papeles pintados y telas de Morris, los pavos reales de Walter Crane y los azulejos de William De Morgan.",
+   "cats_es": [
+    "Motivos",
+    "Naturaleza"
+   ],
+   "name_ja": "ウィリアム・モリス",
+   "desc_ja": "いちご泥棒、柳の枝、ピンパーネル。モリスの壁紙と織物、ウォルター・クレインの孔雀、ウィリアム・ド・モーガンのタイル。",
+   "cats_ja": [
+    "模様",
+    "自然"
+   ],
+   "name_zh": "威廉·莫里斯",
+   "desc_zh": "草莓小偷、柳枝、琉璃繁缕：莫里斯的壁纸与织物、沃尔特·克兰的孔雀、威廉·德·摩根的瓷砖。",
+   "cats_zh": [
+    "图案",
+    "自然"
+   ]
   },
   {
    "id": "maitres-hollandais",
@@ -327,7 +667,32 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Maestri olandesi",
+   "desc_it": "La ragazza con l’orecchino di perla, La lattaia, La ronda di notte: Vermeer, Rembrandt e Frans Hals, la luce del Secolo d’oro.",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Holländische Meister",
+   "desc_de": "Das Mädchen mit dem Perlenohrring, Das Milchmädchen, Die Nachtwache: Vermeer, Rembrandt und Frans Hals, das Licht des Goldenen Zeitalters.",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Maestros holandeses",
+   "desc_es": "La joven de la perla, La lechera, La ronda de noche: Vermeer, Rembrandt y Frans Hals, la luz del Siglo de Oro.",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "オランダの巨匠",
+   "desc_ja": "真珠の耳飾りの少女、牛乳を注ぐ女、夜警。フェルメール、レンブラント、ハルス、黄金時代の光。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "荷兰大师",
+   "desc_zh": "戴珍珠耳环的少女、倒牛奶的女仆、夜巡：维米尔、伦勃朗与哈尔斯，黄金时代的光。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "sculptures-antiques",
@@ -351,7 +716,32 @@
    "cats_en": [
     "Sculpture"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Sculture antiche",
+   "desc_it": "La Venere di Milo, la Nike di Samotracia, il Discobolo, l’Auriga di Delfi, Nefertiti: marmi e bronzi di Grecia, Roma ed Egitto.",
+   "cats_it": [
+    "Scultura"
+   ],
+   "name_de": "Antike Skulpturen",
+   "desc_de": "Venus von Milo, Nike von Samothrake, Diskobol, Wagenlenker von Delphi, Nofretete: Marmor und Bronze aus Griechenland, Rom und Ägypten.",
+   "cats_de": [
+    "Skulptur"
+   ],
+   "name_es": "Esculturas antiguas",
+   "desc_es": "La Venus de Milo, la Victoria de Samotracia, el Discóbolo, el Auriga de Delfos, Nefertiti: mármoles y bronces de Grecia, Roma y Egipto.",
+   "cats_es": [
+    "Escultura"
+   ],
+   "name_ja": "古代彫刻",
+   "desc_ja": "ミロのヴィーナス、サモトラケのニケ、円盤投げ、デルフォイの御者、ネフェルティティ。ギリシャ、ローマ、エジプトの大理石とブロンズ。",
+   "cats_ja": [
+    "彫刻"
+   ],
+   "name_zh": "古代雕塑",
+   "desc_zh": "米洛的维纳斯、萨莫色雷斯的胜利女神、掷铁饼者、德尔斐的驭者、娜芙蒂蒂：希腊、罗马与埃及的大理石和青铜。",
+   "cats_zh": [
+    "雕塑"
+   ]
   },
   {
    "id": "enluminures",
@@ -377,7 +767,37 @@
     "Middle Ages",
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Codici miniati",
+   "desc_it": "I mesi delle Très Riches Heures, il Libro di Kells, draghi e fenici dei bestiari, cavalieri e mercanti: le più belle pagine del Medioevo.",
+   "cats_it": [
+    "Medioevo",
+    "Pittura"
+   ],
+   "name_de": "Buchmalerei",
+   "desc_de": "Die Monate der Très Riches Heures, das Book of Kells, Drachen und Phönixe aus Bestiarien, Ritter und Kaufleute: die schönsten Seiten des Mittelalters.",
+   "cats_de": [
+    "Mittelalter",
+    "Malerei"
+   ],
+   "name_es": "Manuscritos iluminados",
+   "desc_es": "Los meses de Las muy ricas horas, el Libro de Kells, dragones y fénix de los bestiarios, caballeros y mercaderes: las páginas más bellas de la Edad Media.",
+   "cats_es": [
+    "Edad Media",
+    "Pintura"
+   ],
+   "name_ja": "彩色写本",
+   "desc_ja": "いとも豪華なる時祷書の月々、ケルズの書、動物寓意譚の竜と不死鳥、騎士と商人。中世のもっとも美しいページ。",
+   "cats_ja": [
+    "中世",
+    "絵画"
+   ],
+   "name_zh": "泥金手抄本",
+   "desc_zh": "《豪华时祷书》的月份、《凯尔经》、动物寓言集中的龙与凤凰、骑士与商人：中世纪最美的书页。",
+   "cats_zh": [
+    "中世纪",
+    "绘画"
+   ]
   },
   {
    "id": "renaissance-italienne",
@@ -401,7 +821,32 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Rinascimento italiano",
+   "desc_it": "La nascita di Venere, la Primavera, la Madonna Sistina, la Creazione di Adamo: Botticelli, Raffaello e Michelangelo.",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Italienische Renaissance",
+   "desc_de": "Die Geburt der Venus, Primavera, die Sixtinische Madonna, Die Erschaffung Adams: Botticelli, Raffael und Michelangelo.",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Renacimiento italiano",
+   "desc_es": "El nacimiento de Venus, La primavera, la Madonna Sixtina, La creación de Adán: Botticelli, Rafael y Miguel Ángel.",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "イタリア・ルネサンス",
+   "desc_ja": "ヴィーナスの誕生、春、システィーナの聖母、アダムの創造。ボッティチェリ、ラファエロ、ミケランジェロ。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "意大利文艺复兴",
+   "desc_zh": "维纳斯的诞生、春、西斯廷圣母、创造亚当：波提切利、拉斐尔与米开朗基罗。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "paysages-romantiques",
@@ -427,7 +872,37 @@
     "Painting",
     "Nature"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Paesaggi romantici",
+   "desc_it": "Mari di nebbia, tempeste e campagna inglese: Caspar David Friedrich, William Turner e John Constable.",
+   "cats_it": [
+    "Pittura",
+    "Natura"
+   ],
+   "name_de": "Romantische Landschaften",
+   "desc_de": "Nebelmeere, Stürme und englisches Land: Caspar David Friedrich, William Turner und John Constable.",
+   "cats_de": [
+    "Malerei",
+    "Natur"
+   ],
+   "name_es": "Paisajes románticos",
+   "desc_es": "Mares de niebla, tormentas y campiña inglesa: Caspar David Friedrich, William Turner y John Constable.",
+   "cats_es": [
+    "Pintura",
+    "Naturaleza"
+   ],
+   "name_ja": "ロマン主義の風景",
+   "desc_ja": "雲海、嵐、イギリスの田園。フリードリヒ、ターナー、コンスタブル。",
+   "cats_ja": [
+    "絵画",
+    "自然"
+   ],
+   "name_zh": "浪漫主义风景",
+   "desc_zh": "雾海、风暴与英国乡村：弗里德里希、透纳与康斯特布尔。",
+   "cats_zh": [
+    "绘画",
+    "自然"
+   ]
   },
   {
    "id": "belle-epoque",
@@ -451,7 +926,32 @@
    "cats_en": [
     "Posters"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Manifesti della Belle Époque",
+   "desc_it": "Il Moulin Rouge, lo Chat Noir, i cabaret di Montmartre: Toulouse-Lautrec, Steinlen e Chéret.",
+   "cats_it": [
+    "Manifesti"
+   ],
+   "name_de": "Plakate der Belle Époque",
+   "desc_de": "Das Moulin Rouge, der Chat Noir, die Kabaretts von Montmartre: Toulouse-Lautrec, Steinlen und Chéret.",
+   "cats_de": [
+    "Plakate"
+   ],
+   "name_es": "Carteles de la Belle Époque",
+   "desc_es": "El Moulin Rouge, el Chat Noir, los cabarés de Montmartre: Toulouse-Lautrec, Steinlen y Chéret.",
+   "cats_es": [
+    "Carteles"
+   ],
+   "name_ja": "ベル・エポックのポスター",
+   "desc_ja": "ムーラン・ルージュ、シャ・ノワール、モンマルトルのキャバレー。ロートレック、スタンラン、シェレ。",
+   "cats_ja": [
+    "ポスター"
+   ],
+   "name_zh": "美好年代海报",
+   "desc_zh": "红磨坊、黑猫、蒙马特的歌舞厅：图卢兹-劳特累克、斯坦伦与谢雷。",
+   "cats_zh": [
+    "海报"
+   ]
   },
   {
    "id": "art-abstrait",
@@ -475,7 +975,32 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Arte astratta",
+   "desc_it": "I quadrati di Malevič, le composizioni di Mondrian, i colori di Kandinskij: gli inizi dell’astrazione (prima del 1931).",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Abstrakte Kunst",
+   "desc_de": "Malewitschs Quadrate, Mondrians Kompositionen, Kandinskys Farben: die Anfänge der Abstraktion (vor 1931).",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Arte abstracto",
+   "desc_es": "Los cuadrados de Malévich, las composiciones de Mondrian, los colores de Kandinsky: los inicios de la abstracción (antes de 1931).",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "抽象絵画",
+   "desc_ja": "マレーヴィチの正方形、モンドリアンのコンポジション、カンディンスキーの色彩。抽象のはじまり（1931年以前）。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "抽象艺术",
+   "desc_zh": "马列维奇的方块、蒙德里安的构成、康定斯基的色彩：抽象艺术的开端（1931 年以前）。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "cubisme-couleurs",
@@ -496,10 +1021,35 @@
    "cats_en": [
     "Painting"
    ],
-   "rev": 1,
+   "rev": 2,
    "zip": "https://github.com/macload/framewall-packs/releases/download/packs/cubisme-couleurs-1.zip",
    "zipBytes": 31758157,
-   "zipSha": "9d67d2ccb3186600fa1ca25f4713998645cf11ac699bfadbb6874f796718d7e4"
+   "zipSha": "9d67d2ccb3186600fa1ca25f4713998645cf11ac699bfadbb6874f796718d7e4",
+   "name_it": "Cubismo e colori",
+   "desc_it": "Juan Gris, Modigliani, Delaunay, Franz Marc, August Macke e Paul Klee: la pittura moderna dal 1909 al 1927, forme nette e colori vivi.",
+   "cats_it": [
+    "Pittura"
+   ],
+   "name_de": "Kubismus & Farbe",
+   "desc_de": "Juan Gris, Modigliani, Delaunay, Franz Marc, August Macke und Paul Klee: moderne Malerei von 1909 bis 1927 mit klaren Formen und kräftigen Farben.",
+   "cats_de": [
+    "Malerei"
+   ],
+   "name_es": "Cubismo y color",
+   "desc_es": "Juan Gris, Modigliani, Delaunay, Franz Marc, August Macke y Paul Klee: pintura moderna de 1909 a 1927, con formas nítidas y colores vivos.",
+   "cats_es": [
+    "Pintura"
+   ],
+   "name_ja": "キュビスムと色彩",
+   "desc_ja": "フアン・グリス、モディリアーニ、ドローネー、マルク、マッケ、クレー。くっきりした形と鮮やかな色の、1909年から1927年の近代絵画。",
+   "cats_ja": [
+    "絵画"
+   ],
+   "name_zh": "立体主义与色彩",
+   "desc_zh": "胡安·格里斯、莫迪利亚尼、德劳内、马尔克、马克和克利：1909 至 1927 年的现代绘画，形状清晰，色彩鲜明。",
+   "cats_zh": [
+    "绘画"
+   ]
   },
   {
    "id": "hokusai-manga",
@@ -525,7 +1075,37 @@
     "Drawing",
     "Prints"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Hokusai Manga",
+   "desc_it": "I taccuini di Hokusai (1814): lottatori, arcieri, tigri, fantasmi e scene di vita in Giappone.",
+   "cats_it": [
+    "Disegno",
+    "Stampe"
+   ],
+   "name_de": "Hokusai Manga",
+   "desc_de": "Hokusais Skizzenbücher (1814): Ringer, Bogenschützen, Tiger, Geister und Szenen aus dem Leben in Japan.",
+   "cats_de": [
+    "Zeichnung",
+    "Drucke"
+   ],
+   "name_es": "Hokusai Manga",
+   "desc_es": "Los cuadernos de Hokusai (1814): luchadores, arqueros, tigres, fantasmas y escenas de la vida en Japón.",
+   "cats_es": [
+    "Dibujo",
+    "Grabados"
+   ],
+   "name_ja": "北斎漫画",
+   "desc_ja": "北斎のスケッチ帖（1814年）。力士、弓の射手、虎、幽霊、日本の暮らしの情景。",
+   "cats_ja": [
+    "素描",
+    "版画"
+   ],
+   "name_zh": "北斋漫画",
+   "desc_zh": "北斋的速写册（1814 年）：力士、弓箭手、老虎、幽灵与日本生活场景。",
+   "cats_zh": [
+    "素描",
+    "版画"
+   ]
   },
   {
    "id": "cartes-du-ciel",
@@ -549,7 +1129,32 @@
    "cats_en": [
     "Drawing"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Mappe del cielo",
+   "desc_it": "L’atlante celeste di Andreas Cellarius (1660): costellazioni, sistemi di Copernico e Tolomeo, fasi della Luna.",
+   "cats_it": [
+    "Disegno"
+   ],
+   "name_de": "Himmelskarten",
+   "desc_de": "Der Himmelsatlas von Andreas Cellarius (1660): Sternbilder, die Systeme von Kopernikus und Ptolemäus, Mondphasen.",
+   "cats_de": [
+    "Zeichnung"
+   ],
+   "name_es": "Mapas del cielo",
+   "desc_es": "El atlas celeste de Andreas Cellarius (1660): constelaciones, los sistemas de Copérnico y Ptolomeo, las fases de la Luna.",
+   "cats_es": [
+    "Dibujo"
+   ],
+   "name_ja": "天球図",
+   "desc_ja": "アンドレアス・セラリウスの天球図譜（1660年）。星座、コペルニクスとプトレマイオスの体系、月の満ち欠け。",
+   "cats_ja": [
+    "素描"
+   ],
+   "name_zh": "天体图",
+   "desc_zh": "安德烈亚斯·塞拉里乌斯的天图集（1660 年）：星座、哥白尼与托勒密体系、月相。",
+   "cats_zh": [
+    "素描"
+   ]
   },
   {
    "id": "esprit-anime",
@@ -574,7 +1179,32 @@
    "cats_en": [
     "Illustration"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Spirito anime",
+   "desc_it": "Vicoli sotto la pioggia, un minimarket di notte, treni al tramonto, ciliegi: scenari nello stile dell’animazione giapponese, senza personaggi.",
+   "cats_it": [
+    "Illustrazione"
+   ],
+   "name_de": "Anime-Stimmung",
+   "desc_de": "Gassen im Regen, ein Konbini bei Nacht, Züge im Abendrot, Kirschbäume: Kulissen mit der Stimmung japanischer Animation, ohne Figuren.",
+   "cats_de": [
+    "Illustration"
+   ],
+   "name_es": "Espíritu anime",
+   "desc_es": "Callejuelas bajo la lluvia, una tienda de noche, trenes al atardecer, cerezos: escenarios con el aire de la animación japonesa, sin personajes.",
+   "cats_es": [
+    "Ilustración"
+   ],
+   "name_ja": "アニメの情景",
+   "desc_ja": "雨の路地、夜のコンビニ、夕暮れの電車、桜。人物のいない、日本のアニメのような風景。",
+   "cats_ja": [
+    "イラスト"
+   ],
+   "name_zh": "动漫风景",
+   "desc_zh": "雨中小巷、夜晚的便利店、夕阳下的电车、樱花树：带有日本动画氛围的场景，没有人物。",
+   "cats_zh": [
+    "插画"
+   ]
   },
   {
    "id": "affiches-de-films",
@@ -601,7 +1231,37 @@
     "Posters",
     "Illustration"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Locandine di film immaginari",
+   "desc_it": "Noir, western, mostro gigante, fantascienza anni ’50, giallo, space opera… Locandine rétro di film che non esistono.",
+   "cats_it": [
+    "Manifesti",
+    "Illustrazione"
+   ],
+   "name_de": "Erfundene Filmplakate",
+   "desc_de": "Film noir, Western, Riesenmonster, 50er-Science-Fiction, Giallo, Space Opera… Retroplakate für Filme, die es nicht gibt.",
+   "cats_de": [
+    "Plakate",
+    "Illustration"
+   ],
+   "name_es": "Carteles de películas imaginarias",
+   "desc_es": "Cine negro, wéstern, monstruo gigante, ciencia ficción de los 50, giallo, space opera… Carteles retro de películas que no existen.",
+   "cats_es": [
+    "Carteles",
+    "Ilustración"
+   ],
+   "name_ja": "架空の映画ポスター",
+   "desc_ja": "フィルム・ノワール、西部劇、巨大怪獣、50年代SF、ジャッロ、スペースオペラ。存在しない映画のレトロなポスター。",
+   "cats_ja": [
+    "ポスター",
+    "イラスト"
+   ],
+   "name_zh": "虚构电影海报",
+   "desc_zh": "黑色电影、西部片、巨型怪兽、五十年代科幻、铅黄片、太空歌剧…为不存在的电影设计的复古海报。",
+   "cats_zh": [
+    "海报",
+    "插画"
+   ]
   },
   {
    "id": "grand-prix",
@@ -626,7 +1286,32 @@
    "cats_en": [
     "Illustration"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Grand Prix",
+   "desc_it": "Partenze sotto la pioggia, box di notte, strade a picco sul mare: le corse dagli anni ’50 a oggi, con monoposto inventate.",
+   "cats_it": [
+    "Illustrazione"
+   ],
+   "name_de": "Grand Prix",
+   "desc_de": "Starts im Regen, Boxen bei Nacht, sonnige Küstenstraßen: Rennsport von den 50ern bis heute, mit erfundenen Rennwagen.",
+   "cats_de": [
+    "Illustration"
+   ],
+   "name_es": "Grand Prix",
+   "desc_es": "Salidas bajo la lluvia, boxes de noche, carreteras de costa al sol: las carreras desde los años 50 hasta hoy, con monoplazas inventados.",
+   "cats_es": [
+    "Ilustración"
+   ],
+   "name_ja": "グランプリ",
+   "desc_ja": "雨のスタート、夜のピット、陽の当たる海沿いの道。1950年代から現代までのレースを、架空のマシンで。",
+   "cats_ja": [
+    "イラスト"
+   ],
+   "name_zh": "大奖赛",
+   "desc_zh": "雨中发车、夜晚的维修站、阳光下的海岸公路：从五十年代至今的赛车场面，车辆均为虚构。",
+   "cats_zh": [
+    "插画"
+   ]
   },
   {
    "id": "murs",
@@ -651,7 +1336,32 @@
    "cats_en": [
     "Realistic"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Pareti",
+   "desc_it": "Pareti da galleria per schermata Home e di blocco: intonaco, mattoni, boiserie, modanature, legno, un box, una vecchia officina.",
+   "cats_it": [
+    "Realistico"
+   ],
+   "name_de": "Wände",
+   "desc_de": "Galeriewände für Start- und Sperrbildschirm: Putz, Ziegel, Täfelung, Stuck, Holz, eine Rennbox, eine alte Garage.",
+   "cats_de": [
+    "Realistisch"
+   ],
+   "name_es": "Paredes",
+   "desc_es": "Paredes de galería para tus pantallas de inicio y de bloqueo: yeso, ladrillo, paneles, molduras, madera, un box, un viejo garaje.",
+   "cats_es": [
+    "Realista"
+   ],
+   "name_ja": "壁",
+   "desc_ja": "ホーム画面とロック画面のためのギャラリーの壁。漆喰、レンガ、腰板、モールディング、木、ピット、古いガレージ。",
+   "cats_ja": [
+    "リアル"
+   ],
+   "name_zh": "墙面",
+   "desc_zh": "为主屏幕和锁屏准备的画廊墙面：灰泥、砖墙、护墙板、线条装饰、木墙、赛车维修站、老车库。",
+   "cats_zh": [
+    "写实"
+   ]
   },
   {
    "id": "papiers-peints",
@@ -675,7 +1385,32 @@
    "cats_en": [
     "Patterns"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Carte da parati",
+   "desc_it": "Sette motivi di William Morris e Walter Crane, in alta definizione, da mettere dietro le tue cornici.",
+   "cats_it": [
+    "Motivi"
+   ],
+   "name_de": "Tapeten",
+   "desc_de": "Sieben Muster von William Morris und Walter Crane in hoher Auflösung für die Wand hinter deinen Rahmen.",
+   "cats_de": [
+    "Muster"
+   ],
+   "name_es": "Papeles pintados",
+   "desc_es": "Siete motivos de William Morris y Walter Crane, en alta definición, para poner detrás de tus marcos.",
+   "cats_es": [
+    "Motivos"
+   ],
+   "name_ja": "壁紙の模様",
+   "desc_ja": "ウィリアム・モリスとウォルター・クレインの7つの模様を高画質で。フレームの背景に。",
+   "cats_ja": [
+    "模様"
+   ],
+   "name_zh": "古典墙纸",
+   "desc_zh": "威廉·莫里斯与沃尔特·克兰的七款高清图案，挂在相框背后。",
+   "cats_zh": [
+    "图案"
+   ]
   },
   {
    "id": "murs-cartoon",
@@ -700,7 +1435,32 @@
    "cats_en": [
     "Drawn"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Pareti cartoon",
+   "desc_it": "Pareti disegnate a tinte piatte, con contorni e luce di finestra: fatte per il materiale e il rilievo “Cartoon” delle cornici.",
+   "cats_it": [
+    "Disegnato"
+   ],
+   "name_de": "Cartoon-Wände",
+   "desc_de": "Gezeichnete Wände in flächigen Farben mit Konturen und Fensterlicht: passend zu Material und Tiefe „Cartoon“ der Rahmen.",
+   "cats_de": [
+    "Gezeichnet"
+   ],
+   "name_es": "Paredes cartoon",
+   "desc_es": "Paredes dibujadas en colores planos, con contornos y luz de ventana: hechas para el material y el relieve “Cartoon” de los marcos.",
+   "cats_es": [
+    "Dibujado"
+   ],
+   "name_ja": "アニメ風の壁",
+   "desc_ja": "輪郭線と窓の光を描いた、ベタ塗りの壁。フレームの素材と立体感「アニメ風」によく合います。",
+   "cats_ja": [
+    "手描き風"
+   ],
+   "name_zh": "卡通墙面",
+   "desc_zh": "平涂色彩、带轮廓线和窗光的手绘墙面：与相框的“卡通”材质和立体感相配。",
+   "cats_zh": [
+    "手绘"
+   ]
   },
   {
    "id": "surfaces",
@@ -725,7 +1485,32 @@
    "cats_en": [
     "Realistic"
    ],
-   "rev": 1
+   "rev": 2,
+   "name_it": "Sughero, ardesia e frigo",
+   "desc_it": "Superfici su cui appuntare i ricordi: sughero chiaro o scuro, lavagna, porta di frigo rétro. Perfette con le cornici Polaroid.",
+   "cats_it": [
+    "Realistico"
+   ],
+   "name_de": "Kork, Schiefer & Kühlschrank",
+   "desc_de": "Flächen für deine Erinnerungen: heller oder dunkler Kork, Schiefertafel, Retro-Kühlschranktür. Ideal mit Polaroid-Rahmen.",
+   "cats_de": [
+    "Realistisch"
+   ],
+   "name_es": "Corcho, pizarra y nevera",
+   "desc_es": "Superficies para colgar tus recuerdos: corcho claro u oscuro, pizarra, puerta de nevera retro. Perfectas con los marcos Polaroid.",
+   "cats_es": [
+    "Realista"
+   ],
+   "name_ja": "コルク、黒板、冷蔵庫",
+   "desc_ja": "思い出を留める面。明るいコルク、暗いコルク、黒板、レトロな冷蔵庫の扉。ポラロイドのフレームにぴったり。",
+   "cats_ja": [
+    "リアル"
+   ],
+   "name_zh": "软木、黑板与冰箱",
+   "desc_zh": "用来钉住回忆的表面：浅色或深色软木、黑板、复古冰箱门。与宝丽来相框绝配。",
+   "cats_zh": [
+    "写实"
+   ]
   }
  ],
  "base": "https://raw.githubusercontent.com/macload/framewall-packs/main/"

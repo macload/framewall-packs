@@ -13,7 +13,17 @@
   "bytes": 622415,
   "tbytes": 17460,
   "title_en": "Vitruvian Man",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Uomo vitruviano",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Vitruvianischer Mensch",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Hombre de Vitruvio",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "ウィトルウィウス的人体図",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "维特鲁威人",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/02-autoportrait.jpg",
@@ -29,7 +39,17 @@
   "bytes": 421321,
   "tbytes": 17197,
   "title_en": "Self-Portrait",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Autoritratto",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Selbstbildnis",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Autorretrato",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "自画像",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "自画像",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/03-machine-volante.jpg",
@@ -45,7 +65,17 @@
   "bytes": 329037,
   "tbytes": 9857,
   "title_en": "Flying Machine",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Macchina volante",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Flugmaschine",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Máquina voladora",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "飛行機械",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "飞行器",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/04-vis-aerienne.jpg",
@@ -61,7 +91,17 @@
   "bytes": 371738,
   "tbytes": 15342,
   "title_en": "Aerial Screw",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Vite aerea",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Luftschraube",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Tornillo aéreo",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "空気スクリュー",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "空气螺旋桨",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/05-ailes-battantes.jpg",
@@ -77,7 +117,17 @@
   "bytes": 663342,
   "tbytes": 14753,
   "title_en": "Flapping Wings",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Ali battenti",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Schlagflügel",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Alas batientes",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "羽ばたく翼",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "扑翼",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/07-codex-sur-le-vol-des-oiseaux.jpg",
@@ -93,7 +143,17 @@
   "bytes": 361147,
   "tbytes": 19579,
   "title_en": "Codex on the Flight of Birds",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Codice sul volo degli uccelli",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Kodex über den Vogelflug",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Códice sobre el vuelo de los pájaros",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "鳥の飛翔に関する手稿",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "鸟类飞行手稿",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/08-arbalete-geante.jpg",
@@ -109,7 +169,17 @@
   "bytes": 457088,
   "tbytes": 19442,
   "title_en": "Giant Crossbow",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Balestra gigante",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Riesenarmbrust",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Ballesta gigante",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "巨大な弩",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "巨弩",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/09-chars-a-faux.jpg",
@@ -125,7 +195,17 @@
   "bytes": 306547,
   "tbytes": 15711,
   "title_en": "Scythed Chariot",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Carro falcato",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Sichelwagen",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Carro con guadañas",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "鎌付き戦車",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "镰刀战车",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/10-canons-a-tubes-multiples.jpg",
@@ -141,7 +221,17 @@
   "bytes": 423984,
   "tbytes": 16017,
   "title_en": "Multi-barreled Guns",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Cannoni a più canne",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Mehrläufige Geschütze",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Cañones de varios tubos",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "多銃身砲",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "多管炮",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/11-scene-dans-un-arsenal.jpg",
@@ -157,7 +247,17 @@
   "bytes": 475373,
   "tbytes": 16164,
   "title_en": "Scene in an Arsenal",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Scena in un arsenale",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Szene in einem Arsenal",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Escena en un arsenal",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "兵器廠の情景",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "兵工厂场景",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/12-plan-d-imola.jpg",
@@ -173,7 +273,17 @@
   "bytes": 482832,
   "tbytes": 13077,
   "title_en": "Map of Imola",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Pianta di Imola",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Plan von Imola",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Plano de Imola",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "イーモラの地図",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "伊莫拉地图",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/13-paysage-de-la-vallee-de-l-arno.jpg",
@@ -189,7 +299,17 @@
   "bytes": 451920,
   "tbytes": 17202,
   "title_en": "Landscape of the Arno Valley",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Paesaggio della valle dell’Arno",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Landschaft im Arnotal",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Paisaje del valle del Arno",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "アルノ渓谷の風景",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "阿诺河谷风景",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/14-le-deluge.jpg",
@@ -205,7 +325,17 @@
   "bytes": 813922,
   "tbytes": 26190,
   "title_en": "The Deluge",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Il diluvio",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Die Sintflut",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "El diluvio",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "大洪水",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "大洪水",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/16-etudes-de-l-eau.jpg",
@@ -221,7 +351,17 @@
   "bytes": 643932,
   "tbytes": 25476,
   "title_en": "Studies of Water",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Studi sull’acqua",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Wasserstudien",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Estudios del agua",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "水の研究",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "水的研究",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/17-etoile-de-bethleem.jpg",
@@ -237,7 +377,17 @@
   "bytes": 687535,
   "tbytes": 17894,
   "title_en": "Star of Bethlehem",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Stella di Betlemme",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Stern von Bethlehem",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Estrella de Belén",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "ベツレヘムの星（植物）",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "伯利恒之星",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/18-cheval-cabre.jpg",
@@ -253,7 +403,17 @@
   "bytes": 570161,
   "tbytes": 12459,
   "title_en": "Rearing Horse",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Cavallo impennato",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Sich aufbäumendes Pferd",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Caballo encabritado",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "後ろ脚で立つ馬",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "跃起的马",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/19-ours-qui-marche.jpg",
@@ -269,7 +429,17 @@
   "bytes": 520287,
   "tbytes": 12686,
   "title_en": "Walking Bear",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Orso che cammina",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Schreitender Bär",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Oso caminando",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "歩く熊",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "行走的熊",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/20-chats-lions-et-un-dragon.jpg",
@@ -285,7 +455,17 @@
   "bytes": 381304,
   "tbytes": 14112,
   "title_en": "Cats, Lions and a Dragon",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Gatti, leoni e un drago",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Katzen, Löwen und ein Drache",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Gatos, leones y un dragón",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "猫、獅子、竜",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "猫、狮子与龙",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/21-etudes-de-dragons.jpg",
@@ -301,7 +481,17 @@
   "bytes": 291303,
   "tbytes": 9419,
   "title_en": "Studies of Dragons",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Studi di draghi",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Drachenstudien",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "Estudios de dragones",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "竜の習作",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "龙的习作",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/22-le-crane.jpg",
@@ -317,7 +507,17 @@
   "bytes": 325954,
   "tbytes": 10798,
   "title_en": "The Skull",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Il cranio",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Der Schädel",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "El cráneo",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "頭蓋骨",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "头骨",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/23-le-cur.jpg",
@@ -333,7 +533,17 @@
   "bytes": 487027,
   "tbytes": 15279,
   "title_en": "The Heart",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Il cuore",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Das Herz",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "El corazón",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "心臓",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "心脏",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/24-l-enfant-dans-le-ventre.jpg",
@@ -349,7 +559,17 @@
   "bytes": 631973,
   "tbytes": 20583,
   "title_en": "The Child in the Womb",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Il bambino nel grembo",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Das Kind im Mutterleib",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "El niño en el útero",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "子宮内の胎児",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "子宫中的胎儿",
+  "artist_zh": "列奥纳多·达·芬奇"
  },
  {
   "file": "carnets-de-leonard/25-le-squelette.jpg",
@@ -365,6 +585,16 @@
   "bytes": 432645,
   "tbytes": 16285,
   "title_en": "The Skeleton",
-  "artist_en": "Leonardo da Vinci"
+  "artist_en": "Leonardo da Vinci",
+  "title_it": "Lo scheletro",
+  "artist_it": "Leonardo da Vinci",
+  "title_de": "Das Skelett",
+  "artist_de": "Leonardo da Vinci",
+  "title_es": "El esqueleto",
+  "artist_es": "Leonardo da Vinci",
+  "title_ja": "骨格",
+  "artist_ja": "レオナルド・ダ・ヴィンチ",
+  "title_zh": "骨骼",
+  "artist_zh": "列奥纳多·达·芬奇"
  }
 ]

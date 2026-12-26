@@ -11,7 +11,17 @@
   "license": "CC0",
   "bytes": 647530,
   "tbytes": 16381,
-  "title_en": "Blackthorn"
+  "title_en": "Blackthorn",
+  "title_it": "Prugnolo",
+  "artist_it": "William Morris",
+  "title_de": "Schlehdorn",
+  "artist_de": "William Morris",
+  "title_es": "Endrino",
+  "artist_es": "William Morris",
+  "title_ja": "ブラックソーン",
+  "artist_ja": "ウィリアム・モリス",
+  "title_zh": "黑刺李",
+  "artist_zh": "威廉·莫里斯"
  },
  {
   "file": "papiers-peints/02-rameaux-de-saule.jpg",
@@ -25,7 +35,17 @@
   "license": "CC0",
   "bytes": 625768,
   "tbytes": 16122,
-  "title_en": "Willow Bough"
+  "title_en": "Willow Bough",
+  "title_it": "Rami di salice",
+  "artist_it": "William Morris",
+  "title_de": "Weidenzweige",
+  "artist_de": "William Morris",
+  "title_es": "Rama de sauce",
+  "artist_es": "William Morris",
+  "title_ja": "柳の枝",
+  "artist_ja": "ウィリアム・モリス",
+  "title_zh": "柳枝",
+  "artist_zh": "威廉·莫里斯"
  },
  {
   "file": "papiers-peints/03-fruits-sur-fond-sombre.jpg",
@@ -40,7 +60,22 @@
   "bytes": 761783,
   "tbytes": 17096,
   "title_en": "Fruit on a Dark Ground",
-  "year_en": "c. 1866"
+  "year_en": "c. 1866",
+  "title_it": "Frutti su fondo scuro",
+  "artist_it": "William Morris",
+  "year_it": "ca. 1866",
+  "title_de": "Früchte auf dunklem Grund",
+  "artist_de": "William Morris",
+  "year_de": "um 1866",
+  "title_es": "Frutas sobre fondo oscuro",
+  "artist_es": "William Morris",
+  "year_es": "h. 1866",
+  "title_ja": "暗い地の果実",
+  "artist_ja": "ウィリアム・モリス",
+  "year_ja": "1866年頃",
+  "title_zh": "深色底果实",
+  "artist_zh": "威廉·莫里斯",
+  "year_zh": "约1866年"
  },
  {
   "file": "papiers-peints/04-le-treillage.jpg",
@@ -54,7 +89,17 @@
   "license": "CC0",
   "bytes": 683040,
   "tbytes": 16781,
-  "title_en": "Trellis"
+  "title_en": "Trellis",
+  "title_it": "Traliccio",
+  "artist_it": "William Morris",
+  "title_de": "Spalier",
+  "artist_de": "William Morris",
+  "title_es": "Enrejado",
+  "artist_es": "William Morris",
+  "title_ja": "トレリス（格子垣）",
+  "artist_ja": "ウィリアム・モリス",
+  "title_zh": "花棚",
+  "artist_zh": "威廉·莫里斯"
  },
  {
   "file": "papiers-peints/05-pimprenelle.jpg",
@@ -68,7 +113,17 @@
   "license": "Public domain",
   "bytes": 656234,
   "tbytes": 15483,
-  "title_en": "Pimpernel"
+  "title_en": "Pimpernel",
+  "title_it": "Pimpinella",
+  "artist_it": "William Morris",
+  "title_de": "Pimpernell",
+  "artist_de": "William Morris",
+  "title_es": "Pimpinela",
+  "artist_es": "William Morris",
+  "title_ja": "ピンパーネル",
+  "artist_ja": "ウィリアム・モリス",
+  "title_zh": "琉璃繁缕",
+  "artist_zh": "威廉·莫里斯"
  },
  {
   "file": "papiers-peints/06-souci.jpg",
@@ -82,7 +137,17 @@
   "license": "CC0",
   "bytes": 1301817,
   "tbytes": 22784,
-  "title_en": "Marigold"
+  "title_en": "Marigold",
+  "title_it": "Calendula",
+  "artist_it": "William Morris",
+  "title_de": "Ringelblume",
+  "artist_de": "William Morris",
+  "title_es": "Caléndula",
+  "artist_es": "William Morris",
+  "title_ja": "マリーゴールド",
+  "artist_ja": "ウィリアム・モリス",
+  "title_zh": "金盏花",
+  "artist_zh": "威廉·莫里斯"
  },
  {
   "file": "papiers-peints/07-l-oranger.jpg",
@@ -96,6 +161,16 @@
   "license": "Public domain",
   "bytes": 636815,
   "tbytes": 16372,
-  "title_en": "The Orange Tree"
+  "title_en": "The Orange Tree",
+  "title_it": "L’arancio",
+  "artist_it": "Walter Crane",
+  "title_de": "Der Orangenbaum",
+  "artist_de": "Walter Crane",
+  "title_es": "El naranjo",
+  "artist_es": "Walter Crane",
+  "title_ja": "オレンジの木",
+  "artist_ja": "ウォルター・クレイン",
+  "title_zh": "橙树",
+  "artist_zh": "沃尔特·克兰"
  }
 ]

@@ -11,7 +11,17 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 593542,
   "tbytes": 37984,
-  "title_en": "Midnight on the Pier"
+  "title_en": "Midnight on the Pier",
+  "title_it": "Mezzanotte sul molo",
+  "artist_it": "Noir",
+  "title_de": "Mitternacht am Kai",
+  "artist_de": "Film noir",
+  "title_es": "Medianoche en el muelle",
+  "artist_es": "Cine negro",
+  "title_ja": "真夜中の波止場",
+  "artist_ja": "フィルム・ノワール",
+  "title_zh": "码头午夜",
+  "artist_zh": "黑色电影"
  },
  {
   "file": "affiches-de-films/02-le-dernier-train-pour-silver-creek.jpg",
@@ -25,7 +35,17 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 631948,
   "tbytes": 44077,
-  "title_en": "The Last Train to Silver Creek"
+  "title_en": "The Last Train to Silver Creek",
+  "title_it": "L’ultimo treno per Silver Creek",
+  "artist_it": "Western",
+  "title_de": "Der letzte Zug nach Silver Creek",
+  "artist_de": "Western",
+  "title_es": "El último tren a Silver Creek",
+  "artist_es": "Wéstern",
+  "title_ja": "シルバークリーク行き最終列車",
+  "artist_ja": "西部劇",
+  "title_zh": "开往银溪的末班车",
+  "artist_zh": "西部片"
  },
  {
   "file": "affiches-de-films/03-gorgon.jpg",
@@ -40,7 +60,17 @@
   "bytes": 786898,
   "tbytes": 53803,
   "title_en": "Gorgôn",
-  "artist_en": "Monster movie"
+  "artist_en": "Monster movie",
+  "title_it": "Gorgôn",
+  "artist_it": "Film di mostri",
+  "title_de": "Gorgôn",
+  "artist_de": "Monsterfilm",
+  "title_es": "Gorgôn",
+  "artist_es": "Película de monstruos",
+  "title_ja": "ゴルゴン",
+  "artist_ja": "怪獣映画",
+  "title_zh": "戈尔贡",
+  "artist_zh": "怪兽片"
  },
  {
   "file": "affiches-de-films/04-les-envahisseurs-de-venus.jpg",
@@ -55,7 +85,17 @@
   "bytes": 753084,
   "tbytes": 49514,
   "title_en": "The Invaders from Venus",
-  "artist_en": "Science fiction"
+  "artist_en": "Science fiction",
+  "title_it": "Gli invasori di Venere",
+  "artist_it": "Fantascienza",
+  "title_de": "Die Invasoren von der Venus",
+  "artist_de": "Science-Fiction",
+  "title_es": "Los invasores de Venus",
+  "artist_es": "Ciencia ficción",
+  "title_ja": "金星からの侵略者",
+  "artist_ja": "SF",
+  "title_zh": "金星入侵者",
+  "artist_zh": "科幻片"
  },
  {
   "file": "affiches-de-films/05-le-parfum-de-l-orchidee-noire.jpg",
@@ -69,7 +109,17 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 649967,
   "tbytes": 42987,
-  "title_en": "The Scent of the Black Orchid"
+  "title_en": "The Scent of the Black Orchid",
+  "title_it": "Il profumo dell’orchidea nera",
+  "artist_it": "Thriller",
+  "title_de": "Der Duft der schwarzen Orchidee",
+  "artist_de": "Thriller",
+  "title_es": "El perfume de la orquídea negra",
+  "artist_es": "Thriller",
+  "title_ja": "黒い蘭の香り",
+  "artist_ja": "スリラー",
+  "title_zh": "黑兰花之香",
+  "artist_zh": "惊悚片"
  },
  {
   "file": "affiches-de-films/06-l-ile-aux-mille-tresors.jpg",
@@ -84,7 +134,17 @@
   "bytes": 731027,
   "tbytes": 47217,
   "title_en": "The Island of a Thousand Treasures",
-  "artist_en": "Adventure"
+  "artist_en": "Adventure",
+  "title_it": "L’isola dei mille tesori",
+  "artist_it": "Avventura",
+  "title_de": "Die Insel der tausend Schätze",
+  "artist_de": "Abenteuer",
+  "title_es": "La isla de los mil tesoros",
+  "artist_es": "Aventuras",
+  "title_ja": "千の宝の島",
+  "artist_ja": "冒険",
+  "title_zh": "千宝岛",
+  "artist_zh": "冒险片"
  },
  {
   "file": "affiches-de-films/07-la-nuit-du-manoir.jpg",
@@ -99,7 +159,17 @@
   "bytes": 636544,
   "tbytes": 42668,
   "title_en": "Night at the Manor",
-  "artist_en": "Horror"
+  "artist_en": "Horror",
+  "title_it": "La notte del maniero",
+  "artist_it": "Orrore",
+  "title_de": "Die Nacht im Herrenhaus",
+  "artist_de": "Horror",
+  "title_es": "La noche de la mansión",
+  "artist_es": "Terror",
+  "title_ja": "館の夜",
+  "artist_ja": "ホラー",
+  "title_zh": "庄园之夜",
+  "artist_zh": "恐怖片"
  },
  {
   "file": "affiches-de-films/08-le-chat-de-minuit.jpg",
@@ -113,7 +183,17 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 484604,
   "tbytes": 38145,
-  "title_en": "The Midnight Cat"
+  "title_en": "The Midnight Cat",
+  "title_it": "Il gatto di mezzanotte",
+  "artist_it": "Animazione",
+  "title_de": "Die Mitternachtskatze",
+  "artist_de": "Zeichentrick",
+  "title_es": "El gato de medianoche",
+  "artist_es": "Animación",
+  "title_ja": "真夜中の猫",
+  "artist_ja": "アニメーション",
+  "title_zh": "午夜之猫",
+  "artist_zh": "动画片"
  },
  {
   "file": "affiches-de-films/09-mission-andromede.jpg",
@@ -127,7 +207,17 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 633050,
   "tbytes": 43484,
-  "title_en": "Mission Andromeda"
+  "title_en": "Mission Andromeda",
+  "title_it": "Missione Andromeda",
+  "artist_it": "Space opera",
+  "title_de": "Mission Andromeda",
+  "artist_de": "Space opera",
+  "title_es": "Misión Andrómeda",
+  "artist_es": "Space opera",
+  "title_ja": "アンドロメダ計画",
+  "artist_ja": "スペースオペラ",
+  "title_zh": "仙女座任务",
+  "artist_zh": "太空歌剧"
  },
  {
   "file": "affiches-de-films/10-un-ete-a-paris.jpg",
@@ -142,6 +232,16 @@
   "bytes": 250392,
   "tbytes": 30081,
   "title_en": "A Summer in Paris",
-  "artist_en": "Comedy"
+  "artist_en": "Comedy",
+  "title_it": "Un’estate a Parigi",
+  "artist_it": "Commedia",
+  "title_de": "Ein Sommer in Paris",
+  "artist_de": "Komödie",
+  "title_es": "Un verano en París",
+  "artist_es": "Comedia",
+  "title_ja": "パリの夏",
+  "artist_ja": "コメディ",
+  "title_zh": "巴黎之夏",
+  "artist_zh": "喜剧片"
  }
 ]

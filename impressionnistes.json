@@ -12,7 +12,17 @@
   "wikidata": "Q328523",
   "bytes": 458698,
   "tbytes": 11496,
-  "title_en": "Impression, Sunrise"
+  "title_en": "Impression, Sunrise",
+  "title_it": "Impressione, levar del sole",
+  "artist_it": "Claude Monet",
+  "title_de": "Impression, Sonnenaufgang",
+  "artist_de": "Claude Monet",
+  "title_es": "Impresión, sol naciente",
+  "artist_es": "Claude Monet",
+  "title_ja": "印象、日の出",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "日出·印象",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/02-terrasse-a-sainte-adresse.jpg",
@@ -27,7 +37,17 @@
   "wikidata": "Q432253",
   "bytes": 495570,
   "tbytes": 19052,
-  "title_en": "Garden at Sainte-Adresse"
+  "title_en": "Garden at Sainte-Adresse",
+  "title_it": "Terrazza a Sainte-Adresse",
+  "artist_it": "Claude Monet",
+  "title_de": "Terrasse bei Sainte-Adresse",
+  "artist_de": "Claude Monet",
+  "title_es": "Terraza en Sainte-Adresse",
+  "artist_es": "Claude Monet",
+  "title_ja": "サン＝タドレスのテラス",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "圣阿德雷斯的花园",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/03-la-femme-a-l-ombrelle-madame-monet-et-so.jpg",
@@ -42,7 +62,17 @@
   "wikidata": "Q2395218",
   "bytes": 634894,
   "tbytes": 20129,
-  "title_en": "Woman with a Parasol – Madame Monet and Her Son"
+  "title_en": "Woman with a Parasol – Madame Monet and Her Son",
+  "title_it": "Donna con il parasole",
+  "artist_it": "Claude Monet",
+  "title_de": "Frau mit Sonnenschirm",
+  "artist_de": "Claude Monet",
+  "title_es": "Mujer con sombrilla",
+  "artist_es": "Claude Monet",
+  "title_ja": "散歩、日傘をさす女性",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "撑阳伞的女人",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/04-femmes-au-jardin.jpg",
@@ -57,7 +87,17 @@
   "wikidata": "Q2734892",
   "bytes": 488668,
   "tbytes": 29300,
-  "title_en": "Women in the Garden"
+  "title_en": "Women in the Garden",
+  "title_it": "Donne in giardino",
+  "artist_it": "Claude Monet",
+  "title_de": "Frauen im Garten",
+  "artist_de": "Claude Monet",
+  "title_es": "Mujeres en el jardín",
+  "artist_es": "Claude Monet",
+  "title_ja": "庭の女たち",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "花园里的女人们",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/05-la-pie.jpg",
@@ -72,7 +112,17 @@
   "wikidata": "Q4429116",
   "bytes": 465185,
   "tbytes": 17312,
-  "title_en": "The Magpie"
+  "title_en": "The Magpie",
+  "title_it": "La gazza",
+  "artist_it": "Claude Monet",
+  "title_de": "Die Elster",
+  "artist_de": "Claude Monet",
+  "title_es": "La urraca",
+  "artist_es": "Claude Monet",
+  "title_ja": "かささぎ",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "喜鹊",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/06-la-grenouillere.jpg",
@@ -87,7 +137,17 @@
   "wikidata": "Q941549",
   "bytes": 786450,
   "tbytes": 26705,
-  "title_en": "La Grenouillère"
+  "title_en": "La Grenouillère",
+  "title_it": "La Grenouillère",
+  "artist_it": "Claude Monet",
+  "title_de": "La Grenouillère",
+  "artist_de": "Claude Monet",
+  "title_es": "La Grenouillère",
+  "artist_es": "Claude Monet",
+  "title_ja": "ラ・グルヌイエール",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "青蛙塘",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/07-la-japonaise.jpg",
@@ -102,7 +162,17 @@
   "wikidata": "Q10322900",
   "bytes": 495355,
   "tbytes": 19834,
-  "title_en": "La Japonaise"
+  "title_en": "La Japonaise",
+  "title_it": "La giapponese",
+  "artist_it": "Claude Monet",
+  "title_de": "La Japonaise",
+  "artist_de": "Claude Monet",
+  "title_es": "La japonesa",
+  "artist_es": "Claude Monet",
+  "title_ja": "ラ・ジャポネーズ",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "日本女子",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/08-les-regates-a-sainte-adresse.jpg",
@@ -117,7 +187,17 @@
   "wikidata": "Q734082",
   "bytes": 493204,
   "tbytes": 16957,
-  "title_en": "Regatta at Sainte-Adresse"
+  "title_en": "Regatta at Sainte-Adresse",
+  "title_it": "Regata a Sainte-Adresse",
+  "artist_it": "Claude Monet",
+  "title_de": "Regatta bei Sainte-Adresse",
+  "artist_de": "Claude Monet",
+  "title_es": "Regata en Sainte-Adresse",
+  "artist_es": "Claude Monet",
+  "title_ja": "サン＝タドレスのレガッタ",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "圣阿德雷斯的帆船赛",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/09-regates-a-argenteuil.jpg",
@@ -132,7 +212,17 @@
   "wikidata": "Q3454959",
   "bytes": 491447,
   "tbytes": 12471,
-  "title_en": "Regatta at Argenteuil"
+  "title_en": "Regatta at Argenteuil",
+  "title_it": "Regate ad Argenteuil",
+  "artist_it": "Claude Monet",
+  "title_de": "Regatta bei Argenteuil",
+  "artist_de": "Claude Monet",
+  "title_es": "Regata en Argenteuil",
+  "artist_es": "Claude Monet",
+  "title_ja": "アルジャントゥイユのレガッタ",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "阿让特伊的帆船赛",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/10-le-jardin-de-l-artiste-a-giverny.jpg",
@@ -147,7 +237,17 @@
   "wikidata": "Q3794124",
   "bytes": 308329,
   "tbytes": 31934,
-  "title_en": "The Artist’s Garden at Giverny"
+  "title_en": "The Artist’s Garden at Giverny",
+  "title_it": "Il giardino dell’artista a Giverny",
+  "artist_it": "Claude Monet",
+  "title_de": "Der Garten des Künstlers in Giverny",
+  "artist_de": "Claude Monet",
+  "title_es": "El jardín del artista en Giverny",
+  "artist_es": "Claude Monet",
+  "title_ja": "ジヴェルニーの画家の庭",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "吉维尼的艺术家花园",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/11-printemps.jpg",
@@ -162,7 +262,17 @@
   "wikidata": "Q7581196",
   "bytes": 653738,
   "tbytes": 19109,
-  "title_en": "Springtime"
+  "title_en": "Springtime",
+  "title_it": "Primavera",
+  "artist_it": "Claude Monet",
+  "title_de": "Frühling",
+  "artist_de": "Claude Monet",
+  "title_es": "Primavera",
+  "artist_es": "Claude Monet",
+  "title_ja": "春",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "春天",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/12-san-giorgio-maggiore-au-crepuscule.jpg",
@@ -177,7 +287,17 @@
   "wikidata": "Q3947218",
   "bytes": 922987,
   "tbytes": 17898,
-  "title_en": "San Giorgio Maggiore at Dusk"
+  "title_en": "San Giorgio Maggiore at Dusk",
+  "title_it": "San Giorgio Maggiore al crepuscolo",
+  "artist_it": "Claude Monet",
+  "title_de": "San Giorgio Maggiore in der Dämmerung",
+  "artist_de": "Claude Monet",
+  "title_es": "San Giorgio Maggiore al atardecer",
+  "artist_es": "Claude Monet",
+  "title_ja": "黄昏のサン・ジョルジョ・マッジョーレ",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "黄昏中的圣乔治马焦雷",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/13-les-coquelicots.jpg",
@@ -192,7 +312,17 @@
   "wikidata": "Q3231771",
   "bytes": 532449,
   "tbytes": 14102,
-  "title_en": "Poppy Field"
+  "title_en": "Poppy Field",
+  "title_it": "I papaveri",
+  "artist_it": "Claude Monet",
+  "title_de": "Das Mohnfeld",
+  "artist_de": "Claude Monet",
+  "title_es": "Campo de amapolas",
+  "artist_es": "Claude Monet",
+  "title_ja": "ひなげし",
+  "artist_ja": "クロード・モネ",
+  "title_zh": "罂粟田",
+  "artist_zh": "克劳德·莫奈"
  },
  {
   "file": "impressionnistes/14-bal-du-moulin-de-la-galette.jpg",
@@ -207,7 +337,17 @@
   "wikidata": "Q683274",
   "bytes": 578647,
   "tbytes": 25629,
-  "title_en": "Dance at Le Moulin de la Galette"
+  "title_en": "Dance at Le Moulin de la Galette",
+  "title_it": "Ballo al Moulin de la Galette",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Tanz im Moulin de la Galette",
+  "artist_de": "Auguste Renoir",
+  "title_es": "Baile en el Moulin de la Galette",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "ムーラン・ド・ラ・ギャレットの舞踏会",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "煎饼磨坊的舞会",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/15-le-dejeuner-des-canotiers.jpg",
@@ -222,7 +362,17 @@
   "wikidata": "Q1167907",
   "bytes": 504769,
   "tbytes": 21926,
-  "title_en": "Luncheon of the Boating Party"
+  "title_en": "Luncheon of the Boating Party",
+  "title_it": "La colazione dei canottieri",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Das Frühstück der Ruderer",
+  "artist_de": "Auguste Renoir",
+  "title_es": "El almuerzo de los remeros",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "舟遊びをする人々の昼食",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "船上的午宴",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/16-la-balancoire.jpg",
@@ -237,7 +387,17 @@
   "wikidata": "Q1118456",
   "bytes": 686672,
   "tbytes": 22200,
-  "title_en": "The Swing"
+  "title_en": "The Swing",
+  "title_it": "L’altalena",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Die Schaukel",
+  "artist_de": "Auguste Renoir",
+  "title_es": "El columpio",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "ぶらんこ",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "秋千",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/17-jeunes-filles-au-piano.jpg",
@@ -252,7 +412,17 @@
   "wikidata": "Q3808227",
   "bytes": 407706,
   "tbytes": 15343,
-  "title_en": "Girls at the Piano"
+  "title_en": "Girls at the Piano",
+  "title_it": "Fanciulle al piano",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Junge Mädchen am Klavier",
+  "artist_de": "Auguste Renoir",
+  "title_es": "Muchachas al piano",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "ピアノに寄る少女たち",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "弹钢琴的少女",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/18-les-deux-surs.jpg",
@@ -267,7 +437,17 @@
   "wikidata": "Q630121",
   "bytes": 711296,
   "tbytes": 24107,
-  "title_en": "Two Sisters"
+  "title_en": "Two Sisters",
+  "title_it": "Le due sorelle",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Zwei Schwestern",
+  "artist_de": "Auguste Renoir",
+  "title_es": "Dos hermanas",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "二人の姉妹",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "两姐妹",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/19-les-parapluies.jpg",
@@ -282,7 +462,17 @@
   "wikidata": "Q1114571",
   "bytes": 363358,
   "tbytes": 15948,
-  "title_en": "The Umbrellas"
+  "title_en": "The Umbrellas",
+  "title_it": "Gli ombrelli",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Die Regenschirme",
+  "artist_de": "Auguste Renoir",
+  "title_es": "Los paraguas",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "雨傘",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "雨伞",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/20-lise-a-l-ombrelle.jpg",
@@ -297,7 +487,17 @@
   "wikidata": "Q2783729",
   "bytes": 329152,
   "tbytes": 12633,
-  "title_en": "Lise with a Parasol"
+  "title_en": "Lise with a Parasol",
+  "title_it": "Lise con l’ombrellino",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Lise mit Sonnenschirm",
+  "artist_de": "Auguste Renoir",
+  "title_es": "Lise con sombrilla",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "日傘のリーズ",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "撑阳伞的莉丝",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/21-la-danse-a-bougival.jpg",
@@ -312,7 +512,17 @@
   "wikidata": "Q4451145",
   "bytes": 320467,
   "tbytes": 12272,
-  "title_en": "Dance at Bougival"
+  "title_en": "Dance at Bougival",
+  "title_it": "Ballo a Bougival",
+  "artist_it": "Auguste Renoir",
+  "title_de": "Tanz in Bougival",
+  "artist_de": "Auguste Renoir",
+  "title_es": "Baile en Bougival",
+  "artist_es": "Auguste Renoir",
+  "title_ja": "ブージヴァルのダンス",
+  "artist_ja": "オーギュスト・ルノワール",
+  "title_zh": "布吉瓦尔之舞",
+  "artist_zh": "奥古斯特·雷诺阿"
  },
  {
   "file": "impressionnistes/22-la-classe-de-danse.jpg",
@@ -327,7 +537,17 @@
   "wikidata": "Q3821820",
   "bytes": 655431,
   "tbytes": 18171,
-  "title_en": "The Dance Class"
+  "title_en": "The Dance Class",
+  "title_it": "La lezione di danza",
+  "artist_it": "Edgar Degas",
+  "title_de": "Die Tanzstunde",
+  "artist_de": "Edgar Degas",
+  "title_es": "La clase de danza",
+  "artist_es": "Edgar Degas",
+  "title_ja": "ダンス教室",
+  "artist_ja": "エドガー・ドガ",
+  "title_zh": "舞蹈课",
+  "artist_zh": "埃德加·德加"
  },
  {
   "file": "impressionnistes/23-repetition-d-un-ballet-sur-la-scene.jpg",
@@ -342,7 +562,17 @@
   "wikidata": "Q3924416",
   "bytes": 497186,
   "tbytes": 16566,
-  "title_en": "Ballet Rehearsal on Stage"
+  "title_en": "Ballet Rehearsal on Stage",
+  "title_it": "Prova di balletto sulla scena",
+  "artist_it": "Edgar Degas",
+  "title_de": "Ballettprobe auf der Bühne",
+  "artist_de": "Edgar Degas",
+  "title_es": "Ensayo de ballet en el escenario",
+  "artist_es": "Edgar Degas",
+  "title_ja": "舞台のバレエ稽古",
+  "artist_ja": "エドガー・ドガ",
+  "title_zh": "舞台上的芭蕾排练",
+  "artist_zh": "埃德加·德加"
  },
  {
   "file": "impressionnistes/24-fenaison-a-eragny.jpg",
@@ -357,7 +587,17 @@
   "wikidata": "Q5407253",
   "bytes": 1023171,
   "tbytes": 25846,
-  "title_en": "Haymaking, Éragny"
+  "title_en": "Haymaking, Éragny",
+  "title_it": "La fienagione, Éragny",
+  "artist_it": "Camille Pissarro",
+  "title_de": "Heuernte, Éragny",
+  "artist_de": "Camille Pissarro",
+  "title_es": "La siega del heno, Éragny",
+  "artist_es": "Camille Pissarro",
+  "title_ja": "エラニーの干し草作り",
+  "artist_ja": "カミーユ・ピサロ",
+  "title_zh": "埃拉尼的晒草",
+  "artist_zh": "卡米耶·毕沙罗"
  },
  {
   "file": "impressionnistes/25-boulevard-montmartre-mardi-gras.jpg",
@@ -372,7 +612,17 @@
   "wikidata": "Q4949655",
   "bytes": 734718,
   "tbytes": 20449,
-  "title_en": "Boulevard Montmartre, Mardi Gras"
+  "title_en": "Boulevard Montmartre, Mardi Gras",
+  "title_it": "Boulevard Montmartre, martedì grasso",
+  "artist_it": "Camille Pissarro",
+  "title_de": "Boulevard Montmartre, Faschingsdienstag",
+  "artist_de": "Camille Pissarro",
+  "title_es": "Bulevar Montmartre, martes de Carnaval",
+  "artist_es": "Camille Pissarro",
+  "title_ja": "モンマルトル大通り、マルディ・グラ",
+  "artist_ja": "カミーユ・ピサロ",
+  "title_zh": "蒙马特大街，忏悔星期二",
+  "artist_zh": "卡米耶·毕沙罗"
  },
  {
   "file": "impressionnistes/26-rue-saint-honore-apres-midi-effet-de-plu.jpg",
@@ -387,7 +637,17 @@
   "wikidata": "Q21191272",
   "bytes": 638236,
   "tbytes": 21512,
-  "title_en": "Rue Saint-Honoré, Afternoon, Effect of Rain"
+  "title_en": "Rue Saint-Honoré, Afternoon, Effect of Rain",
+  "title_it": "Rue Saint-Honoré, pomeriggio, effetto di pioggia",
+  "artist_it": "Camille Pissarro",
+  "title_de": "Rue Saint-Honoré, Nachmittag, Regenstimmung",
+  "artist_de": "Camille Pissarro",
+  "title_es": "Rue Saint-Honoré, por la tarde, efecto de lluvia",
+  "artist_es": "Camille Pissarro",
+  "title_ja": "サン＝トノレ通り、午後、雨の効果",
+  "artist_ja": "カミーユ・ピサロ",
+  "title_zh": "圣奥诺雷街，午后，雨的效果",
+  "artist_zh": "卡米耶·毕沙罗"
  },
  {
   "file": "impressionnistes/27-la-corbeille-de-pommes.jpg",
@@ -402,7 +662,17 @@
   "wikidata": "Q3956440",
   "bytes": 747804,
   "tbytes": 20347,
-  "title_en": "The Basket of Apples"
+  "title_en": "The Basket of Apples",
+  "title_it": "Il cesto di mele",
+  "artist_it": "Paul Cézanne",
+  "title_de": "Der Apfelkorb",
+  "artist_de": "Paul Cézanne",
+  "title_es": "La cesta de manzanas",
+  "artist_es": "Paul Cézanne",
+  "title_ja": "りんごの籠",
+  "artist_ja": "ポール・セザンヌ",
+  "title_zh": "苹果篮",
+  "artist_zh": "保罗·塞尚"
  },
  {
   "file": "impressionnistes/28-la-montagne-sainte-victoire-vue-de-belle.jpg",
@@ -417,7 +687,17 @@
   "wikidata": "Q3210778",
   "bytes": 658354,
   "tbytes": 24597,
-  "title_en": "Mont Sainte-Victoire Seen from Bellevue"
+  "title_en": "Mont Sainte-Victoire Seen from Bellevue",
+  "title_it": "La montagna Sainte-Victoire vista da Bellevue",
+  "artist_it": "Paul Cézanne",
+  "title_de": "Die Montagne Sainte-Victoire von Bellevue aus",
+  "artist_de": "Paul Cézanne",
+  "title_es": "La montaña Sainte-Victoire vista desde Bellevue",
+  "artist_es": "Paul Cézanne",
+  "title_ja": "ベルヴュから見たサント＝ヴィクトワール山",
+  "artist_ja": "ポール・セザンヌ",
+  "title_zh": "从贝尔维尤看圣维克多山",
+  "artist_zh": "保罗·塞尚"
  },
  {
   "file": "impressionnistes/29-le-berceau.jpg",
@@ -432,7 +712,17 @@
   "wikidata": "Q5966403",
   "bytes": 661795,
   "tbytes": 15285,
-  "title_en": "The Cradle"
+  "title_en": "The Cradle",
+  "title_it": "La culla",
+  "artist_it": "Berthe Morisot",
+  "title_de": "Die Wiege",
+  "artist_de": "Berthe Morisot",
+  "title_es": "La cuna",
+  "artist_es": "Berthe Morisot",
+  "title_ja": "ゆりかご",
+  "artist_ja": "ベルト・モリゾ",
+  "title_zh": "摇篮",
+  "artist_zh": "贝尔特·莫里索"
  },
  {
   "file": "impressionnistes/30-jour-d-ete.jpg",
@@ -447,6 +737,16 @@
   "wikidata": "Q14942039",
   "bytes": 560723,
   "tbytes": 18590,
-  "title_en": "Summer’s Day"
+  "title_en": "Summer’s Day",
+  "title_it": "Giornata d’estate",
+  "artist_it": "Berthe Morisot",
+  "title_de": "Sommertag",
+  "artist_de": "Berthe Morisot",
+  "title_es": "Día de verano",
+  "artist_es": "Berthe Morisot",
+  "title_ja": "夏の日",
+  "artist_ja": "ベルト・モリゾ",
+  "title_zh": "夏日",
+  "artist_zh": "贝尔特·莫里索"
  }
 ]

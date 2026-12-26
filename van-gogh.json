@@ -12,7 +12,17 @@
   "wikidata": "Q45585",
   "bytes": 834380,
   "tbytes": 25913,
-  "title_en": "The Starry Night"
+  "title_en": "The Starry Night",
+  "title_it": "Notte stellata",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Sternennacht",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "La noche estrellada",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "星月夜",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "星月夜",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/02-les-tournesols.jpg",
@@ -27,7 +37,17 @@
   "wikidata": "Q21948567",
   "bytes": 665771,
   "tbytes": 17421,
-  "title_en": "Sunflowers"
+  "title_en": "Sunflowers",
+  "title_it": "I girasoli",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Sonnenblumen",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Los girasoles",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "ひまわり",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "向日葵",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/03-la-chambre.jpg",
@@ -42,7 +62,17 @@
   "wikidata": "Q18713070",
   "bytes": 688951,
   "tbytes": 18474,
-  "title_en": "The Bedroom"
+  "title_en": "The Bedroom",
+  "title_it": "La camera da letto",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Das Schlafzimmer",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El dormitorio",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "ファン・ゴッホの寝室",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "卧室",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/04-les-iris.jpg",
@@ -57,7 +87,17 @@
   "wikidata": "Q2282256",
   "bytes": 775261,
   "tbytes": 30003,
-  "title_en": "Irises"
+  "title_en": "Irises",
+  "title_it": "Iris",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Schwertlilien",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Los lirios",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "アイリス",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "鸢尾花",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/05-terrasse-du-cafe-le-soir.jpg",
@@ -72,7 +112,17 @@
   "wikidata": "Q1025704",
   "bytes": 599379,
   "tbytes": 21485,
-  "title_en": "Café Terrace at Night"
+  "title_en": "Café Terrace at Night",
+  "title_it": "Terrazza del caffè la sera",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Caféterrasse am Abend",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Terraza de café por la noche",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "夜のカフェテラス",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "夜晚露天咖啡座",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/06-amandier-en-fleurs.jpg",
@@ -87,7 +137,17 @@
   "wikidata": "Q1432536",
   "bytes": 652803,
   "tbytes": 20325,
-  "title_en": "Almond Blossom"
+  "title_en": "Almond Blossom",
+  "title_it": "Ramo di mandorlo in fiore",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Mandelblüte",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Almendro en flor",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "花咲くアーモンドの木の枝",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "盛开的杏花",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/07-nuit-etoilee-sur-le-rhone.jpg",
@@ -102,7 +162,17 @@
   "wikidata": "Q1464531",
   "bytes": 728718,
   "tbytes": 18565,
-  "title_en": "Starry Night over the Rhône"
+  "title_en": "Starry Night over the Rhône",
+  "title_it": "Notte stellata sul Rodano",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Sternennacht über der Rhône",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Noche estrellada sobre el Ródano",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "ローヌ川の星月夜",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "罗讷河上的星夜",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/08-champ-de-ble-aux-corbeaux.jpg",
@@ -117,7 +187,17 @@
   "wikidata": "Q634122",
   "bytes": 526779,
   "tbytes": 16983,
-  "title_en": "Wheatfield with Crows"
+  "title_en": "Wheatfield with Crows",
+  "title_it": "Campo di grano con corvi",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Weizenfeld mit Raben",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Trigal con cuervos",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "カラスのいる麦畑",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "麦田群鸦",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/09-le-cafe-de-nuit.jpg",
@@ -132,7 +212,17 @@
   "wikidata": "Q674846",
   "bytes": 676604,
   "tbytes": 21015,
-  "title_en": "The Night Café"
+  "title_en": "The Night Café",
+  "title_it": "Il caffè di notte",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Das Nachtcafé",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El café de noche",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "夜のカフェ",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "夜间咖啡馆",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/10-la-maison-jaune.jpg",
@@ -147,7 +237,17 @@
   "wikidata": "Q2200610",
   "bytes": 631471,
   "tbytes": 15396,
-  "title_en": "The Yellow House"
+  "title_en": "The Yellow House",
+  "title_it": "La casa gialla",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Das gelbe Haus",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "La casa amarilla",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "黄色い家",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "黄房子",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/11-la-vigne-rouge.jpg",
@@ -162,7 +262,17 @@
   "wikidata": "Q1926628",
   "bytes": 892799,
   "tbytes": 29293,
-  "title_en": "The Red Vineyard"
+  "title_en": "The Red Vineyard",
+  "title_it": "La vigna rossa",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Der rote Weingarten",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El viñedo rojo",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "赤い葡萄畑",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "红色葡萄园",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/12-l-eglise-d-auvers-sur-oise.jpg",
@@ -177,7 +287,17 @@
   "wikidata": "Q1213917",
   "bytes": 706937,
   "tbytes": 25144,
-  "title_en": "The Church at Auvers"
+  "title_en": "The Church at Auvers",
+  "title_it": "La chiesa di Auvers",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Die Kirche von Auvers",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "La iglesia de Auvers",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "オーヴェルの教会",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "奥维尔教堂",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/13-route-avec-un-cypres-et-une-etoile.jpg",
@@ -192,7 +312,17 @@
   "wikidata": "Q5930190",
   "bytes": 1066396,
   "tbytes": 31349,
-  "title_en": "Road with Cypress and Star"
+  "title_en": "Road with Cypress and Star",
+  "title_it": "Strada con cipresso e stella",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Straße mit Zypresse und Stern",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Camino con ciprés y estrella",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "糸杉と星の見える道",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "丝柏与星辰之路",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/14-les-cypres.jpg",
@@ -207,7 +337,17 @@
   "wikidata": "Q867510",
   "bytes": 709246,
   "tbytes": 26410,
-  "title_en": "Cypresses"
+  "title_en": "Cypresses",
+  "title_it": "Cipressi",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Zypressen",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Los cipreses",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "糸杉",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "丝柏树",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/15-champ-de-ble-avec-cypres.jpg",
@@ -222,7 +362,17 @@
   "wikidata": "Q26221169",
   "bytes": 662431,
   "tbytes": 21210,
-  "title_en": "Wheat Field with Cypresses"
+  "title_en": "Wheat Field with Cypresses",
+  "title_it": "Campo di grano con cipressi",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Weizenfeld mit Zypressen",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Trigal con cipreses",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "糸杉のある麦畑",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "有丝柏的麦田",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/17-pechers-en-fleurs.jpg",
@@ -237,7 +387,17 @@
   "wikidata": "Q26221132",
   "bytes": 779088,
   "tbytes": 25078,
-  "title_en": "Peach Trees in Blossom"
+  "title_en": "Peach Trees in Blossom",
+  "title_it": "Peschi in fiore",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Blühende Pfirsichbäume",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Melocotoneros en flor",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "花咲く桃の木",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "盛开的桃树",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/18-barques-aux-saintes-maries.jpg",
@@ -252,7 +412,17 @@
   "wikidata": "Q2884896",
   "bytes": 757204,
   "tbytes": 19601,
-  "title_en": "Fishing Boats at Saintes-Maries"
+  "title_en": "Fishing Boats at Saintes-Maries",
+  "title_it": "Barche da pesca a Saintes-Maries",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Fischerboote bei Saintes-Maries",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Barcas de pesca en Saintes-Maries",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "サント＝マリーの漁船",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "圣玛丽的渔船",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/19-la-moisson.jpg",
@@ -267,7 +437,17 @@
   "wikidata": "Q4892867",
   "bytes": 811750,
   "tbytes": 21777,
-  "title_en": "The Harvest"
+  "title_en": "The Harvest",
+  "title_it": "Il raccolto",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Die Ernte",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "La cosecha",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "収穫",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "收获",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/20-le-semeur-au-soleil-couchant.jpg",
@@ -282,7 +462,17 @@
   "wikidata": "Q26220279",
   "bytes": 872660,
   "tbytes": 19959,
-  "title_en": "The Sower at Sunset"
+  "title_en": "The Sower at Sunset",
+  "title_it": "Il seminatore al tramonto",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Der Sämann bei Sonnenuntergang",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El sembrador al atardecer",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "日没の種まく人",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "日落中的播种者",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/22-la-meridienne.jpg",
@@ -297,7 +487,17 @@
   "wikidata": "Q11826275",
   "bytes": 789291,
   "tbytes": 21196,
-  "title_en": "Noon – Rest from Work"
+  "title_en": "Noon – Rest from Work",
+  "title_it": "Mezzogiorno – il riposo dal lavoro",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Mittag – Rast von der Arbeit",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Mediodía – descanso del trabajo",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "昼寝（ミレーによる）",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "正午小憩",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/23-le-pont-de-langlois.jpg",
@@ -312,7 +512,17 @@
   "wikidata": "Q24020201",
   "bytes": 845586,
   "tbytes": 27875,
-  "title_en": "The Langlois Bridge"
+  "title_en": "The Langlois Bridge",
+  "title_it": "Il ponte di Langlois",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Die Brücke von Langlois",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El puente de Langlois",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "アルルの跳ね橋",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "朗格卢瓦桥",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/24-autoportrait-au-chapeau-de-paille.jpg",
@@ -327,7 +537,17 @@
   "wikidata": "Q19911684",
   "bytes": 869934,
   "tbytes": 23794,
-  "title_en": "Self-Portrait with a Straw Hat"
+  "title_en": "Self-Portrait with a Straw Hat",
+  "title_it": "Autoritratto con cappello di paglia",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Selbstbildnis mit Strohhut",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Autorretrato con sombrero de paja",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "麦わら帽子の自画像",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "戴草帽的自画像",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/25-autoportrait.jpg",
@@ -342,7 +562,17 @@
   "wikidata": "Q3630735",
   "bytes": 691328,
   "tbytes": 19982,
-  "title_en": "Self-Portrait"
+  "title_en": "Self-Portrait",
+  "title_it": "Autoritratto",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Selbstbildnis",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "Autorretrato",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "自画像",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "自画像",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/26-le-pere-tanguy.jpg",
@@ -357,7 +587,17 @@
   "wikidata": "Q13528770",
   "bytes": 214912,
   "tbytes": 26685,
-  "title_en": "Père Tanguy"
+  "title_en": "Père Tanguy",
+  "title_it": "Père Tanguy",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Père Tanguy",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El tío Tanguy",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "タンギー爺さん",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "唐吉老爹",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/27-la-mousme.jpg",
@@ -372,7 +612,17 @@
   "wikidata": "Q948894",
   "bytes": 670593,
   "tbytes": 23569,
-  "title_en": "La Mousmé"
+  "title_en": "La Mousmé",
+  "title_it": "La Mousmé",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "La Mousmé",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "La mousmé",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "ラ・ムスメ",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "日本少女",
+  "artist_zh": "文森特·梵高"
  },
  {
   "file": "van-gogh/28-le-facteur-roulin.jpg",
@@ -387,6 +637,16 @@
   "wikidata": "Q1117805",
   "bytes": 405199,
   "tbytes": 20459,
-  "title_en": "The Postman Roulin"
+  "title_en": "The Postman Roulin",
+  "title_it": "Il postino Roulin",
+  "artist_it": "Vincent van Gogh",
+  "title_de": "Der Postbote Roulin",
+  "artist_de": "Vincent van Gogh",
+  "title_es": "El cartero Roulin",
+  "artist_es": "Vincent van Gogh",
+  "title_ja": "郵便配達人ルーラン",
+  "artist_ja": "フィンセント・ファン・ゴッホ",
+  "title_zh": "邮差鲁兰",
+  "artist_zh": "文森特·梵高"
  }
 ]

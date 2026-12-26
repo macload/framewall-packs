@@ -11,7 +11,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 864769,
   "tbytes": 35372,
-  "title_en": "Cork"
+  "title_en": "Cork",
+  "title_it": "Sughero",
+  "title_de": "Kork",
+  "title_es": "Corcho",
+  "title_ja": "コルク",
+  "title_zh": "软木"
  },
  {
   "file": "surfaces/02-liege-sombre.jpg",
@@ -25,7 +30,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 843114,
   "tbytes": 39203,
-  "title_en": "Dark Cork"
+  "title_en": "Dark Cork",
+  "title_it": "Sughero scuro",
+  "title_de": "Dunkler Kork",
+  "title_es": "Corcho oscuro",
+  "title_ja": "ダークコルク",
+  "title_zh": "深色软木"
  },
  {
   "file": "surfaces/03-ardoise.jpg",
@@ -39,7 +49,12 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 342901,
   "tbytes": 16724,
-  "title_en": "Slate"
+  "title_en": "Slate",
+  "title_it": "Ardesia",
+  "title_de": "Schiefertafel",
+  "title_es": "Pizarra",
+  "title_ja": "黒板",
+  "title_zh": "黑板"
  },
  {
   "file": "surfaces/04-porte-de-frigo.jpg",
@@ -53,6 +68,11 @@
   "license": "Propre à Cadre Galerie",
   "bytes": 81872,
   "tbytes": 7361,
-  "title_en": "Fridge Door"
+  "title_en": "Fridge Door",
+  "title_it": "Porta del frigo",
+  "title_de": "Kühlschranktür",
+  "title_es": "Puerta de nevera",
+  "title_ja": "冷蔵庫の扉",
+  "title_zh": "冰箱门"
  }
 ]
