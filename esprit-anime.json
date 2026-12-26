@@ -16,7 +16,10 @@
   "title_de": "Gasse im Regen",
   "title_es": "Callejón bajo la lluvia",
   "title_ja": "雨の路地",
-  "title_zh": "雨中小巷"
+  "title_zh": "雨中小巷",
+  "title_pt": "Beco sob a chuva",
+  "title_ko": "비 내리는 골목",
+  "title_zht": "雨中小巷"
  },
  {
   "file": "esprit-anime/02-echoppe-de-ramen.jpg",
@@ -35,7 +38,10 @@
   "title_de": "Ramen-Stand",
   "title_es": "Puesto de ramen",
   "title_ja": "ラーメン屋台",
-  "title_zh": "拉面摊"
+  "title_zh": "拉面摊",
+  "title_pt": "Barraca de lámen",
+  "title_ko": "라멘 포장마차",
+  "title_zht": "拉麵攤"
  },
  {
   "file": "esprit-anime/03-train-au-couchant.jpg",
@@ -54,7 +60,10 @@
   "title_de": "Zug bei Sonnenuntergang",
   "title_es": "Tren al atardecer",
   "title_ja": "夕暮れの電車",
-  "title_zh": "夕阳下的电车"
+  "title_zh": "夕阳下的电车",
+  "title_pt": "Trem ao pôr do sol",
+  "title_ko": "노을 속의 전철",
+  "title_zht": "夕陽下的電車"
  },
  {
   "file": "esprit-anime/04-toit-sous-les-etoiles.jpg",
@@ -73,7 +82,10 @@
   "title_de": "Dach unter den Sternen",
   "title_es": "Azotea bajo las estrellas",
   "title_ja": "星空の屋上",
-  "title_zh": "星空下的屋顶"
+  "title_zh": "星空下的屋顶",
+  "title_pt": "Telhado sob as estrelas",
+  "title_ko": "별빛 아래 옥상",
+  "title_zht": "星空下的屋頂"
  },
  {
   "file": "esprit-anime/05-allee-de-cerisiers.jpg",
@@ -92,7 +104,10 @@
   "title_de": "Kirschbaumallee",
   "title_es": "Avenida de cerezos",
   "title_ja": "桜並木",
-  "title_zh": "樱花道"
+  "title_zh": "樱花道",
+  "title_pt": "Alameda de cerejeiras",
+  "title_ko": "벚꽃길",
+  "title_zht": "櫻花道"
  },
  {
   "file": "esprit-anime/06-chambre-d-ado.jpg",
@@ -111,7 +126,10 @@
   "title_de": "Zimmer eines Teenagers",
   "title_es": "Cuarto de adolescente",
   "title_ja": "高校生の部屋",
-  "title_zh": "少年的房间"
+  "title_zh": "少年的房间",
+  "title_pt": "Quarto de adolescente",
+  "title_ko": "십 대의 방",
+  "title_zht": "少年的房間"
  },
  {
   "file": "esprit-anime/07-konbini-la-nuit.jpg",
@@ -130,7 +148,10 @@
   "title_de": "Konbini bei Nacht",
   "title_es": "Tienda de noche",
   "title_ja": "夜のコンビニ",
-  "title_zh": "夜晚的便利店"
+  "title_zh": "夜晚的便利店",
+  "title_pt": "Loja de conveniência à noite",
+  "title_ko": "밤의 편의점",
+  "title_zht": "夜晚的便利商店"
  },
  {
   "file": "esprit-anime/08-sanctuaire-dans-la-foret.jpg",
@@ -149,7 +170,10 @@
   "title_de": "Schrein im Wald",
   "title_es": "Santuario en el bosque",
   "title_ja": "森の神社",
-  "title_zh": "林中神社"
+  "title_zh": "林中神社",
+  "title_pt": "Santuário na floresta",
+  "title_ko": "숲속의 신사",
+  "title_zht": "林中神社"
  },
  {
   "file": "esprit-anime/09-champ-d-ete.jpg",
@@ -168,7 +192,10 @@
   "title_de": "Sommerfeld",
   "title_es": "Campo de verano",
   "title_ja": "夏の野原",
-  "title_zh": "夏日田野"
+  "title_zh": "夏日田野",
+  "title_pt": "Campo de verão",
+  "title_ko": "여름 들판",
+  "title_zht": "夏日田野"
  },
  {
   "file": "esprit-anime/10-village-de-bord-de-mer.jpg",
@@ -187,7 +214,10 @@
   "title_de": "Dorf am Meer",
   "title_es": "Pueblo junto al mar",
   "title_ja": "海辺の村",
-  "title_zh": "海边村庄"
+  "title_zh": "海边村庄",
+  "title_pt": "Vila à beira-mar",
+  "title_ko": "바닷가 마을",
+  "title_zht": "海邊村莊"
  },
  {
   "file": "esprit-anime/11-classe-au-crepuscule.jpg",
@@ -206,7 +236,10 @@
   "title_de": "Klassenzimmer in der Dämmerung",
   "title_es": "Aula al anochecer",
   "title_ja": "夕暮れの教室",
-  "title_zh": "黄昏的教室"
+  "title_zh": "黄昏的教室",
+  "title_pt": "Sala de aula ao entardecer",
+  "title_ko": "해 질 녘의 교실",
+  "title_zht": "黃昏的教室"
  },
  {
   "file": "esprit-anime/12-ville-du-futur.jpg",
@@ -225,6 +258,9 @@
   "title_de": "Stadt der Zukunft",
   "title_es": "Ciudad del futuro",
   "title_ja": "未来都市",
-  "title_zh": "未来之城"
+  "title_zh": "未来之城",
+  "title_pt": "Cidade do futuro",
+  "title_ko": "미래 도시",
+  "title_zht": "未來之城"
  }
 ]

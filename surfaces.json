@@ -16,7 +16,10 @@
   "title_de": "Kork",
   "title_es": "Corcho",
   "title_ja": "コルク",
-  "title_zh": "软木"
+  "title_zh": "软木",
+  "title_pt": "Cortiça",
+  "title_ko": "코르크",
+  "title_zht": "軟木"
  },
  {
   "file": "surfaces/02-liege-sombre.jpg",
@@ -35,7 +38,10 @@
   "title_de": "Dunkler Kork",
   "title_es": "Corcho oscuro",
   "title_ja": "ダークコルク",
-  "title_zh": "深色软木"
+  "title_zh": "深色软木",
+  "title_pt": "Cortiça escura",
+  "title_ko": "어두운 코르크",
+  "title_zht": "深色軟木"
  },
  {
   "file": "surfaces/03-ardoise.jpg",
@@ -54,7 +60,10 @@
   "title_de": "Schiefertafel",
   "title_es": "Pizarra",
   "title_ja": "黒板",
-  "title_zh": "黑板"
+  "title_zh": "黑板",
+  "title_pt": "Lousa",
+  "title_ko": "칠판",
+  "title_zht": "黑板"
  },
  {
   "file": "surfaces/04-porte-de-frigo.jpg",
@@ -73,6 +82,9 @@
   "title_de": "Kühlschranktür",
   "title_es": "Puerta de nevera",
   "title_ja": "冷蔵庫の扉",
-  "title_zh": "冰箱门"
+  "title_zh": "冰箱门",
+  "title_pt": "Porta de geladeira",
+  "title_ko": "냉장고 문",
+  "title_zht": "冰箱門"
  }
 ]

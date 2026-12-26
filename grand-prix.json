@@ -16,7 +16,10 @@
   "title_de": "Start im Regen",
   "title_es": "Salida bajo la lluvia",
   "title_ja": "雨のスタート",
-  "title_zh": "雨中发车"
+  "title_zh": "雨中发车",
+  "title_pt": "Largada na chuva",
+  "title_ko": "빗속의 출발",
+  "title_zht": "雨中發車"
  },
  {
   "file": "grand-prix/02-virage-au-bord-de-la-mer.jpg",
@@ -35,7 +38,10 @@
   "title_de": "Kurve am Meer",
   "title_es": "Curva junto al mar",
   "title_ja": "海沿いのコーナー",
-  "title_zh": "海边弯道"
+  "title_zh": "海边弯道",
+  "title_pt": "Curva à beira-mar",
+  "title_ko": "바닷가 코너",
+  "title_zht": "海邊彎道"
  },
  {
   "file": "grand-prix/03-les-stands-la-nuit.jpg",
@@ -54,7 +60,10 @@
   "title_de": "Die Boxen bei Nacht",
   "title_es": "Los boxes de noche",
   "title_ja": "夜のピット",
-  "title_zh": "夜晚的维修站"
+  "title_zh": "夜晚的维修站",
+  "title_pt": "Os boxes à noite",
+  "title_ko": "밤의 피트",
+  "title_zht": "夜晚的維修站"
  },
  {
   "file": "grand-prix/04-pleine-vitesse-au-couchant.jpg",
@@ -73,7 +82,10 @@
   "title_de": "Vollgas im Abendrot",
   "title_es": "A toda velocidad al atardecer",
   "title_ja": "夕日の全開走行",
-  "title_zh": "落日疾驰"
+  "title_zh": "落日疾驰",
+  "title_pt": "A toda velocidade ao pôr do sol",
+  "title_ko": "노을 속의 전속력",
+  "title_zht": "落日疾馳"
  },
  {
   "file": "grand-prix/05-duel-dans-la-foret.jpg",
@@ -92,7 +104,10 @@
   "title_de": "Duell im Wald",
   "title_es": "Duelo en el bosque",
   "title_ja": "森の一騎打ち",
-  "title_zh": "林间对决"
+  "title_zh": "林间对决",
+  "title_pt": "Duelo na floresta",
+  "title_ko": "숲속의 결투",
+  "title_zht": "林間對決"
  },
  {
   "file": "grand-prix/06-le-garage-avant-la-course.jpg",
@@ -111,7 +126,10 @@
   "title_de": "Die Garage vor dem Rennen",
   "title_es": "El garaje antes de la carrera",
   "title_ja": "レース前のガレージ",
-  "title_zh": "赛前车库"
+  "title_zh": "赛前车库",
+  "title_pt": "A garagem antes da corrida",
+  "title_ko": "경기 전의 차고",
+  "title_zht": "賽前車庫"
  },
  {
   "file": "grand-prix/07-le-drapeau-a-damier.jpg",
@@ -130,7 +148,10 @@
   "title_de": "Die Zielflagge",
   "title_es": "La bandera a cuadros",
   "title_ja": "チェッカーフラッグ",
-  "title_zh": "方格旗"
+  "title_zh": "方格旗",
+  "title_pt": "A bandeira quadriculada",
+  "title_ko": "체커기",
+  "title_zht": "方格旗"
  },
  {
   "file": "grand-prix/08-vue-du-ciel.jpg",
@@ -149,7 +170,10 @@
   "title_de": "Von oben gesehen",
   "title_es": "Vista desde arriba",
   "title_ja": "上空から",
-  "title_zh": "俯瞰"
+  "title_zh": "俯瞰",
+  "title_pt": "Vista de cima",
+  "title_ko": "위에서 본 풍경",
+  "title_zht": "俯瞰"
  },
  {
   "file": "grand-prix/09-le-virage-en-epingle.jpg",
@@ -168,7 +192,10 @@
   "title_de": "Die Haarnadelkurve",
   "title_es": "La horquilla",
   "title_ja": "ヘアピン",
-  "title_zh": "发夹弯"
+  "title_zh": "发夹弯",
+  "title_pt": "A curva fechada",
+  "title_ko": "헤어핀",
+  "title_zht": "髮夾彎"
  },
  {
   "file": "grand-prix/10-la-roue.jpg",
@@ -187,6 +214,9 @@
   "title_de": "Das Lenkrad",
   "title_es": "El volante",
   "title_ja": "ステアリング",
-  "title_zh": "方向盘"
+  "title_zh": "方向盘",
+  "title_pt": "O volante",
+  "title_ko": "운전대",
+  "title_zht": "方向盤"
  }
 ]

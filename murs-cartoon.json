@@ -16,7 +16,10 @@
   "title_de": "Creme",
   "title_es": "Crema",
   "title_ja": "クリーム",
-  "title_zh": "奶油"
+  "title_zh": "奶油",
+  "title_pt": "Creme",
+  "title_ko": "크림",
+  "title_zht": "奶油"
  },
  {
   "file": "murs-cartoon/02-bleu-ciel.jpg",
@@ -35,7 +38,10 @@
   "title_de": "Himmelblau",
   "title_es": "Azul cielo",
   "title_ja": "スカイブルー",
-  "title_zh": "天蓝"
+  "title_zh": "天蓝",
+  "title_pt": "Azul-céu",
+  "title_ko": "하늘색",
+  "title_zht": "天藍"
  },
  {
   "file": "murs-cartoon/03-jaune-pop.jpg",
@@ -54,7 +60,10 @@
   "title_de": "Pop-Gelb",
   "title_es": "Amarillo pop",
   "title_ja": "ポップイエロー",
-  "title_zh": "波普黄"
+  "title_zh": "波普黄",
+  "title_pt": "Amarelo pop",
+  "title_ko": "팝 옐로",
+  "title_zht": "波普黃"
  },
  {
   "file": "murs-cartoon/04-pastel.jpg",
@@ -73,7 +82,10 @@
   "title_de": "Pastell",
   "title_es": "Pastel",
   "title_ja": "パステル",
-  "title_zh": "粉彩"
+  "title_zh": "粉彩",
+  "title_pt": "Pastel",
+  "title_ko": "파스텔",
+  "title_zht": "粉彩"
  },
  {
   "file": "murs-cartoon/05-brique.jpg",
@@ -92,7 +104,10 @@
   "title_de": "Ziegel",
   "title_es": "Ladrillo",
   "title_ja": "レンガ",
-  "title_zh": "砖墙"
+  "title_zh": "砖墙",
+  "title_pt": "Tijolo",
+  "title_ko": "벽돌",
+  "title_zht": "磚牆"
  },
  {
   "file": "murs-cartoon/06-nuit.jpg",
@@ -111,6 +126,9 @@
   "title_de": "Nacht",
   "title_es": "Noche",
   "title_ja": "夜",
-  "title_zh": "夜晚"
+  "title_zh": "夜晚",
+  "title_pt": "Noite",
+  "title_ko": "밤",
+  "title_zht": "夜晚"
  }
 ]

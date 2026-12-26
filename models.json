@@ -26,7 +26,16 @@
    "packs_ja": "冬とクリスマス · 壁",
    "name_zh": "圣诞节",
    "desc_zh": "一幅大型冬景画，三个像圣诞球的圆形相框，以及距离 12 月 25 日的天数，挂在藏青色墙上。",
-   "packs_zh": "冬日与圣诞 · 墙面"
+   "packs_zh": "冬日与圣诞 · 墙面",
+   "name_pt": "Natal",
+   "desc_pt": "Um grande quadro de inverno, três molduras redondas como bolas de Natal e os dias que faltam para 25 de dezembro, em uma parede azul meia-noite.",
+   "packs_pt": "Inverno e Natal · Paredes",
+   "name_ko": "크리스마스",
+   "desc_ko": "커다란 겨울 그림, 장식 방울 같은 둥근 액자 세 개, 12월 25일까지 남은 날짜. 짙은 남색 벽.",
+   "packs_ko": "겨울과 크리스마스 · 벽",
+   "name_zht": "聖誕節",
+   "desc_zht": "一幅大型冬景畫，三個像聖誕球的圓形相框，以及距離 12 月 25 日的天數，掛在藏青色牆上。",
+   "packs_zht": "冬日與聖誕 · 牆面"
   },
   {
    "id": "montparnasse",
@@ -54,7 +63,16 @@
    "packs_ja": "キュビスムと色彩 · 壁",
    "name_zh": "蒙帕纳斯",
    "desc_zh": "德劳内的埃菲尔铁塔，下方是三幅莫迪利亚尼的肖像，黑色相框挂在沾着颜料的画室墙上。",
-   "packs_zh": "立体主义与色彩 · 墙面"
+   "packs_zh": "立体主义与色彩 · 墙面",
+   "name_pt": "Montparnasse",
+   "desc_pt": "A Torre Eiffel de Delaunay com três retratos de Modigliani embaixo, em molduras pretas, na parede manchada de tinta de um ateliê.",
+   "packs_pt": "Cubismo e cores · Paredes",
+   "name_ko": "몽파르나스",
+   "desc_ko": "들로네의 에펠탑 아래에 모딜리아니의 초상화 세 점. 물감 자국이 남은 작업실 벽의 검은 액자.",
+   "packs_ko": "입체주의와 색채 · 벽",
+   "name_zht": "蒙帕納斯",
+   "desc_zht": "德勞內的艾菲爾鐵塔，下方是三幅莫迪利亞尼的肖像，黑色相框掛在沾著顏料的畫室牆上。",
+   "packs_zht": "立體主義與色彩 · 牆面"
   },
   {
    "id": "jungle",
@@ -82,7 +100,16 @@
    "packs_ja": "アンリ・ルソーのジャングル · 壁",
    "name_zh": "丛林",
    "desc_zh": "一只大老虎，下方是红衣女子、火烈鸟和猴子，胡桃木相框挂在枝叶墙纸上。",
-   "packs_zh": "亨利·卢梭的丛林 · 墙面"
+   "packs_zh": "亨利·卢梭的丛林 · 墙面",
+   "name_pt": "Selva",
+   "desc_pt": "Um grande tigre e, embaixo, uma mulher de vermelho, flamingos e macacos, em molduras de nogueira sobre papel de parede de folhas.",
+   "packs_pt": "As selvas de Henri Rousseau · Paredes",
+   "name_ko": "정글",
+   "desc_ko": "커다란 호랑이 아래에 붉은 옷의 여인, 플라밍고, 원숭이. 잎무늬 벽지 위의 호두나무 액자.",
+   "packs_ko": "앙리 루소의 정글 · 벽",
+   "name_zht": "叢林",
+   "desc_zht": "一隻大老虎，下方是紅衣女子、紅鶴和猴子，胡桃木相框掛在枝葉牆紙上。",
+   "packs_zht": "亨利·盧梭的叢林 · 牆面"
   },
   {
    "id": "jardin-anglais",
@@ -110,7 +137,16 @@
    "packs_ja": "ウィリアム・モリス · 壁紙の模様",
    "name_zh": "英式花园",
    "desc_zh": "一条蓝龙和六块瓷砖装在胡桃木相框里，挂在威廉·莫里斯的花卉墙纸上。",
-   "packs_zh": "威廉·莫里斯 · 古典墙纸"
+   "packs_zh": "威廉·莫里斯 · 古典墙纸",
+   "name_pt": "Jardim inglês",
+   "desc_pt": "Um dragão azul e seis azulejos em molduras de nogueira, sobre um papel de parede florido de William Morris.",
+   "packs_pt": "William Morris · Papéis de parede clássicos",
+   "name_ko": "영국 정원",
+   "desc_ko": "푸른 용과 도자기 타일 여섯 장. 윌리엄 모리스의 꽃무늬 벽지 위 호두나무 액자.",
+   "packs_ko": "윌리엄 모리스 · 클래식 벽지",
+   "name_zht": "英式花園",
+   "desc_zht": "一條藍龍和六塊瓷磚裝在胡桃木相框裡，掛在威廉·莫里斯的花卉牆紙上。",
+   "packs_zht": "威廉·莫里斯 · 古典牆紙"
   },
   {
    "id": "voliere",
@@ -138,7 +174,16 @@
    "packs_ja": "オーデュボンの鳥 · 壁",
    "name_zh": "鸟舍",
    "desc_zh": "四幅奥杜邦鸟类大图装在橡木相框里，挂在鼠尾草绿的墙上。",
-   "packs_zh": "奥杜邦的鸟类 · 墙面"
+   "packs_zh": "奥杜邦的鸟类 · 墙面",
+   "name_pt": "Viveiro",
+   "desc_pt": "Quatro grandes pranchas das aves de Audubon em uma moldura de carvalho, em uma parede verde-sálvia.",
+   "packs_pt": "As aves de Audubon · Paredes",
+   "name_ko": "새장",
+   "desc_ko": "오듀본의 새 대형 도판 네 점을 담은 참나무 액자, 세이지 그린 벽.",
+   "packs_ko": "오듀본의 새 · 벽",
+   "name_zht": "鳥舍",
+   "desc_zht": "四幅奧杜邦鳥類大圖裝在橡木相框裡，掛在鼠尾草綠的牆上。",
+   "packs_zht": "奧杜邦的鳥類 · 牆面"
   },
   {
    "id": "menagerie",
@@ -166,7 +211,16 @@
    "packs_ja": "猫、犬、仲間たち · 壁",
    "name_zh": "动物之家",
    "desc_zh": "打扑克的狗，以及三幅镶在金色圆框里的动物肖像，挂在护墙板墙上。",
-   "packs_zh": "猫、狗与伙伴们 · 墙面"
+   "packs_zh": "猫、狗与伙伴们 · 墙面",
+   "name_pt": "O bestiário",
+   "desc_pt": "Cachorros jogando pôquer e três retratos de animais em medalhões dourados, em uma parede de painéis.",
+   "packs_pt": "Gatos, cães e companhia · Paredes",
+   "name_ko": "동물의 집",
+   "desc_ko": "포커 치는 개들과 금빛 원형 액자 속 동물 초상 세 점, 벽판을 두른 벽.",
+   "packs_ko": "고양이, 개와 친구들 · 벽",
+   "name_zht": "動物之家",
+   "desc_zht": "打撲克的狗，以及三幅鑲在金色圓框裡的動物肖像，掛在護牆板牆上。",
+   "packs_zht": "貓、狗與夥伴們 · 牆面"
   },
   {
    "id": "musee-impressionniste",
@@ -194,7 +248,16 @@
    "packs_ja": "印象派 · 壁",
    "name_zh": "印象派美术馆",
    "desc_zh": "阳光下的白墙上，一组三联画和一组蜂巢：莫奈、雷诺阿、德加、毕沙罗、塞尚。",
-   "packs_zh": "印象派 · 墙面"
+   "packs_zh": "印象派 · 墙面",
+   "name_pt": "Museu impressionista",
+   "desc_pt": "Um tríptico e uma colmeia em uma parede branca ao sol: Monet, Renoir, Degas, Pissarro, Cézanne.",
+   "packs_pt": "Impressionistas · Paredes",
+   "name_ko": "인상파 미술관",
+   "desc_ko": "햇살 드는 흰 벽에 세 폭 액자와 벌집: 모네, 르누아르, 드가, 피사로, 세잔.",
+   "packs_ko": "인상파 · 벽",
+   "name_zht": "印象派美術館",
+   "desc_zht": "陽光下的白牆上，一組三聯畫和一組蜂巢：莫內、雷諾瓦、竇加、畢沙羅、塞尚。",
+   "packs_zht": "印象派 · 牆面"
   },
   {
    "id": "cinema-retro",
@@ -222,7 +285,16 @@
    "packs_ja": "架空の映画ポスター · 壁",
    "name_zh": "复古影院",
    "desc_zh": "虚构电影的海报装在金色相框里，挂在炭灰色墙上，像老影院的大厅。",
-   "packs_zh": "虚构电影海报 · 墙面"
+   "packs_zh": "虚构电影海报 · 墙面",
+   "name_pt": "Cinema retrô",
+   "desc_pt": "Cartazes de filmes inventados em molduras douradas, em uma parede grafite, como o saguão de um cinema antigo.",
+   "packs_pt": "Cartazes de cinema imaginários · Paredes",
+   "name_ko": "레트로 영화관",
+   "desc_ko": "상상 속 영화 포스터를 금빛 액자에 담아 차콜색 벽에. 오래된 극장의 로비처럼.",
+   "packs_ko": "상상 속 영화 포스터 · 벽",
+   "name_zht": "復古影院",
+   "desc_zht": "虛構電影的海報裝在金色相框裡，掛在炭灰色牆上，像老影院的大廳。",
+   "packs_zht": "虛構電影海報 · 牆面"
   },
   {
    "id": "esprit-anime",
@@ -250,7 +322,16 @@
    "packs_ja": "アニメの情景 · アニメ風の壁",
    "name_zh": "动漫风景",
    "desc_zh": "一幅大场景和两幅小场景，纤细的白色相框，挂在手绘的夜色墙上。",
-   "packs_zh": "动漫风景 · 卡通墙面"
+   "packs_zh": "动漫风景 · 卡通墙面",
+   "name_pt": "Clima de anime",
+   "desc_pt": "Uma cena grande e duas menores, molduras brancas finas, em uma parede desenhada à noite.",
+   "packs_pt": "Clima de anime · Paredes cartoon",
+   "name_ko": "애니메이션 감성",
+   "desc_ko": "큰 장면 하나와 작은 장면 둘, 얇은 흰 액자, 그림으로 그린 밤의 벽.",
+   "packs_ko": "애니메이션 감성 · 카툰 벽",
+   "name_zht": "動漫風景",
+   "desc_zht": "一幅大場景和兩幅小場景，纖細的白色相框，掛在手繪的夜色牆上。",
+   "packs_zht": "動漫風景 · 卡通牆面"
   },
   {
    "id": "japon",
@@ -278,7 +359,16 @@
    "packs_ja": "浮世絵 · 壁",
    "name_zh": "日本",
    "desc_zh": "北斋与广重：竖幅版画三联画与风景蜂巢，胡桃木相框。",
-   "packs_zh": "日本浮世绘 · 墙面"
+   "packs_zh": "日本浮世绘 · 墙面",
+   "name_pt": "Japão",
+   "desc_pt": "Hokusai e Hiroshige: um tríptico de gravuras verticais e uma colmeia de paisagens, molduras de nogueira.",
+   "packs_pt": "Gravuras japonesas · Paredes",
+   "name_ko": "일본",
+   "desc_ko": "호쿠사이와 히로시게: 세로 판화 세 폭과 풍경의 벌집, 호두나무 액자.",
+   "packs_ko": "일본 우키요에 · 벽",
+   "name_zht": "日本",
+   "desc_zht": "北齋與廣重：直幅版畫三聯畫與風景蜂巢，胡桃木相框。",
+   "packs_zht": "日本浮世繪 · 牆面"
   },
   {
    "id": "nuit-etoilee",
@@ -306,7 +396,16 @@
    "packs_ja": "ゴッホ · 壁",
    "name_zh": "星月夜",
    "desc_zh": "梵高的拼贴与蜂巢，金色相框，藏青色墙面：向日葵、鸢尾花、咖啡馆与星夜。",
-   "packs_zh": "梵高 · 墙面"
+   "packs_zh": "梵高 · 墙面",
+   "name_pt": "Noite estrelada",
+   "desc_pt": "Uma colagem e uma colmeia de Van Gogh em molduras douradas em uma parede azul meia-noite: girassóis, íris, cafés e noites estreladas.",
+   "packs_pt": "Van Gogh · Paredes",
+   "name_ko": "별이 빛나는 밤",
+   "desc_ko": "반 고흐의 콜라주와 벌집, 짙은 남색 벽의 금빛 액자: 해바라기, 아이리스, 카페, 별밤.",
+   "packs_ko": "반 고흐 · 벽",
+   "name_zht": "星月夜",
+   "desc_zht": "梵谷的拼貼與蜂巢，金色相框，藏青色牆面：向日葵、鳶尾花、咖啡館與星夜。",
+   "packs_zht": "梵谷 · 牆面"
   },
   {
    "id": "minimal-abstrait",
@@ -334,7 +433,16 @@
    "packs_ja": "抽象絵画 · 壁",
    "name_zh": "极简",
    "desc_zh": "马列维奇、蒙德里安与康定斯基，纤细黑色相框，白砖墙。",
-   "packs_zh": "抽象艺术 · 墙面"
+   "packs_zh": "抽象艺术 · 墙面",
+   "name_pt": "Minimalista",
+   "desc_pt": "Malevich, Mondrian e Kandinsky em molduras pretas finas, em uma parede de tijolos brancos.",
+   "packs_pt": "Arte abstrata · Paredes",
+   "name_ko": "미니멀",
+   "desc_ko": "말레비치, 몬드리안, 칸딘스키를 얇은 검은 액자에 담아 흰 벽돌 벽에.",
+   "packs_ko": "추상 미술 · 벽",
+   "name_zht": "極簡",
+   "desc_zht": "馬列維奇、蒙德里安與康定斯基，纖細黑色相框，白磚牆。",
+   "packs_zht": "抽象藝術 · 牆面"
   },
   {
    "id": "cabinet-de-curiosites",
@@ -362,7 +470,16 @@
    "packs_ja": "レオナルドの手稿 · 天球図 · 壁",
    "name_zh": "珍奇屋",
    "desc_zh": "达·芬奇的素描装在大金框里，塞拉里乌斯的天体图装在圆框里，挂在胡桃木墙上。",
-   "packs_zh": "列奥纳多的手稿 · 天体图 · 墙面"
+   "packs_zh": "列奥纳多的手稿 · 天体图 · 墙面",
+   "name_pt": "Gabinete de curiosidades",
+   "desc_pt": "Os desenhos de Leonardo em uma grande moldura dourada e os mapas do céu de Cellarius em molduras redondas, em uma parede de nogueira.",
+   "packs_pt": "Os cadernos de Leonardo · Mapas do céu · Paredes",
+   "name_ko": "호기심의 방",
+   "desc_ko": "커다란 금빛 액자 속 레오나르도의 소묘와 둥근 액자 속 셀라리우스의 천체 지도, 호두나무 벽.",
+   "packs_ko": "레오나르도의 노트 · 천체 지도 · 벽",
+   "name_zht": "珍奇屋",
+   "desc_zht": "達文西的素描裝在大金框裡，塞拉里烏斯的天體圖裝在圓框裡，掛在胡桃木牆上。",
+   "packs_zht": "李奧納多的手稿 · 天體圖 · 牆面"
   },
   {
    "id": "l-or-de-klimt",
@@ -390,7 +507,16 @@
    "packs_ja": "クリムトとミュシャ · 壁",
    "name_zh": "克里姆特的黄金",
    "desc_zh": "金框中的大幅克里姆特，下方三幅穆夏海报，挂在炭灰色墙上。",
-   "packs_zh": "克里姆特与穆夏 · 墙面"
+   "packs_zh": "克里姆特与穆夏 · 墙面",
+   "name_pt": "O ouro de Klimt",
+   "desc_pt": "Um grande Klimt em moldura dourada com três cartazes de Mucha embaixo, em uma parede grafite.",
+   "packs_pt": "Klimt e Mucha · Paredes",
+   "name_ko": "클림트의 황금",
+   "desc_ko": "금빛 액자의 커다란 클림트 아래에 무하의 포스터 세 점, 차콜색 벽.",
+   "packs_ko": "클림트와 무하 · 벽",
+   "name_zht": "克林姆的黃金",
+   "desc_zht": "金框中的大幅克林姆，下方三幅慕夏海報，掛在炭灰色牆上。",
+   "packs_zht": "克林姆與慕夏 · 牆面"
   },
   {
    "id": "grand-prix",
@@ -418,7 +544,16 @@
    "packs_ja": "グランプリ · 壁",
    "name_zh": "大奖赛",
    "desc_zh": "一组三联画和一幅大型赛车画，白色相框，挂在维修站的炭灰色墙上。",
-   "packs_zh": "大奖赛 · 墙面"
+   "packs_zh": "大奖赛 · 墙面",
+   "name_pt": "Grand Prix",
+   "desc_pt": "Um tríptico e um grande quadro de corrida em molduras brancas, na parede grafite de um box.",
+   "packs_pt": "Grand Prix · Paredes",
+   "name_ko": "그랑프리",
+   "desc_ko": "세 폭 액자와 커다란 레이스 그림, 흰 액자, 피트의 차콜색 벽.",
+   "packs_ko": "그랑프리 · 벽",
+   "name_zht": "大獎賽",
+   "desc_zht": "一組三聯畫和一幅大型賽車畫，白色相框，掛在維修站的炭灰色牆上。",
+   "packs_zht": "大獎賽 · 牆面"
   },
   {
    "id": "vieux-garage",
@@ -446,7 +581,16 @@
    "packs_ja": "グランプリ · 壁",
    "name_zh": "老车库",
    "desc_zh": "五十至七十年代的赛车场面，胡桃木相框，挂在老车库的涂漆砖墙上。",
-   "packs_zh": "大奖赛 · 墙面"
+   "packs_zh": "大奖赛 · 墙面",
+   "name_pt": "Garagem antiga",
+   "desc_pt": "Corridas dos anos 50 aos 70 em molduras de nogueira, sobre os tijolos pintados de uma garagem antiga.",
+   "packs_pt": "Grand Prix · Paredes",
+   "name_ko": "오래된 차고",
+   "desc_ko": "1950~70년대 레이스를 호두나무 액자에 담아 오래된 차고의 칠한 벽돌 벽에.",
+   "packs_ko": "그랑프리 · 벽",
+   "name_zht": "老車庫",
+   "desc_zht": "五十至七十年代的賽車場面，胡桃木相框，掛在老車庫的塗漆磚牆上。",
+   "packs_zht": "大獎賽 · 牆面"
   },
   {
    "id": "moyen-age",
@@ -474,7 +618,16 @@
    "packs_ja": "彩色写本 · 壁",
    "name_zh": "中世纪",
    "desc_zh": "金色拱框中的《豪华时祷书》三个月份，四叶框中的动物寓言，挂在陶土色墙上。",
-   "packs_zh": "泥金手抄本 · 墙面"
+   "packs_zh": "泥金手抄本 · 墙面",
+   "name_pt": "Idade Média",
+   "desc_pt": "Três meses das Très Riches Heures em arcos dourados e um bestiário em quadrifólios, em uma parede terracota.",
+   "packs_pt": "Iluminuras · Paredes",
+   "name_ko": "중세",
+   "desc_ko": "금빛 아치 속 『매우 호화로운 기도서』의 세 달과 네잎 모양 액자 속 동물 우화집, 테라코타 벽.",
+   "packs_ko": "채색 필사본 · 벽",
+   "name_zht": "中世紀",
+   "desc_zht": "金色拱框中的《豪華時禱書》三個月份，四葉框中的動物寓言，掛在陶土色牆上。",
+   "packs_zht": "泥金手抄本 · 牆面"
   },
   {
    "id": "musee-antique",
@@ -502,7 +655,16 @@
    "packs_ja": "古代彫刻 · 壁",
    "name_zh": "古代博物馆",
    "desc_zh": "拱形壁龛中的三尊雕像，下方一件大型大理石，青铜相框挂在炭灰色墙上，宛如博物馆展厅。",
-   "packs_zh": "古代雕塑 · 墙面"
+   "packs_zh": "古代雕塑 · 墙面",
+   "name_pt": "Museu de antiguidades",
+   "desc_pt": "Três estátuas em nichos em arco e um grande mármore embaixo, molduras de bronze em uma parede grafite, como uma sala de museu.",
+   "packs_pt": "Esculturas antigas · Paredes",
+   "name_ko": "고대 박물관",
+   "desc_ko": "아치형 벽감 속 조각상 세 점과 그 아래 커다란 대리석, 차콜색 벽의 청동 액자. 박물관 전시실처럼.",
+   "packs_ko": "고대 조각 · 벽",
+   "name_zht": "古代博物館",
+   "desc_zht": "拱形壁龕中的三尊雕像，下方一件大型大理石，青銅相框掛在炭灰色牆上，宛如博物館展廳。",
+   "packs_zht": "古代雕塑 · 牆面"
   }
  ]
 }

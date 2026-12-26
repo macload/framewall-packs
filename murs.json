@@ -16,7 +16,10 @@
   "title_de": "Weiße Wand in der Sonne",
   "title_es": "Pared blanca al sol",
   "title_ja": "日の当たる白い壁",
-  "title_zh": "阳光下的白墙"
+  "title_zh": "阳光下的白墙",
+  "title_pt": "Parede branca ao sol",
+  "title_ko": "햇살 드는 흰 벽",
+  "title_zht": "陽光下的白牆"
  },
  {
   "file": "murs/02-argile.jpg",
@@ -35,7 +38,10 @@
   "title_de": "Lehm",
   "title_es": "Arcilla",
   "title_ja": "クレイ",
-  "title_zh": "陶土"
+  "title_zh": "陶土",
+  "title_pt": "Argila",
+  "title_ko": "점토",
+  "title_zht": "陶土"
  },
  {
   "file": "murs/03-brique-blanche.jpg",
@@ -54,7 +60,10 @@
   "title_de": "Weiße Ziegel",
   "title_es": "Ladrillo blanco",
   "title_ja": "白いレンガ",
-  "title_zh": "白砖"
+  "title_zh": "白砖",
+  "title_pt": "Tijolo branco",
+  "title_ko": "흰 벽돌",
+  "title_zht": "白磚"
  },
  {
   "file": "murs/04-lambris.jpg",
@@ -73,7 +82,10 @@
   "title_de": "Täfelung",
   "title_es": "Paneles",
   "title_ja": "腰板",
-  "title_zh": "护墙板"
+  "title_zh": "护墙板",
+  "title_pt": "Painéis de madeira",
+  "title_ko": "징두리 벽판",
+  "title_zht": "護牆板"
  },
  {
   "file": "murs/05-vert-sauge.jpg",
@@ -92,7 +104,10 @@
   "title_de": "Salbeigrün",
   "title_es": "Verde salvia",
   "title_ja": "セージグリーン",
-  "title_zh": "鼠尾草绿"
+  "title_zh": "鼠尾草绿",
+  "title_pt": "Verde-sálvia",
+  "title_ko": "세이지 그린",
+  "title_zht": "鼠尾草綠"
  },
  {
   "file": "murs/06-bleu-nuit.jpg",
@@ -111,7 +126,10 @@
   "title_de": "Nachtblau",
   "title_es": "Azul noche",
   "title_ja": "ミッドナイトブルー",
-  "title_zh": "午夜蓝"
+  "title_zh": "午夜蓝",
+  "title_pt": "Azul meia-noite",
+  "title_ko": "미드나이트 블루",
+  "title_zht": "午夜藍"
  },
  {
   "file": "murs/07-terracotta.jpg",
@@ -130,7 +148,10 @@
   "title_de": "Terrakotta",
   "title_es": "Terracota",
   "title_ja": "テラコッタ",
-  "title_zh": "陶土红"
+  "title_zh": "陶土红",
+  "title_pt": "Terracota",
+  "title_ko": "테라코타",
+  "title_zht": "陶土紅"
  },
  {
   "file": "murs/08-anthracite-galerie.jpg",
@@ -149,7 +170,10 @@
   "title_de": "Galerie-Anthrazit",
   "title_es": "Antracita galería",
   "title_ja": "ギャラリーチャコール",
-  "title_zh": "画廊炭灰"
+  "title_zh": "画廊炭灰",
+  "title_pt": "Grafite de galeria",
+  "title_ko": "갤러리 차콜",
+  "title_zht": "畫廊炭灰"
  },
  {
   "file": "murs/09-papier-peint-feuillage.jpg",
@@ -168,7 +192,10 @@
   "title_de": "Blättertapete",
   "title_es": "Papel pintado de hojas",
   "title_ja": "葉模様の壁紙",
-  "title_zh": "枝叶墙纸"
+  "title_zh": "枝叶墙纸",
+  "title_pt": "Papel de parede de folhas",
+  "title_ko": "잎무늬 벽지",
+  "title_zht": "枝葉牆紙"
  },
  {
   "file": "murs/10-moulures-parisiennes.jpg",
@@ -187,7 +214,10 @@
   "title_de": "Pariser Stuck",
   "title_es": "Molduras parisinas",
   "title_ja": "パリのモールディング",
-  "title_zh": "巴黎线条装饰"
+  "title_zh": "巴黎线条装饰",
+  "title_pt": "Molduras parisienses",
+  "title_ko": "파리풍 몰딩",
+  "title_zht": "巴黎線條裝飾"
  },
  {
   "file": "murs/11-noyer.jpg",
@@ -206,7 +236,10 @@
   "title_de": "Nussbaum",
   "title_es": "Nogal",
   "title_ja": "ウォールナット",
-  "title_zh": "胡桃木"
+  "title_zh": "胡桃木",
+  "title_pt": "Nogueira",
+  "title_ko": "호두나무",
+  "title_zht": "胡桃木"
  },
  {
   "file": "murs/12-rose-poudre.jpg",
@@ -225,7 +258,10 @@
   "title_de": "Puderrosa",
   "title_es": "Rosa empolvado",
   "title_ja": "パウダーピンク",
-  "title_zh": "粉黛"
+  "title_zh": "粉黛",
+  "title_pt": "Rosa antigo",
+  "title_ko": "파우더 핑크",
+  "title_zht": "粉黛"
  },
  {
   "file": "murs/13-atelier-d-artiste.jpg",
@@ -244,7 +280,10 @@
   "title_de": "Künstleratelier",
   "title_es": "Taller de artista",
   "title_ja": "画家のアトリエ",
-  "title_zh": "艺术家画室"
+  "title_zh": "艺术家画室",
+  "title_pt": "Ateliê de artista",
+  "title_ko": "화가의 작업실",
+  "title_zht": "藝術家畫室"
  },
  {
   "file": "murs/14-paddock.jpg",
@@ -263,7 +302,10 @@
   "title_de": "Paddock",
   "title_es": "Paddock",
   "title_ja": "パドック",
-  "title_zh": "围场"
+  "title_zh": "围场",
+  "title_pt": "Paddock",
+  "title_ko": "패독",
+  "title_zht": "圍場"
  },
  {
   "file": "murs/15-vieux-garage.jpg",
@@ -282,6 +324,9 @@
   "title_de": "Alte Garage",
   "title_es": "Viejo garaje",
   "title_ja": "古いガレージ",
-  "title_zh": "老车库"
+  "title_zh": "老车库",
+  "title_pt": "Garagem antiga",
+  "title_ko": "오래된 차고",
+  "title_zht": "老車庫"
  }
 ]
