@@ -94,7 +94,7 @@
        {
         "name": "Noël", "name_en": "Christmas", "name_it": "Natale", "name_de": "Weihnachten", "name_es": "Navidad", "name_ja": "クリスマス", "name_zh": "圣诞节", "name_pt": "Natal", "name_ko": "크리스마스", "name_zht": "聖誕節",
         "date": "2026-12-25",
-        "yearly": true,
+        "yearly": true, "before": 24,
         "dayText": "Joyeux Noël !", "dayText_en": "Merry Christmas!", "dayText_it": "Buon Natale!", "dayText_de": "Frohe Weihnachten!", "dayText_es": "¡Feliz Navidad!", "dayText_ja": "メリークリスマス！", "dayText_zh": "圣诞快乐！", "dayText_pt": "Feliz Natal!", "dayText_ko": "메리 크리스마스!", "dayText_zht": "聖誕快樂！"
        }
       ]
